@@ -1,0 +1,34 @@
+node_modules/
+dist/
+build/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage/
+.turbo/
+eval/output/
+eval/pages/private/
+*.local
+eval/output/
+eval/pages/private/
+
+# NCERT textbook pages used for evaluation: kept on disk, not published (NCERT books may not be republished)
+eval/pages-ncert/
+
+# Library data (NCERT books, page images, search index): kept on disk and in the private bucket, never in git
+data/
+
+# Agent worktrees
+.claude/worktrees/
+
+# Desk kit: what the tools make again (local lesson previews, page pictures, build files)
+booth/.preview-data/
+booth/src/.html/
+booth/book/
+booth/print/
+booth/.preview-server.log
+booth/video/raw/
+booth/video/made/

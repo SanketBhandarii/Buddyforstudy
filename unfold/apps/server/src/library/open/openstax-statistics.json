@@ -1,0 +1,26 @@
+{
+  "id": "openstax-statistics",
+  "title": "Statistics",
+  "spineTitle": "Statistics (OpenStax)",
+  "publisher": "OpenStax",
+  "collection": "open-textbooks",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://openstax.org/details/books/statistics",
+  "credit": "Statistics by OpenStax, © Texas Education Agency (TEA), CC BY 4.0. Access for free at https://openstax.org/books/statistics/pages/1-introduction",
+  "attribution": "Statistics by OpenStax and the Texas Education Agency (TEA), licensed under CC BY 4.0. Access for free at https://openstax.org/books/statistics/pages/1-introduction. The OpenStax name, logo and book covers are not under the licence and are not used.",
+  "licenceEvidence": {
+    "url": "https://openstax.org/books/statistics/pages/preface",
+    "quote": "This book uses the Creative Commons Attribution License ... licensed under a Creative Commons Attribution 4.0 International (CC BY) license",
+    "readOn": "2026-11-19",
+    "note": "The PDF's copyright page says the same: 'Textbook content is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0)'. The OpenStax CMS API lists the book as 'Creative Commons Attribution License'. The site footer says textbooks are CC BY-NC-SA 'except where otherwise noted'; this book's preface notes otherwise. The OpenStax book covers and logo are trademarks outside the licence, so the cover is not used (cover: null) and chapters start after the front matter."
+  },
+  "subject": "maths",
+  "subjectLabel": "Statistics",
+  "language": "en",
+  "classLevel": 0,
+  "level": "High school",
+  "pdf": { "url": "https://assets.openstax.org/oscms-prodcms/media/documents/high-school-statistics_-_WEB.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

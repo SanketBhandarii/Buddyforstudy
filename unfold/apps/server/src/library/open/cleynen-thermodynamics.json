@@ -1,0 +1,28 @@
+{
+  "id": "cleynen-thermodynamics",
+  "title": "Engineering Thermodynamics",
+  "spineTitle": "Thermodynamics",
+  "authors": ["Olivier Cleynen"],
+  "publisher": "Olivier Cleynen",
+  "collection": "me",
+  "department": "me",
+  "departments": ["me", "che"],
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://thermodynamics.fr/",
+  "credit": "Engineering Thermodynamics by Olivier Cleynen, CC BY-SA 4.0",
+  "attribution": "Engineering Thermodynamics by Olivier Cleynen, licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).",
+  "licenceEvidence": {
+    "url": "https://thermodynamics.fr/",
+    "quote": "This book is distributed under the Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0).",
+    "readOn": "2026-12-09"
+  },
+  "subject": "thermodynamics",
+  "subjectLabel": "Engineering Thermodynamics",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://thermodynamics.fr/docs/engineering-thermodynamics-olivier-cleynen.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

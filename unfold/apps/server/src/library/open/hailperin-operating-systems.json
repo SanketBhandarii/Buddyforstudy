@@ -1,0 +1,28 @@
+{
+  "id": "hailperin-operating-systems",
+  "title": "Operating Systems and Middleware",
+  "spineTitle": "Operating Systems",
+  "authors": ["Max Hailperin"],
+  "publisher": "Gustavus Adolphus College",
+  "collection": "cse",
+  "department": "cse",
+  "departments": ["cse", "it"],
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://gustavus.edu/mcs/max/os-book/",
+  "credit": "Operating Systems and Middleware by Max Hailperin, CC BY-SA 3.0",
+  "attribution": "Operating Systems and Middleware: Supporting Controlled Interaction by Max Hailperin, licensed under Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0).",
+  "licenceEvidence": {
+    "url": "https://gustavus.edu/mcs/max/os-book/",
+    "quote": "This work is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported License.",
+    "readOn": "2026-12-09"
+  },
+  "subject": "operating-systems",
+  "subjectLabel": "Operating Systems",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://gustavus.edu/mcs/max/os-book/osm-rev1.3.1.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

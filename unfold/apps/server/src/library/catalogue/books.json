@@ -1,0 +1,4660 @@
+[
+  {
+    "id": "rd-sharma-6",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 6",
+    "spineTitle": "RD Sharma Maths 6",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 6,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Knowing Our Numbers",
+        "topics": [
+          "place value",
+          "comparing numbers",
+          "estimation",
+          "Roman numerals"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Playing with Numbers",
+        "topics": [
+          "factors and multiples",
+          "prime and composite numbers",
+          "divisibility rules",
+          "HCF and LCM"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Whole Numbers",
+        "topics": [
+          "natural and whole numbers",
+          "number line",
+          "predecessor and successor"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Operations on Whole Numbers",
+        "topics": [
+          "properties of addition",
+          "properties of multiplication",
+          "distributive property",
+          "patterns"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Negative Numbers and Integers",
+        "topics": [
+          "integers on number line",
+          "addition of integers",
+          "subtraction of integers"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Fractions",
+        "topics": [
+          "proper and improper fractions",
+          "equivalent fractions",
+          "comparing fractions",
+          "adding fractions"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Decimals",
+        "topics": [
+          "place value in decimals",
+          "comparing decimals",
+          "addition and subtraction of decimals"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Introduction to Algebra",
+        "topics": [
+          "variables",
+          "algebraic expressions",
+          "simple equations"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Ratio, Proportion and Unitary Method",
+        "topics": [
+          "ratio",
+          "proportion",
+          "unitary method"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Basic Geometrical Concepts",
+        "topics": [
+          "point, line and plane",
+          "line segment and ray",
+          "intersecting lines"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Angles",
+        "topics": [
+          "types of angles",
+          "measuring angles",
+          "complementary and supplementary angles"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Triangles",
+        "topics": [
+          "types of triangles",
+          "angle sum property",
+          "parts of a triangle"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Quadrilaterals",
+        "topics": [
+          "parts of a quadrilateral",
+          "angle sum of quadrilateral",
+          "types of quadrilaterals"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Circles",
+        "topics": [
+          "radius and diameter",
+          "chord and arc",
+          "sector and segment"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Pair of Lines and Transversal",
+        "topics": [
+          "parallel lines",
+          "transversal",
+          "corresponding angles",
+          "alternate angles"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Understanding Three Dimensional Shapes",
+        "topics": [
+          "faces, edges and vertices",
+          "cubes and cuboids",
+          "prisms and pyramids"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Symmetry",
+        "topics": [
+          "line of symmetry",
+          "reflection",
+          "symmetric figures"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Basic Geometrical Tools",
+        "topics": [
+          "ruler",
+          "compasses",
+          "protractor",
+          "set squares"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Geometrical Constructions",
+        "topics": [
+          "constructing line segments",
+          "perpendicular bisector",
+          "angle bisector",
+          "constructing angles"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Mensuration",
+        "topics": [
+          "perimeter",
+          "area of rectangle",
+          "area of square"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Data Handling I (Presentation of Data)",
+        "topics": [
+          "collection of data",
+          "tally marks",
+          "frequency tables"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Data Handling II (Pictographs)",
+        "topics": [
+          "pictographs",
+          "interpreting pictographs"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Data Handling III (Bar Graphs)",
+        "topics": [
+          "bar graphs",
+          "drawing bar graphs",
+          "interpreting bar graphs"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/rd-sharma-class-6-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-6-maths"
+    ],
+    "verified": true,
+    "notes": "23 chapters; Byju's and Aakash agree on titles and order. Chapter list as given by solutions sites (Byju's page marked 'Updated for 2023-24'); no public publisher table of contents was found for the 2025-26/2026-27 print, which may differ."
+  },
+  {
+    "id": "rd-sharma-7",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 7",
+    "spineTitle": "RD Sharma Maths 7",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 7,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Integers",
+        "topics": [
+          "operations on integers",
+          "properties of integers",
+          "multiplication and division of integers"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Fractions",
+        "topics": [
+          "multiplication of fractions",
+          "division of fractions",
+          "word problems on fractions"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Decimals",
+        "topics": [
+          "multiplication of decimals",
+          "division of decimals",
+          "decimal word problems"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Rational Numbers",
+        "topics": [
+          "rational numbers on number line",
+          "standard form",
+          "comparing rational numbers"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Operations on Rational Numbers",
+        "topics": [
+          "addition of rational numbers",
+          "subtraction",
+          "multiplication",
+          "division"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Exponents",
+        "topics": [
+          "laws of exponents",
+          "powers with negative base",
+          "standard form of large numbers"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Algebraic Expressions",
+        "topics": [
+          "terms and coefficients",
+          "like and unlike terms",
+          "addition and subtraction of expressions"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Linear Equations in One Variable",
+        "topics": [
+          "solving linear equations",
+          "transposition",
+          "word problems"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Ratio and Proportion",
+        "topics": [
+          "ratio",
+          "proportion",
+          "continued proportion"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Unitary Method",
+        "topics": [
+          "unitary method",
+          "direct variation",
+          "inverse variation"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Percentage",
+        "topics": [
+          "percentage conversion",
+          "percentage increase and decrease"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Profit and Loss",
+        "topics": [
+          "cost price and selling price",
+          "profit and loss percent"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Simple Interest",
+        "topics": [
+          "principal, rate and time",
+          "simple interest formula",
+          "amount"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Lines and Angles",
+        "topics": [
+          "pairs of angles",
+          "linear pair",
+          "vertically opposite angles",
+          "parallel lines and transversal"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Properties of Triangles",
+        "topics": [
+          "angle sum property",
+          "exterior angle property",
+          "triangle inequality",
+          "Pythagoras theorem"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Congruence",
+        "topics": [
+          "congruent figures",
+          "SSS, SAS, ASA, RHS criteria"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Constructions",
+        "topics": [
+          "constructing parallel lines",
+          "constructing triangles"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Symmetry",
+        "topics": [
+          "line symmetry",
+          "rotational symmetry",
+          "order of rotational symmetry"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Visualising Solid Shapes",
+        "topics": [
+          "nets of solids",
+          "faces, edges and vertices",
+          "views of solids"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Mensuration I (Perimeter and Area of Rectilinear Figures)",
+        "topics": [
+          "perimeter",
+          "area of rectangle and square",
+          "area of parallelogram",
+          "area of triangle"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Mensuration II (Area of Circle)",
+        "topics": [
+          "circumference of circle",
+          "area of circle",
+          "area of circular paths"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Data Handling I (Collection and Organisation of Data)",
+        "topics": [
+          "collection of data",
+          "frequency distribution",
+          "tally marks"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Data Handling II (Central Values)",
+        "topics": [
+          "mean",
+          "median",
+          "mode"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Data Handling III (Construction of Bar Graphs)",
+        "topics": [
+          "bar graphs",
+          "double bar graphs"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Data Handling IV (Probability)",
+        "topics": [
+          "chance",
+          "experiments and outcomes",
+          "probability of an event"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/rd-sharma-class-7-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-7-maths"
+    ],
+    "verified": true,
+    "notes": "25 chapters; Byju's and Aakash agree on titles and order (Byju's gives the subtitles of the two Mensuration chapters). Chapter list as given by solutions sites (Byju's page marked 'Updated for 2023-24'); no public publisher table of contents was found for the 2025-26/2026-27 print, which may differ."
+  },
+  {
+    "id": "rd-sharma-8",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 8",
+    "spineTitle": "RD Sharma Maths 8",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 8,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Rational Numbers",
+        "topics": [
+          "properties of rational numbers",
+          "additive and multiplicative inverse",
+          "rational numbers between two numbers"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Powers",
+        "topics": [
+          "negative exponents",
+          "laws of exponents",
+          "standard form"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Squares and Square Roots",
+        "topics": [
+          "perfect squares",
+          "square root by prime factorisation",
+          "square root by long division"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Cubes and Cube Roots",
+        "topics": [
+          "perfect cubes",
+          "cube root by prime factorisation"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Playing with Numbers",
+        "topics": [
+          "numbers in general form",
+          "divisibility tests",
+          "letters for digits puzzles"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Algebraic Expressions and Identities",
+        "topics": [
+          "monomials and polynomials",
+          "multiplication of expressions",
+          "standard identities"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Factorisation",
+        "topics": [
+          "common factors",
+          "factorisation using identities",
+          "factorising by regrouping"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Division of Algebraic Expressions",
+        "topics": [
+          "division of monomials",
+          "division of polynomial by monomial",
+          "long division of polynomials"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Linear Equations in One Variable",
+        "topics": [
+          "solving linear equations",
+          "equations with variables on both sides",
+          "word problems"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Direct and Inverse Variations",
+        "topics": [
+          "direct variation",
+          "inverse variation"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Time and Work",
+        "topics": [
+          "work done per day",
+          "combined work",
+          "pipes and cisterns"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Percentage",
+        "topics": [
+          "percentage",
+          "percentage increase and decrease"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Profit, Loss, Discount and Value Added Tax (VAT)",
+        "topics": [
+          "profit and loss",
+          "discount",
+          "marked price",
+          "sales tax"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Compound Interest",
+        "topics": [
+          "compound interest formula",
+          "half-yearly compounding",
+          "growth and depreciation"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Understanding Shapes I (Polygons)",
+        "topics": [
+          "types of polygons",
+          "interior angle sum",
+          "exterior angles"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Understanding Shapes II (Quadrilaterals)",
+        "topics": [
+          "angle sum of quadrilateral",
+          "kinds of quadrilaterals"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Understanding Shapes III (Special Types of Quadrilaterals)",
+        "topics": [
+          "parallelogram properties",
+          "rhombus",
+          "rectangle and square"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Practical Geometry (Constructions)",
+        "topics": [
+          "constructing quadrilaterals",
+          "special quadrilaterals"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Visualising Shapes",
+        "topics": [
+          "views of 3D shapes",
+          "Euler's formula",
+          "polyhedra"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Mensuration I (Area of a Trapezium and a Polygon)",
+        "topics": [
+          "area of trapezium",
+          "area of polygon"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Mensuration II (Volumes and Surface Areas of a Cuboid and a Cube)",
+        "topics": [
+          "surface area of cuboid",
+          "surface area of cube",
+          "volume of cuboid and cube"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Mensuration III (Surface Area and Volume of a Right Circular Cylinder)",
+        "topics": [
+          "curved surface area of cylinder",
+          "total surface area",
+          "volume of cylinder"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Data Handling I (Classification and Tabulation of Data)",
+        "topics": [
+          "grouped data",
+          "class intervals",
+          "frequency tables"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Data Handling II (Graphical Representation of Data as Histograms)",
+        "topics": [
+          "histograms",
+          "reading histograms"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Data Handling III (Pictorial Representation of Data as Pie Charts or Circle Graphs)",
+        "topics": [
+          "pie charts",
+          "central angle",
+          "drawing pie charts"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Data Handling IV (Probability)",
+        "topics": [
+          "random experiments",
+          "outcomes",
+          "probability of an event"
+        ]
+      },
+      {
+        "n": 27,
+        "title": "Introduction to Graphs",
+        "topics": [
+          "Cartesian plane",
+          "line graphs",
+          "linear graphs"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/rd-sharma-class-8-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-8-maths"
+    ],
+    "verified": true,
+    "notes": "27 chapters; Byju's and Aakash agree on titles and order. Chapter list as given by solutions sites (Byju's page marked 'Updated for 2023-24'); no public publisher table of contents was found for the 2025-26/2026-27 print, which may differ."
+  },
+  {
+    "id": "rd-sharma-9",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 9",
+    "spineTitle": "RD Sharma Maths 9",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 9,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Number System",
+        "topics": [
+          "rational and irrational numbers",
+          "real numbers on number line",
+          "decimal expansions"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Exponents of Real Numbers",
+        "topics": [
+          "laws of exponents",
+          "integral exponents",
+          "rational exponents"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Rationalisation",
+        "topics": [
+          "surds",
+          "rationalising the denominator",
+          "conjugates"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Algebraic Identities",
+        "topics": [
+          "square of binomial",
+          "square of trinomial",
+          "cube identities"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Factorisation of Algebraic Expressions",
+        "topics": [
+          "common factors",
+          "factorisation using identities",
+          "sum and difference of cubes"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Factorisation of Polynomials",
+        "topics": [
+          "polynomials",
+          "remainder theorem",
+          "factor theorem"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Introduction to Euclid's Geometry",
+        "topics": [
+          "axioms and postulates",
+          "Euclid's definitions",
+          "Euclid's fifth postulate"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Lines and Angles",
+        "topics": [
+          "pairs of angles",
+          "parallel lines and transversal",
+          "angle sum property"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Triangle and Its Angles",
+        "topics": [
+          "angle sum property",
+          "exterior angle theorem"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Congruent Triangles",
+        "topics": [
+          "congruence criteria",
+          "isosceles triangle properties",
+          "inequalities in a triangle"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Coordinate Geometry",
+        "topics": [
+          "Cartesian system",
+          "plotting points",
+          "quadrants"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Heron's Formula",
+        "topics": [
+          "Heron's formula",
+          "area of triangle",
+          "area of quadrilateral"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Linear Equations in Two Variables",
+        "topics": [
+          "solutions of linear equations",
+          "graph of linear equation",
+          "lines parallel to axes"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Quadrilaterals",
+        "topics": [
+          "angle sum property",
+          "properties of parallelogram",
+          "mid-point theorem"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Areas of Parallelograms and Triangles",
+        "topics": [
+          "figures on same base",
+          "area of parallelogram",
+          "area of triangle"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Circles",
+        "topics": [
+          "chords and their properties",
+          "angle subtended by arc",
+          "cyclic quadrilaterals"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Constructions",
+        "topics": [
+          "angle bisector",
+          "perpendicular bisector",
+          "construction of triangles"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Surface Area and Volume of a Cuboid and Cube",
+        "topics": [
+          "surface area of cuboid",
+          "surface area of cube",
+          "volume"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Surface Area and Volume of a Right Circular Cylinder",
+        "topics": [
+          "curved surface area",
+          "total surface area",
+          "volume of cylinder"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Surface Area and Volume of a Right Circular Cone",
+        "topics": [
+          "slant height",
+          "curved surface area of cone",
+          "volume of cone"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Surface Area and Volume of a Sphere",
+        "topics": [
+          "surface area of sphere",
+          "hemisphere",
+          "volume of sphere"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Tabular Representation of Statistical Data",
+        "topics": [
+          "raw data",
+          "frequency distribution",
+          "class intervals"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Graphical Representation of Statistical Data",
+        "topics": [
+          "bar graphs",
+          "histograms",
+          "frequency polygons"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Measures of Central Tendency",
+        "topics": [
+          "mean",
+          "median",
+          "mode"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Probability",
+        "topics": [
+          "experimental probability",
+          "events and outcomes"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/rd-sharma-class-9-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-9-maths"
+    ],
+    "verified": true,
+    "notes": "25 chapters; Byju's (marked 'Updated for 2023-24') and Aakash agree on titles and order. Chapter list as given by solutions sites (Byju's page marked 'Updated for 2023-24'); no public publisher table of contents was found for the 2025-26/2026-27 print, which may differ."
+  },
+  {
+    "id": "rd-sharma-10",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 10",
+    "spineTitle": "RD Sharma Maths 10",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 10,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Real Numbers",
+        "topics": [
+          "Euclid's division lemma",
+          "fundamental theorem of arithmetic",
+          "irrational numbers",
+          "HCF and LCM"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Polynomials",
+        "topics": [
+          "zeros of a polynomial",
+          "relation between zeros and coefficients",
+          "division algorithm"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Pair of Linear Equations in Two Variables",
+        "topics": [
+          "graphical method",
+          "substitution method",
+          "elimination method",
+          "consistency of system"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Triangles",
+        "topics": [
+          "similar triangles",
+          "basic proportionality theorem",
+          "similarity criteria",
+          "Pythagoras theorem"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Trigonometric Ratios",
+        "topics": [
+          "trigonometric ratios",
+          "ratios of specific angles",
+          "complementary angles"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Trigonometric Identities",
+        "topics": [
+          "fundamental identities",
+          "proving identities"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Statistics",
+        "topics": [
+          "mean of grouped data",
+          "median of grouped data",
+          "mode of grouped data",
+          "ogive"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Quadratic Equations",
+        "topics": [
+          "factorisation method",
+          "quadratic formula",
+          "nature of roots",
+          "discriminant"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Arithmetic Progressions",
+        "topics": [
+          "common difference",
+          "nth term",
+          "sum of n terms"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Circles",
+        "topics": [
+          "tangent to a circle",
+          "number of tangents from a point",
+          "length of tangents"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Constructions",
+        "topics": [
+          "division of a line segment",
+          "similar triangles construction",
+          "tangents to a circle"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Some Applications of Trigonometry",
+        "topics": [
+          "heights and distances",
+          "angle of elevation",
+          "angle of depression"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Probability",
+        "topics": [
+          "classical probability",
+          "equally likely outcomes",
+          "complementary events"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Co-ordinate Geometry",
+        "topics": [
+          "distance formula",
+          "section formula",
+          "area of triangle"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Areas Related to Circles",
+        "topics": [
+          "perimeter and area of circle",
+          "area of sector",
+          "area of segment"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Surface Areas and Volumes",
+        "topics": [
+          "combination of solids",
+          "conversion of solids",
+          "frustum of a cone"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/rd-sharma-class-10-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-10-maths",
+      "https://www.pw.live/school-prep/exams/rd-sharma-class-10-solutions"
+    ],
+    "verified": true,
+    "notes": "16 chapters; Byju's, Aakash and Physics Wallah (page titled 2025-26) agree on titles and order. This is the RD Sharma book order, not NCERT order. It still includes Constructions, which the rationalised CBSE syllabus no longer examines. Chapter list as given by solutions sites (Byju's page marked 'Updated for 2023-24'); no public publisher table of contents was found for the 2025-26/2026-27 print, which may differ."
+  },
+  {
+    "id": "rd-sharma-11-vol-1",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 11 Volume 1",
+    "spineTitle": "RD Sharma Maths 11 Vol 1",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 11,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Sets",
+        "topics": [
+          "types of sets",
+          "subsets and power set",
+          "Venn diagrams",
+          "operations on sets"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Relations",
+        "topics": [
+          "ordered pairs",
+          "Cartesian product",
+          "domain and range of relation"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Functions",
+        "topics": [
+          "definition of function",
+          "domain and range",
+          "real functions and graphs",
+          "algebra of functions"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Measurement of Angles",
+        "topics": [
+          "degree measure",
+          "radian measure",
+          "arc length"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Trigonometric Functions",
+        "topics": [
+          "trigonometric functions of real numbers",
+          "signs in quadrants",
+          "domain and range"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Graphs of Trigonometric Functions",
+        "topics": [
+          "graph of sine and cosine",
+          "graph of tangent",
+          "periodicity"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Values of Trigonometric Functions at Sum or Difference of Angles",
+        "topics": [
+          "compound angle formulae",
+          "sin(A+B) and cos(A+B)",
+          "tan(A+B)"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Transformation Formulae",
+        "topics": [
+          "product to sum formulae",
+          "sum to product formulae"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Values of Trigonometric Functions at Multiples and Submultiples of an Angle",
+        "topics": [
+          "double angle formulae",
+          "triple angle formulae",
+          "half angle formulae"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Trigonometric Equations",
+        "topics": [
+          "principal solutions",
+          "general solutions"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Mathematical Induction",
+        "topics": [
+          "principle of mathematical induction",
+          "proof by induction"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Complex Numbers",
+        "topics": [
+          "algebra of complex numbers",
+          "modulus and conjugate",
+          "Argand plane",
+          "polar form"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Quadratic Equations",
+        "topics": [
+          "quadratic equations with complex roots",
+          "quadratic formula"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Linear Inequations",
+        "topics": [
+          "linear inequalities in one variable",
+          "graphical solution in two variables",
+          "system of inequalities"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Permutations",
+        "topics": [
+          "fundamental principle of counting",
+          "factorial notation",
+          "permutations"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Combinations",
+        "topics": [
+          "combinations",
+          "properties of nCr",
+          "selection problems"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Binomial Theorem",
+        "topics": [
+          "binomial expansion",
+          "general term",
+          "middle term"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Arithmetic Progressions",
+        "topics": [
+          "nth term",
+          "sum of n terms",
+          "arithmetic mean"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Geometric Progressions",
+        "topics": [
+          "nth term of GP",
+          "sum of GP",
+          "geometric mean",
+          "infinite GP"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Some Special Series",
+        "topics": [
+          "sum of first n natural numbers",
+          "sum of squares",
+          "sum of cubes"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://school.careers360.com/rd-sharma-solutions",
+      "https://kayeda.blogspot.com/2024/04/r-d-sharma-mathematics-class-11-volume-1.html",
+      "https://byjus.com/rd-sharma-class-11-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-11-maths"
+    ],
+    "verified": true,
+    "notes": "Volume 1 of the two-volume edition: 20 chapters, Sets to Some Special Series. Careers360 and the Kayeda listing agree on the 20 Volume 1 chapters and their order. Older one-volume lists (Byju's, Aakash; 33 chapters) also have 'Sine and Cosine Formulae and their Applications' between Transformation/Multiple-angle and Trigonometric Equations; the two-volume edition sources do not list it, so it is left out."
+  },
+  {
+    "id": "rd-sharma-11-vol-2",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 11 Volume 2",
+    "spineTitle": "RD Sharma Maths 11 Vol 2",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 11,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Brief Review of Cartesian System of Rectangular Coordinates",
+        "topics": [
+          "distance formula",
+          "section formula",
+          "area of triangle",
+          "shifting of origin"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "The Straight Lines",
+        "topics": [
+          "slope of a line",
+          "forms of equation of a line",
+          "distance of a point from a line"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "The Circle",
+        "topics": [
+          "standard equation of circle",
+          "general equation of circle"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Parabola",
+        "topics": [
+          "standard equations of parabola",
+          "focus and directrix",
+          "latus rectum"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Ellipse",
+        "topics": [
+          "standard equations of ellipse",
+          "eccentricity",
+          "foci"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Hyperbola",
+        "topics": [
+          "standard equations of hyperbola",
+          "eccentricity",
+          "foci"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Introduction to Three Dimensional Coordinate Geometry",
+        "topics": [
+          "coordinate axes and planes",
+          "distance formula in 3D",
+          "section formula in 3D"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Limits",
+        "topics": [
+          "intuitive idea of limit",
+          "algebra of limits",
+          "limits of trigonometric functions"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Derivatives",
+        "topics": [
+          "derivative from first principles",
+          "derivatives of polynomial and trigonometric functions",
+          "product and quotient rules"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Mathematical Reasoning",
+        "topics": [
+          "statements",
+          "connectives",
+          "quantifiers",
+          "validating statements"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Statistics",
+        "topics": [
+          "mean deviation",
+          "variance",
+          "standard deviation"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Probability",
+        "topics": [
+          "sample space",
+          "events",
+          "axiomatic probability"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://school.careers360.com/rd-sharma-solutions",
+      "https://byjus.com/rd-sharma-class-11-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-11-maths"
+    ],
+    "verified": true,
+    "notes": "Volume 2 of the two-volume edition: 12 chapters, printed as chapters 21 to 32 (Careers360), renumbered 1 to 12 here. The Volume 1/2 boundary is confirmed by two sources (Careers360, Kayeda); the Volume 2 chapter titles and order agree with Byju's and Aakash. Only Careers360 lists Volume 2 chapter by chapter. Mathematical Reasoning is no longer in the rationalised CBSE syllabus; it is not confirmed whether the 2025-26 print still carries it."
+  },
+  {
+    "id": "rd-sharma-12-vol-1",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 12 Volume 1",
+    "spineTitle": "RD Sharma Maths 12 Vol 1",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 12,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Relations",
+        "topics": [
+          "types of relations",
+          "reflexive, symmetric, transitive",
+          "equivalence relations"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Functions",
+        "topics": [
+          "one-one and onto functions",
+          "composition of functions",
+          "invertible functions"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Binary Operations",
+        "topics": [
+          "binary operations",
+          "commutativity and associativity",
+          "identity and inverse"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Inverse Trigonometric Functions",
+        "topics": [
+          "principal value branches",
+          "graphs of inverse trigonometric functions",
+          "properties"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Algebra of Matrices",
+        "topics": [
+          "types of matrices",
+          "matrix operations",
+          "transpose",
+          "symmetric and skew-symmetric matrices"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Determinants",
+        "topics": [
+          "evaluation of determinants",
+          "properties of determinants",
+          "area of triangle",
+          "minors and cofactors"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Adjoint and Inverse of a Matrix",
+        "topics": [
+          "adjoint of a matrix",
+          "inverse of a matrix",
+          "singular matrices"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Solution of Simultaneous Linear Equations",
+        "topics": [
+          "matrix method",
+          "consistency of a system"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Continuity",
+        "topics": [
+          "continuity at a point",
+          "continuity on an interval",
+          "algebra of continuous functions"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Differentiability",
+        "topics": [
+          "differentiability at a point",
+          "relation between continuity and differentiability"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Differentiation",
+        "topics": [
+          "chain rule",
+          "implicit differentiation",
+          "logarithmic differentiation",
+          "parametric differentiation"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Higher Order Derivatives",
+        "topics": [
+          "second order derivatives",
+          "differential equations from derivatives"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Derivative as a Rate Measurer",
+        "topics": [
+          "rate of change",
+          "related rates"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Differentials, Errors and Approximations",
+        "topics": [
+          "differentials",
+          "approximations",
+          "errors"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Mean Value Theorems",
+        "topics": [
+          "Rolle's theorem",
+          "Lagrange's mean value theorem"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Tangents and Normals",
+        "topics": [
+          "slope of tangent",
+          "equation of tangent",
+          "equation of normal"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Increasing and Decreasing Functions",
+        "topics": [
+          "monotonic functions",
+          "first derivative test for monotonicity"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Maxima and Minima",
+        "topics": [
+          "local maxima and minima",
+          "first derivative test",
+          "second derivative test",
+          "absolute extrema"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Indefinite Integrals",
+        "topics": [
+          "integration as antiderivative",
+          "integration by substitution",
+          "integration by parts",
+          "partial fractions"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://school.careers360.com/rd-sharma-solutions",
+      "https://www.selfstudys.com/books/rdsharma-solution/english/12th/maths/805",
+      "https://byjus.com/rd-sharma-class-12-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-12-maths"
+    ],
+    "verified": true,
+    "notes": "Volume 1: chapters 1 to 19 (Relations to Indefinite Integrals). The split is confirmed by Careers360 and SelfStudys; titles and order agree with Byju's ('Updated for 2023-24') and Aakash. Binary Operations is no longer in the rationalised CBSE syllabus; it is not confirmed whether the 2025-26 print still carries it."
+  },
+  {
+    "id": "rd-sharma-12-vol-2",
+    "source": "catalogue",
+    "series": "RD Sharma",
+    "title": "Mathematics for Class 12 Volume 2",
+    "spineTitle": "RD Sharma Maths 12 Vol 2",
+    "authors": [
+      "R. D. Sharma"
+    ],
+    "publisher": "Dhanpat Rai Publications",
+    "classLevel": 12,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Definite Integrals",
+        "topics": [
+          "fundamental theorem of calculus",
+          "properties of definite integrals",
+          "limit of a sum"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Areas of Bounded Regions",
+        "topics": [
+          "area under a curve",
+          "area between two curves"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Differential Equations",
+        "topics": [
+          "order and degree",
+          "variable separable",
+          "homogeneous equations",
+          "linear differential equations"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Algebra of Vectors",
+        "topics": [
+          "types of vectors",
+          "addition of vectors",
+          "position vector",
+          "section formula"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Scalar or Dot Product",
+        "topics": [
+          "dot product",
+          "angle between vectors",
+          "projection of a vector"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Vector or Cross Product",
+        "topics": [
+          "cross product",
+          "area of parallelogram",
+          "area of triangle"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Scalar Triple Product",
+        "topics": [
+          "scalar triple product",
+          "coplanarity of vectors",
+          "volume of parallelepiped"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Direction Cosines and Direction Ratios",
+        "topics": [
+          "direction cosines",
+          "direction ratios",
+          "angle between lines"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Straight Line in Space",
+        "topics": [
+          "vector and Cartesian equation of a line",
+          "angle between lines",
+          "shortest distance between lines"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "The Plane",
+        "topics": [
+          "equation of a plane",
+          "angle between planes",
+          "distance of point from plane"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Linear Programming",
+        "topics": [
+          "objective function and constraints",
+          "feasible region",
+          "graphical method"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Probability",
+        "topics": [
+          "conditional probability",
+          "multiplication theorem",
+          "independent events",
+          "Bayes' theorem"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Mean and Variance of a Random Variable",
+        "topics": [
+          "random variable",
+          "probability distribution",
+          "mean and variance"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Binomial Distribution",
+        "topics": [
+          "Bernoulli trials",
+          "binomial distribution",
+          "mean and variance of binomial distribution"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://school.careers360.com/rd-sharma-solutions",
+      "https://www.selfstudys.com/books/rdsharma-solution/english/12th/maths/805",
+      "https://byjus.com/rd-sharma-class-12-solutions",
+      "https://www.aakash.ac.in/book-solutions/rd-sharma-solutions/class-12-maths"
+    ],
+    "verified": true,
+    "notes": "Volume 2: printed as chapters 20 to 33 (Definite Integrals to Binomial Distribution), renumbered 1 to 14 here. Split confirmed by Careers360 and SelfStudys; titles and order agree with Byju's and Aakash."
+  },
+  {
+    "id": "rs-aggarwal-6",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Mathematics for Class 6",
+    "spineTitle": "RS Aggarwal Maths 6",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 6,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Number System",
+        "topics": [
+          "place value",
+          "Indian and international systems",
+          "estimation",
+          "Roman numerals"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Factors and Multiples",
+        "topics": [
+          "prime and composite numbers",
+          "divisibility tests",
+          "HCF",
+          "LCM"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Whole Numbers",
+        "topics": [
+          "properties of whole numbers",
+          "number line",
+          "patterns"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Integers",
+        "topics": [
+          "integers on number line",
+          "addition of integers",
+          "subtraction of integers"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Fractions",
+        "topics": [
+          "types of fractions",
+          "equivalent fractions",
+          "operations on fractions"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Simplification",
+        "topics": [
+          "BODMAS",
+          "removing brackets",
+          "simplifying expressions"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Decimals",
+        "topics": [
+          "decimal place value",
+          "comparing decimals",
+          "addition and subtraction of decimals"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Algebraic Expressions",
+        "topics": [
+          "variables and constants",
+          "terms",
+          "forming expressions"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Linear Equations in One Variable",
+        "topics": [
+          "solving simple equations",
+          "word problems"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Ratio, Proportion and Unitary Method",
+        "topics": [
+          "ratio",
+          "proportion",
+          "unitary method"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Line Segment, Ray and Line",
+        "topics": [
+          "line segment",
+          "ray",
+          "line",
+          "collinear points"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Parallel Lines",
+        "topics": [
+          "parallel lines",
+          "intersecting lines"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Angles and Their Measurement",
+        "topics": [
+          "types of angles",
+          "measuring angles with protractor"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Constructions (Using Ruler and a Pair of Compasses)",
+        "topics": [
+          "constructing line segments",
+          "perpendicular bisector",
+          "angle bisector",
+          "constructing angles"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Polygons",
+        "topics": [
+          "types of polygons",
+          "diagonals",
+          "regular polygons"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Triangles",
+        "topics": [
+          "types of triangles",
+          "angle sum property"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Quadrilaterals",
+        "topics": [
+          "types of quadrilaterals",
+          "angle sum property"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Circles",
+        "topics": [
+          "radius, diameter and chord",
+          "arc, sector and segment"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Three-Dimensional Shapes",
+        "topics": [
+          "faces, edges and vertices",
+          "cube, cuboid, cylinder, cone, sphere"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Two-Dimensional Reflection Symmetry (Line Symmetry)",
+        "topics": [
+          "line of symmetry",
+          "reflection"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Concept of Perimeter and Area",
+        "topics": [
+          "perimeter of rectilinear figures",
+          "area of rectangle",
+          "area of square"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Data Handling",
+        "topics": [
+          "collection of data",
+          "tally marks",
+          "frequency tables"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Pictograph",
+        "topics": [
+          "pictographs",
+          "interpreting pictographs"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Bar Graph",
+        "topics": [
+          "drawing bar graphs",
+          "interpreting bar graphs"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-6-maths",
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-6-solutions"
+    ],
+    "verified": true,
+    "notes": "24 chapters; Aakash and Vedantu agree on titles and order. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "rs-aggarwal-7",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Mathematics for Class 7",
+    "spineTitle": "RS Aggarwal Maths 7",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 7,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Integers",
+        "topics": [
+          "operations on integers",
+          "properties of integers"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Fractions",
+        "topics": [
+          "multiplication of fractions",
+          "division of fractions"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Decimals",
+        "topics": [
+          "multiplication of decimals",
+          "division of decimals"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Rational Numbers",
+        "topics": [
+          "rational numbers on number line",
+          "standard form",
+          "operations on rational numbers"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Exponents",
+        "topics": [
+          "laws of exponents",
+          "standard form"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Algebraic Expressions",
+        "topics": [
+          "terms and coefficients",
+          "like terms",
+          "addition and subtraction"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Linear Equations in One Variable",
+        "topics": [
+          "solving equations",
+          "transposition",
+          "word problems"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Ratio and Proportion",
+        "topics": [
+          "ratio",
+          "proportion"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Unitary Method",
+        "topics": [
+          "unitary method",
+          "direct and inverse variation"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Percentage",
+        "topics": [
+          "percentage conversion",
+          "percentage problems"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Profit and Loss",
+        "topics": [
+          "cost price and selling price",
+          "profit and loss percent"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Simple Interest",
+        "topics": [
+          "simple interest formula",
+          "amount"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Lines and Angles",
+        "topics": [
+          "complementary and supplementary angles",
+          "linear pair",
+          "vertically opposite angles"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Properties of Parallel Lines",
+        "topics": [
+          "transversal",
+          "corresponding angles",
+          "alternate angles"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Properties of Triangles",
+        "topics": [
+          "angle sum property",
+          "exterior angle property",
+          "Pythagoras theorem"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Congruence",
+        "topics": [
+          "congruent figures",
+          "congruence criteria"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Constructions",
+        "topics": [
+          "constructing parallel lines",
+          "constructing triangles"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Reflection and Rotational Symmetry",
+        "topics": [
+          "line symmetry",
+          "rotational symmetry"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Three-Dimensional Shapes",
+        "topics": [
+          "nets of solids",
+          "faces, edges and vertices"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Mensuration",
+        "topics": [
+          "perimeter and area",
+          "area of parallelogram and triangle",
+          "circumference and area of circle"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Collection and Organisation of Data (Mean, Median and Mode)",
+        "topics": [
+          "mean",
+          "median",
+          "mode"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Bar Graph",
+        "topics": [
+          "bar graphs",
+          "double bar graphs"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Probability",
+        "topics": [
+          "chance",
+          "probability of an event"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-7-maths",
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-7-solutions"
+    ],
+    "verified": true,
+    "notes": "23 chapters; Aakash and Vedantu agree on titles and order. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "rs-aggarwal-8",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Mathematics for Class 8",
+    "spineTitle": "RS Aggarwal Maths 8",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 8,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Rational Numbers",
+        "topics": [
+          "properties of rational numbers",
+          "rational numbers between two numbers"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Exponents",
+        "topics": [
+          "negative exponents",
+          "laws of exponents",
+          "standard form"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Squares and Square Roots",
+        "topics": [
+          "perfect squares",
+          "square root by prime factorisation",
+          "square root by long division"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Cubes and Cube Roots",
+        "topics": [
+          "perfect cubes",
+          "cube roots"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Playing with Numbers",
+        "topics": [
+          "numbers in general form",
+          "divisibility tests",
+          "digit puzzles"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Operations on Algebraic Expressions",
+        "topics": [
+          "addition and subtraction",
+          "multiplication of expressions",
+          "division of expressions"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Factorisation",
+        "topics": [
+          "common factors",
+          "factorisation using identities",
+          "regrouping"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Linear Equations",
+        "topics": [
+          "solving linear equations",
+          "word problems"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Percentage",
+        "topics": [
+          "percentage",
+          "percentage increase and decrease"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Profit and Loss",
+        "topics": [
+          "profit and loss",
+          "discount",
+          "overhead expenses"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Compound Interest",
+        "topics": [
+          "compound interest formula",
+          "growth and depreciation"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Direct and Inverse Proportions",
+        "topics": [
+          "direct proportion",
+          "inverse proportion"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Time and Work",
+        "topics": [
+          "work per day",
+          "combined work",
+          "pipes and cisterns"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Polygons",
+        "topics": [
+          "interior angle sum",
+          "exterior angles",
+          "regular polygons"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Quadrilaterals",
+        "topics": [
+          "angle sum property",
+          "types of quadrilaterals"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Parallelograms",
+        "topics": [
+          "properties of parallelogram",
+          "rhombus, rectangle, square"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Construction of Quadrilaterals",
+        "topics": [
+          "quadrilateral from four sides and a diagonal",
+          "quadrilateral from given angles",
+          "special quadrilaterals"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Area of a Trapezium and a Polygon",
+        "topics": [
+          "area of trapezium",
+          "area of polygon"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Three-Dimensional Figures",
+        "topics": [
+          "polyhedra",
+          "Euler's formula",
+          "views of solids"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Volume and Surface Area of Solids",
+        "topics": [
+          "cuboid and cube",
+          "cylinder",
+          "surface area and volume"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Data Handling",
+        "topics": [
+          "grouped data",
+          "frequency distribution",
+          "histograms"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Constructing and Interpreting Bar Graphs",
+        "topics": [
+          "bar graphs",
+          "double bar graphs"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Pie Charts",
+        "topics": [
+          "central angle",
+          "drawing pie charts"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Probability",
+        "topics": [
+          "random experiments",
+          "outcomes",
+          "probability of an event"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Graphs",
+        "topics": [
+          "Cartesian plane",
+          "line graphs",
+          "linear graphs"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-8-solutions",
+      "https://www.pw.live/school-prep/exams/rs-aggarwal-class-8-solutions",
+      "https://www.studiestoday.com/rs-aggarwal-solutions-mathematics-rs-aggarwal-class-8-mathematics-solutions-chapter-22-constructing",
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-8-maths"
+    ],
+    "verified": true,
+    "notes": "25 chapters. Chapters 1-21 agree across Aakash and Vedantu. Chapters 22-25 follow Vedantu, Physics Wallah and StudiesToday (Bar Graphs, Pie Charts, Probability, Graphs); Aakash lists a different ending (Introduction to Coordinate Geometry, Line Graph and Linear Graph, Pie Chart, Probability), probably another edition. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "rs-aggarwal-9",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Secondary School Mathematics for Class 9",
+    "spineTitle": "RS Aggarwal Maths 9",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 9,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Number Systems",
+        "topics": [
+          "rational and irrational numbers",
+          "real numbers",
+          "laws of exponents",
+          "rationalisation"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Polynomials",
+        "topics": [
+          "zeros of a polynomial",
+          "remainder theorem",
+          "factor theorem"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Factorisation of Polynomials",
+        "topics": [
+          "algebraic identities",
+          "factorisation by splitting the middle term",
+          "factor theorem"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Linear Equations in Two Variables",
+        "topics": [
+          "solutions of linear equations",
+          "graph of linear equation"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Coordinate Geometry",
+        "topics": [
+          "Cartesian system",
+          "plotting points",
+          "quadrants"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Introduction to Euclid's Geometry",
+        "topics": [
+          "axioms and postulates",
+          "Euclid's fifth postulate"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Lines and Angles",
+        "topics": [
+          "pairs of angles",
+          "parallel lines and transversal"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Triangles",
+        "topics": [
+          "angle sum property",
+          "exterior angle theorem"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Congruence of Triangles and Inequalities in a Triangle",
+        "topics": [
+          "congruence criteria",
+          "isosceles triangle properties",
+          "triangle inequalities"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Quadrilaterals",
+        "topics": [
+          "properties of parallelogram",
+          "mid-point theorem"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Areas of Parallelograms and Triangles",
+        "topics": [
+          "figures on same base and between same parallels",
+          "area theorems"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Circles",
+        "topics": [
+          "chord properties",
+          "angle subtended by arc",
+          "cyclic quadrilaterals"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Geometrical Constructions",
+        "topics": [
+          "angle bisector",
+          "construction of triangles"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Areas of Triangles and Quadrilaterals",
+        "topics": [
+          "Heron's formula",
+          "area of quadrilateral"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Volume and Surface Area of Solids",
+        "topics": [
+          "cuboid and cube",
+          "cylinder",
+          "cone",
+          "sphere"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Presentation of Data in Tabular Form",
+        "topics": [
+          "raw data",
+          "frequency distribution",
+          "class intervals"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Bar Graph, Histogram and Frequency Polygon",
+        "topics": [
+          "bar graphs",
+          "histograms",
+          "frequency polygons"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Mean, Median and Mode of Ungrouped Data",
+        "topics": [
+          "mean",
+          "median",
+          "mode"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Probability",
+        "topics": [
+          "experimental probability",
+          "events and outcomes"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-9-maths",
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-9-solutions"
+    ],
+    "verified": true,
+    "notes": "19 chapters; Aakash and Vedantu agree on order and topics (Aakash words ch 16 'Representation of Data in Tabular Form' and ch 17 'Histogram and Frequency Polygon'; Vedantu wording used). Retail title is 'Secondary School Mathematics for Class 9' (Bharati Bhawan); some editions are co-authored with Veena Aggarwal. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "rs-aggarwal-10",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Secondary School Mathematics for Class 10",
+    "spineTitle": "RS Aggarwal Maths 10",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 10,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Real Numbers",
+        "topics": [
+          "Euclid's division lemma",
+          "fundamental theorem of arithmetic",
+          "irrational numbers"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Polynomials",
+        "topics": [
+          "zeros of a polynomial",
+          "relation between zeros and coefficients",
+          "division algorithm"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Linear Equations in Two Variables",
+        "topics": [
+          "graphical method",
+          "substitution and elimination",
+          "consistency of system"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Triangles",
+        "topics": [
+          "similar triangles",
+          "basic proportionality theorem",
+          "Pythagoras theorem"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Trigonometric Ratios",
+        "topics": [
+          "trigonometric ratios",
+          "reciprocal relations"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "T-Ratios of Some Particular Angles",
+        "topics": [
+          "ratios of 30, 45 and 60 degrees",
+          "ratios of 0 and 90 degrees"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Trigonometric Ratios of Complementary Angles",
+        "topics": [
+          "complementary angles",
+          "sin(90 - A) and cos(90 - A)"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Trigonometric Identities",
+        "topics": [
+          "fundamental identities",
+          "proving identities"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Mean, Median, Mode of Grouped Data, Cumulative Frequency Graph and Ogive",
+        "topics": [
+          "mean of grouped data",
+          "median",
+          "mode",
+          "ogive"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Quadratic Equations",
+        "topics": [
+          "factorisation method",
+          "quadratic formula",
+          "nature of roots"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Arithmetic Progression",
+        "topics": [
+          "nth term",
+          "sum of n terms"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Circles",
+        "topics": [
+          "tangent to a circle",
+          "length of tangents"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Constructions",
+        "topics": [
+          "division of a line segment",
+          "tangents to a circle"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Heights and Distances",
+        "topics": [
+          "angle of elevation",
+          "angle of depression"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Probability",
+        "topics": [
+          "classical probability",
+          "complementary events"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Coordinate Geometry",
+        "topics": [
+          "distance formula",
+          "section formula",
+          "area of triangle"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Perimeter and Areas of Plane Figures",
+        "topics": [
+          "area of triangle",
+          "area of quadrilaterals",
+          "Heron's formula"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Areas of Circle, Sector and Segment",
+        "topics": [
+          "circumference and area",
+          "area of sector",
+          "area of segment"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Volume and Surface Areas of Solids",
+        "topics": [
+          "combination of solids",
+          "conversion of solids",
+          "frustum of a cone"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-10-maths",
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-10-solutions"
+    ],
+    "verified": true,
+    "notes": "19 chapters; Aakash and Vedantu agree on titles and order (Aakash's page says 20 chapters but lists 19; Vedantu's FAQ gives a different count). Retail title is 'Secondary School Mathematics for Class 10' (Bharati Bhawan). Still includes Constructions, no longer examined in the rationalised CBSE syllabus. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "rs-aggarwal-11",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Senior Secondary School Mathematics for Class 11",
+    "spineTitle": "RS Aggarwal Maths 11",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 11,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Sets",
+        "topics": [
+          "types of sets",
+          "Venn diagrams",
+          "operations on sets"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Relations",
+        "topics": [
+          "Cartesian product",
+          "relations",
+          "domain and range"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Functions",
+        "topics": [
+          "real functions",
+          "domain and range",
+          "graphs of functions"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Principle of Mathematical Induction",
+        "topics": [
+          "principle of mathematical induction",
+          "proof by induction"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Complex Numbers and Quadratic Equations",
+        "topics": [
+          "algebra of complex numbers",
+          "modulus and argument",
+          "quadratic equations"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Linear Inequations (In One Variable)",
+        "topics": [
+          "solving linear inequalities",
+          "number line representation"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Linear Inequations (In Two Variables)",
+        "topics": [
+          "graphical solution",
+          "system of inequalities"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Permutations",
+        "topics": [
+          "fundamental principle of counting",
+          "permutations"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Combinations",
+        "topics": [
+          "combinations",
+          "properties of nCr"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Binomial Theorem",
+        "topics": [
+          "binomial expansion",
+          "general term",
+          "middle term"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Arithmetic Progression",
+        "topics": [
+          "nth term",
+          "sum of n terms",
+          "arithmetic mean"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Geometric Progression",
+        "topics": [
+          "nth term",
+          "sum of GP",
+          "geometric mean"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Some Special Series",
+        "topics": [
+          "sum of squares",
+          "sum of cubes"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Measurement of Angles",
+        "topics": [
+          "degree measure",
+          "radian measure"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Trigonometric, or Circular, Functions",
+        "topics": [
+          "trigonometric functions",
+          "compound angles",
+          "multiple angles"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Conditional Identities Involving the Angles of a Triangle",
+        "topics": [
+          "angle sum of a triangle",
+          "conditional identities"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Trigonometric Equations",
+        "topics": [
+          "principal solutions",
+          "general solutions"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Solution of Triangles",
+        "topics": [
+          "sine rule",
+          "cosine rule"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Graphs of Trigonometric Functions",
+        "topics": [
+          "graph of sine and cosine",
+          "graph of tangent"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Straight Lines",
+        "topics": [
+          "slope",
+          "forms of equation of a line",
+          "distance of a point from a line"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Circle",
+        "topics": [
+          "standard equation",
+          "general equation"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Parabola",
+        "topics": [
+          "standard equations",
+          "focus and directrix"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Ellipse",
+        "topics": [
+          "standard equations",
+          "eccentricity"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Hyperbola",
+        "topics": [
+          "standard equations",
+          "eccentricity"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Applications of Conic Sections",
+        "topics": [
+          "applications of parabola",
+          "applications of ellipse"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Three-Dimensional Geometry",
+        "topics": [
+          "coordinates in 3D",
+          "distance formula",
+          "section formula"
+        ]
+      },
+      {
+        "n": 27,
+        "title": "Limits",
+        "topics": [
+          "algebra of limits",
+          "standard limits"
+        ]
+      },
+      {
+        "n": 28,
+        "title": "Differentiation",
+        "topics": [
+          "first principles",
+          "derivatives of standard functions",
+          "product and quotient rules"
+        ]
+      },
+      {
+        "n": 29,
+        "title": "Mathematical Reasoning",
+        "topics": [
+          "statements",
+          "connectives",
+          "quantifiers"
+        ]
+      },
+      {
+        "n": 30,
+        "title": "Statistics",
+        "topics": [
+          "mean deviation",
+          "variance",
+          "standard deviation"
+        ]
+      },
+      {
+        "n": 31,
+        "title": "Probability",
+        "topics": [
+          "sample space",
+          "events",
+          "axiomatic probability"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-11-maths",
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-11-solutions"
+    ],
+    "verified": true,
+    "notes": "31 chapters; Aakash and Vedantu agree on titles and order. Retail title 'Senior Secondary School Mathematics for Class 11' (Bharati Bhawan). Mathematical Reasoning is no longer in the rationalised CBSE syllabus. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "rs-aggarwal-12",
+    "source": "catalogue",
+    "series": "RS Aggarwal",
+    "title": "Senior Secondary School Mathematics for Class 12",
+    "spineTitle": "RS Aggarwal Maths 12",
+    "authors": [
+      "R. S. Aggarwal"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 12,
+    "subject": "maths",
+    "subjectLabel": "Mathematics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Relations",
+        "topics": [
+          "types of relations",
+          "equivalence relations"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Functions",
+        "topics": [
+          "one-one and onto",
+          "composition",
+          "invertible functions"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Binary Operations",
+        "topics": [
+          "binary operations",
+          "identity and inverse"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Inverse Trigonometric Functions",
+        "topics": [
+          "principal values",
+          "properties"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Matrices",
+        "topics": [
+          "types of matrices",
+          "matrix operations",
+          "transpose"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Determinants",
+        "topics": [
+          "properties of determinants",
+          "minors and cofactors",
+          "area of triangle"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Adjoint and Inverse of a Matrix",
+        "topics": [
+          "adjoint",
+          "inverse of a matrix"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "System of Linear Equations",
+        "topics": [
+          "matrix method",
+          "consistency"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Continuity and Differentiability",
+        "topics": [
+          "continuity",
+          "differentiability"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Differentiation",
+        "topics": [
+          "chain rule",
+          "implicit differentiation",
+          "logarithmic differentiation"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Applications of Derivatives",
+        "topics": [
+          "rate of change",
+          "increasing and decreasing functions",
+          "tangents and normals",
+          "maxima and minima"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Indefinite Integral",
+        "topics": [
+          "antiderivatives",
+          "standard integrals"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Method of Integration",
+        "topics": [
+          "substitution",
+          "integration by parts"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Some Special Integrals",
+        "topics": [
+          "standard special integrals",
+          "integrals of quadratic forms"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Integration Using Partial Fractions",
+        "topics": [
+          "partial fractions",
+          "rational functions"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Definite Integrals",
+        "topics": [
+          "fundamental theorem of calculus",
+          "properties of definite integrals"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Area of Bounded Regions",
+        "topics": [
+          "area under curve",
+          "area between curves"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Differential Equations and Their Formation",
+        "topics": [
+          "order and degree",
+          "formation of differential equations"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Differential Equations with Variable Separable",
+        "topics": [
+          "separation of variables",
+          "general and particular solutions"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Homogeneous Differential Equations",
+        "topics": [
+          "homogeneous equations",
+          "substitution y = vx"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Linear Differential Equations",
+        "topics": [
+          "integrating factor",
+          "first order linear equations"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Vectors and Their Properties",
+        "topics": [
+          "types of vectors",
+          "addition of vectors",
+          "section formula"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Scalar, or Dot, Product of Vectors",
+        "topics": [
+          "dot product",
+          "projection"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "Cross, or Vector, Product of Vectors",
+        "topics": [
+          "cross product",
+          "area of parallelogram"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "Product of Three Vectors",
+        "topics": [
+          "scalar triple product",
+          "coplanarity"
+        ]
+      },
+      {
+        "n": 26,
+        "title": "Fundamental Concepts of 3-Dimensional Geometry",
+        "topics": [
+          "direction cosines",
+          "direction ratios"
+        ]
+      },
+      {
+        "n": 27,
+        "title": "Straight Line in Space",
+        "topics": [
+          "equation of a line",
+          "shortest distance"
+        ]
+      },
+      {
+        "n": 28,
+        "title": "The Plane",
+        "topics": [
+          "equation of a plane",
+          "angle between planes",
+          "distance from a plane"
+        ]
+      },
+      {
+        "n": 29,
+        "title": "Probability",
+        "topics": [
+          "conditional probability",
+          "independent events",
+          "multiplication theorem"
+        ]
+      },
+      {
+        "n": 30,
+        "title": "Bayes's Theorem and Its Applications",
+        "topics": [
+          "total probability",
+          "Bayes' theorem"
+        ]
+      },
+      {
+        "n": 31,
+        "title": "Probability Distribution",
+        "topics": [
+          "random variable",
+          "mean and variance"
+        ]
+      },
+      {
+        "n": 32,
+        "title": "Binomial Distribution",
+        "topics": [
+          "Bernoulli trials",
+          "binomial distribution"
+        ]
+      },
+      {
+        "n": 33,
+        "title": "Linear Programming",
+        "topics": [
+          "constraints and objective function",
+          "graphical method"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.aakash.ac.in/book-solutions/rs-aggarwal-solutions/class-12-maths",
+      "https://www.vedantu.com/rs-aggarwal-solutions/rs-aggarwal-class-12-solutions"
+    ],
+    "verified": true,
+    "notes": "33 chapters; Aakash and Vedantu agree on titles and order. Retail title 'Senior Secondary School Mathematics for Class 12' (Bharati Bhawan). Binary Operations is no longer in the rationalised CBSE syllabus. It is not confirmed whether the book is sold as one volume or two; given as one entry. Chapter list as given by solutions sites; no public publisher table of contents was found, so the 2025-26/2026-27 print may differ."
+  },
+  {
+    "id": "hc-verma-part-1",
+    "source": "catalogue",
+    "series": "HC Verma",
+    "title": "Concepts of Physics Part 1",
+    "spineTitle": "HC Verma Physics Part 1",
+    "authors": [
+      "H. C. Verma"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 11,
+    "subject": "physics",
+    "subjectLabel": "Physics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Introduction to Physics",
+        "topics": [
+          "SI units",
+          "dimensional analysis",
+          "significant figures"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Physics and Mathematics",
+        "topics": [
+          "vectors",
+          "vector addition",
+          "dot and cross product",
+          "differentiation and integration"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Rest and Motion: Kinematics",
+        "topics": [
+          "displacement and velocity",
+          "acceleration",
+          "equations of motion",
+          "projectile motion",
+          "relative velocity"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "The Forces",
+        "topics": [
+          "fundamental forces",
+          "gravitational force",
+          "normal force",
+          "tension"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Newton's Laws of Motion",
+        "topics": [
+          "Newton's laws",
+          "free body diagram",
+          "inertial frames",
+          "pseudo force"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Friction",
+        "topics": [
+          "static friction",
+          "kinetic friction",
+          "coefficient of friction",
+          "angle of repose"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Circular Motion",
+        "topics": [
+          "angular velocity",
+          "centripetal acceleration",
+          "banking of roads",
+          "centrifugal force"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Work and Energy",
+        "topics": [
+          "work",
+          "kinetic energy",
+          "potential energy",
+          "work-energy theorem",
+          "power"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Centre of Mass, Linear Momentum, Collision",
+        "topics": [
+          "centre of mass",
+          "conservation of momentum",
+          "impulse",
+          "elastic and inelastic collisions"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Rotational Mechanics",
+        "topics": [
+          "torque",
+          "moment of inertia",
+          "angular momentum",
+          "rolling motion"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Gravitation",
+        "topics": [
+          "Newton's law of gravitation",
+          "gravitational potential",
+          "escape velocity",
+          "Kepler's laws",
+          "satellites"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Simple Harmonic Motion",
+        "topics": [
+          "SHM equation",
+          "energy in SHM",
+          "simple pendulum",
+          "spring-mass system"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Fluid Mechanics",
+        "topics": [
+          "pressure",
+          "Pascal's law",
+          "Archimedes' principle",
+          "Bernoulli's equation",
+          "equation of continuity"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Some Mechanical Properties of Matter",
+        "topics": [
+          "stress and strain",
+          "Young's modulus",
+          "surface tension",
+          "viscosity"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Wave Motion and Waves on a String",
+        "topics": [
+          "wave equation",
+          "wave speed on a string",
+          "superposition",
+          "standing waves"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Sound Waves",
+        "topics": [
+          "speed of sound",
+          "beats",
+          "Doppler effect",
+          "organ pipes"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Light Waves",
+        "topics": [
+          "Huygens' principle",
+          "interference",
+          "Young's double slit",
+          "diffraction",
+          "polarisation"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Geometrical Optics",
+        "topics": [
+          "reflection",
+          "refraction",
+          "mirror formula",
+          "lens formula",
+          "total internal reflection"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Optical Instruments",
+        "topics": [
+          "human eye",
+          "microscope",
+          "telescope",
+          "magnifying power"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Dispersion and Spectra",
+        "topics": [
+          "dispersion",
+          "prism",
+          "dispersive power",
+          "spectra"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Speed of Light",
+        "topics": [
+          "measurement of speed of light",
+          "Fizeau method",
+          "Foucault method"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "Photometry",
+        "topics": [
+          "luminous flux",
+          "luminous intensity",
+          "illuminance",
+          "inverse square law"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.vedantu.com/hc-verma-solutions/concepts-of-physics-part-1",
+      "https://byjus.com/jee/hc-verma-solutions",
+      "https://schools.aglasem.com/?p=20314"
+    ],
+    "verified": true,
+    "notes": "22 chapters, printed numbers 1-22; Vedantu and BYJU'S agree on titles and order. classLevel 11 is nominal: Part 1 (mechanics, waves, optics) and Part 2 are both used across classes 11-12 and for JEE; Part 1 also covers class 12 optics. Not a CBSE board book; board set to CBSE as the curriculum it supports."
+  },
+  {
+    "id": "hc-verma-part-2",
+    "source": "catalogue",
+    "series": "HC Verma",
+    "title": "Concepts of Physics Part 2",
+    "spineTitle": "HC Verma Physics Part 2",
+    "authors": [
+      "H. C. Verma"
+    ],
+    "publisher": "Bharati Bhawan",
+    "classLevel": 12,
+    "subject": "physics",
+    "subjectLabel": "Physics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Heat and Temperature",
+        "topics": [
+          "temperature scales",
+          "thermometers",
+          "thermal expansion"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Kinetic Theory of Gases",
+        "topics": [
+          "ideal gas equation",
+          "kinetic interpretation of temperature",
+          "rms speed",
+          "Maxwell distribution"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Calorimetry",
+        "topics": [
+          "specific heat",
+          "latent heat",
+          "principle of calorimetry"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Laws of Thermodynamics",
+        "topics": [
+          "first law of thermodynamics",
+          "internal energy",
+          "heat engines",
+          "second law",
+          "entropy"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Specific Heat Capacities of Gases",
+        "topics": [
+          "Cp and Cv",
+          "isothermal process",
+          "adiabatic process"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Heat Transfer",
+        "topics": [
+          "conduction",
+          "convection",
+          "radiation",
+          "Stefan-Boltzmann law",
+          "Newton's law of cooling"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Electric Field and Potential",
+        "topics": [
+          "Coulomb's law",
+          "electric field",
+          "electric potential",
+          "electric dipole"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Gauss's Law",
+        "topics": [
+          "electric flux",
+          "Gauss's law",
+          "applications of Gauss's law"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Capacitors",
+        "topics": [
+          "capacitance",
+          "parallel plate capacitor",
+          "combination of capacitors",
+          "dielectrics",
+          "energy stored"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Electric Current in Conductors",
+        "topics": [
+          "Ohm's law",
+          "resistivity",
+          "Kirchhoff's laws",
+          "Wheatstone bridge",
+          "RC circuits"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Thermal and Chemical Effects of Electric Current",
+        "topics": [
+          "Joule heating",
+          "Seebeck effect",
+          "electrolysis",
+          "Faraday's laws of electrolysis"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Magnetic Field",
+        "topics": [
+          "magnetic force on moving charge",
+          "force on current-carrying wire",
+          "torque on current loop"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Magnetic Field due to a Current",
+        "topics": [
+          "Biot-Savart law",
+          "Ampere's law",
+          "solenoid",
+          "force between parallel currents"
+        ]
+      },
+      {
+        "n": 14,
+        "title": "Permanent Magnets",
+        "topics": [
+          "magnetic dipole",
+          "Earth's magnetism",
+          "magnetic moment"
+        ]
+      },
+      {
+        "n": 15,
+        "title": "Magnetic Properties of Matter",
+        "topics": [
+          "magnetisation",
+          "diamagnetism",
+          "paramagnetism",
+          "ferromagnetism",
+          "hysteresis"
+        ]
+      },
+      {
+        "n": 16,
+        "title": "Electromagnetic Induction",
+        "topics": [
+          "Faraday's law",
+          "Lenz's law",
+          "motional EMF",
+          "self and mutual inductance"
+        ]
+      },
+      {
+        "n": 17,
+        "title": "Alternating Current",
+        "topics": [
+          "RMS values",
+          "reactance",
+          "impedance",
+          "LCR circuit",
+          "resonance"
+        ]
+      },
+      {
+        "n": 18,
+        "title": "Electromagnetic Waves",
+        "topics": [
+          "displacement current",
+          "Maxwell's equations",
+          "electromagnetic spectrum"
+        ]
+      },
+      {
+        "n": 19,
+        "title": "Electric Current through Gases",
+        "topics": [
+          "discharge through gases",
+          "cathode rays",
+          "thermionic emission"
+        ]
+      },
+      {
+        "n": 20,
+        "title": "Photoelectric Effect and Wave-Particle Duality",
+        "topics": [
+          "photoelectric effect",
+          "work function",
+          "photons",
+          "de Broglie wavelength"
+        ]
+      },
+      {
+        "n": 21,
+        "title": "Bohr's Model and Physics of the Atom",
+        "topics": [
+          "Bohr model",
+          "energy levels",
+          "hydrogen spectrum"
+        ]
+      },
+      {
+        "n": 22,
+        "title": "X-rays",
+        "topics": [
+          "production of X-rays",
+          "continuous and characteristic X-rays",
+          "Moseley's law"
+        ]
+      },
+      {
+        "n": 23,
+        "title": "Semiconductors and Semiconductor Devices",
+        "topics": [
+          "energy bands",
+          "p-n junction",
+          "diode",
+          "transistor",
+          "logic gates"
+        ]
+      },
+      {
+        "n": 24,
+        "title": "The Nucleus",
+        "topics": [
+          "nuclear binding energy",
+          "radioactivity",
+          "half-life",
+          "nuclear fission and fusion"
+        ]
+      },
+      {
+        "n": 25,
+        "title": "The Special Theory of Relativity",
+        "topics": [
+          "postulates of relativity",
+          "time dilation",
+          "length contraction",
+          "mass-energy equivalence"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.vedantu.com/hc-verma-solutions/concepts-of-physics-part-2",
+      "https://byjus.com/jee/hc-verma-solutions",
+      "https://schools.aglasem.com/hc-verma-solutions-chapter-23-heat-temperature/"
+    ],
+    "verified": true,
+    "notes": "25 chapters renumbered 1-25 here; printed chapter numbers are 23-47 (continuing from Part 1), so n = printed number - 22. Vedantu and BYJU'S agree. classLevel 12 is nominal: Part 2 (heat and thermodynamics, electricity and magnetism, modern physics) is also used in class 11 (thermodynamics, kinetic theory) and for JEE."
+  },
+  {
+    "id": "lakhmir-singh-8",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Science for Class 8",
+    "spineTitle": "Lakhmir Singh Science 8",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 8,
+    "subject": "science",
+    "subjectLabel": "Science",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Exploring the Investigative World of Science",
+        "topics": [
+          "scientific method",
+          "observation",
+          "hypothesis",
+          "experiment"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "The Invisible Living World: Beyond Our Naked Eye",
+        "topics": [
+          "microorganisms",
+          "bacteria and fungi",
+          "useful microbes",
+          "harmful microbes"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Health: The Ultimate Treasure",
+        "topics": [
+          "health",
+          "communicable diseases",
+          "non-communicable diseases",
+          "prevention of diseases"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Electricity: Magnetic and Heating Effects",
+        "topics": [
+          "heating effect of current",
+          "magnetic effect of current",
+          "electromagnet"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Exploring Forces",
+        "topics": [
+          "contact forces",
+          "non-contact forces",
+          "friction",
+          "gravitational force"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Pressure, Winds, Storms, and Cyclones",
+        "topics": [
+          "pressure",
+          "air pressure",
+          "winds",
+          "cyclones"
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Particulate Nature of Matter",
+        "topics": [
+          "particles of matter",
+          "states of matter",
+          "interparticle spaces"
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+        "topics": [
+          "elements",
+          "compounds",
+          "mixtures",
+          "separation of mixtures"
+        ]
+      },
+      {
+        "n": 9,
+        "title": "The Amazing World of Solutes, Solvents, and Solutions",
+        "topics": [
+          "solute and solvent",
+          "solubility",
+          "saturated solutions",
+          "concentration"
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Light: Mirrors and Lenses",
+        "topics": [
+          "reflection",
+          "plane and spherical mirrors",
+          "convex and concave lenses",
+          "image formation"
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Keeping Time with the Skies",
+        "topics": [
+          "day and night",
+          "phases of the Moon",
+          "calendar",
+          "seasons"
+        ]
+      },
+      {
+        "n": 12,
+        "title": "How Nature Works in Harmony",
+        "topics": [
+          "ecosystem",
+          "food chains and webs",
+          "interdependence",
+          "decomposers"
+        ]
+      },
+      {
+        "n": 13,
+        "title": "Our Home: Earth, a Unique Life-Sustaining Planet",
+        "topics": [
+          "conditions for life",
+          "atmosphere",
+          "water on Earth",
+          "conservation"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://www.shaalaa.com/textbook-solutions/lakhmir-singh-solutions-science-english-class-8_760",
+      "https://www.teachoo.com/subjects/science/class-8/",
+      "https://www.schandpublishing.com/books/school-books/science/new-lakhmir-singhs-science-class-8/9789369589876/",
+      "https://byjus.com/lakhmir-singh-solutions-class-8-science",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-8-science"
+    ],
+    "verified": false,
+    "notes": "NOT VERIFIED. Two editions exist. The current 'New Lakhmir Singh's Science for class 8' (S. Chand, (c) 2026, ISBN 9789369589876) follows the NCERT Curiosity (2025) book; its 13-chapter list here comes from Shaalaa's Lakhmir Singh Class 8 solutions (seen only via search snippets, page returned 403; chapters 2, 3, 8, 9 titles were truncated and completed with the matching NCERT Curiosity titles). Teachoo files 'Lakhmir Singh Concepts and Questions' under the Curiosity chapters, which supports but does not independently list this order. The publisher page has no table of contents. The older edition (pre-2025, old NCERT) has 18 chapters, confirmed by BYJU'S and Aakash: Crop Production and Management; Microorganisms: Friend and Foe; Synthetic Fibres and Plastics; Materials: Metals and Non-Metals; Coal and Petroleum; Combustion and Flame; Conservation of Plants and Animals; Cell Structure and Functions; Reproduction in Animals; Reaching the Age of Adolescence; Force and Pressure; Friction; Sound; Chemical Effects of Electric Current; Some Natural Phenomena; Light; Stars and the Solar System; Pollution of Air and Water."
+  },
+  {
+    "id": "lakhmir-singh-9-physics",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Physics for Class 9",
+    "spineTitle": "Lakhmir Singh Physics 9",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 9,
+    "subject": "physics",
+    "subjectLabel": "Physics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Motion",
+        "topics": [
+          "distance and displacement",
+          "speed and velocity",
+          "acceleration",
+          "equations of motion",
+          "uniform circular motion"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Force and Laws of Motion",
+        "topics": [
+          "inertia",
+          "Newton's laws of motion",
+          "momentum",
+          "conservation of momentum"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Gravitation",
+        "topics": [
+          "universal law of gravitation",
+          "free fall",
+          "mass and weight",
+          "thrust and pressure",
+          "buoyancy"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Work and Energy",
+        "topics": [
+          "work",
+          "kinetic energy",
+          "potential energy",
+          "conservation of energy",
+          "power"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Sound",
+        "topics": [
+          "propagation of sound",
+          "characteristics of sound waves",
+          "echo",
+          "ultrasound"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/lakhmir-singh-solutions-class-9-physics/",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-9/physics/chapter-1-motion"
+    ],
+    "verified": true,
+    "notes": "BYJU'S and Aakash Lakhmir Singh solutions agree on titles and order. Neither page states an edition year, and no source showed the 2025-26 or 2026-27 printed contents; NCERT's 2023 rationalisation and the new NCERT Class 9 book (2026-27) may change what the latest printing carries."
+  },
+  {
+    "id": "lakhmir-singh-9-chemistry",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Chemistry for Class 9",
+    "spineTitle": "Lakhmir Singh Chemistry 9",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 9,
+    "subject": "chemistry",
+    "subjectLabel": "Chemistry",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Matter in Our Surroundings",
+        "topics": [
+          "states of matter",
+          "change of state",
+          "evaporation",
+          "latent heat"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Is Matter Around Us Pure?",
+        "topics": [
+          "mixtures",
+          "solutions",
+          "colloids and suspensions",
+          "separation techniques"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Atoms and Molecules",
+        "topics": [
+          "laws of chemical combination",
+          "atomic mass",
+          "molecules and ions",
+          "mole concept"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Structure of the Atom",
+        "topics": [
+          "subatomic particles",
+          "Rutherford model",
+          "Bohr model",
+          "valency",
+          "isotopes"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/lakhmir-singh-solutions-class-9-chemistry/",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-9/chemistry/chapter-1-matter-in-our-surroundings"
+    ],
+    "verified": true,
+    "notes": "BYJU'S and Aakash Lakhmir Singh solutions agree on titles and order. Neither page states an edition year, and no source showed the 2025-26 or 2026-27 printed contents; NCERT's 2023 rationalisation and the new NCERT Class 9 book (2026-27) may change what the latest printing carries."
+  },
+  {
+    "id": "lakhmir-singh-9-biology",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Biology for Class 9",
+    "spineTitle": "Lakhmir Singh Biology 9",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 9,
+    "subject": "biology",
+    "subjectLabel": "Biology",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Improvement in Food Resources",
+        "topics": [
+          "crop variety improvement",
+          "crop production management",
+          "animal husbandry"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "The Fundamental Unit of Life",
+        "topics": [
+          "cell theory",
+          "cell membrane",
+          "cell organelles",
+          "prokaryotic and eukaryotic cells"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Tissues",
+        "topics": [
+          "plant tissues",
+          "meristematic tissue",
+          "animal tissues",
+          "epithelial and connective tissue"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Diversity in Living Organisms",
+        "topics": [
+          "classification",
+          "five kingdom system",
+          "plant groups",
+          "animal phyla"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Why Do We Fall Ill?",
+        "topics": [
+          "health and disease",
+          "infectious diseases",
+          "modes of transmission",
+          "prevention"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Natural Resources",
+        "topics": [
+          "air and water",
+          "biogeochemical cycles",
+          "soil formation",
+          "ozone layer"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/lakhmir-singh-solutions-class-9-biology/",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-9/biology/chapter-1-improvement-in-food-resources"
+    ],
+    "verified": true,
+    "notes": "BYJU'S and Aakash Lakhmir Singh solutions agree on titles and order. Neither page states an edition year, and no source showed the 2025-26 or 2026-27 printed contents; NCERT's 2023 rationalisation and the new NCERT Class 9 book (2026-27) may change what the latest printing carries. Improvement in Food Resources, Diversity in Living Organisms and Natural Resources were dropped from the CBSE syllabus in the 2023 rationalisation; whether the latest printing still carries them was not confirmed."
+  },
+  {
+    "id": "lakhmir-singh-10-physics",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Physics for Class 10",
+    "spineTitle": "Lakhmir Singh Physics 10",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 10,
+    "subject": "physics",
+    "subjectLabel": "Physics",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Electricity",
+        "topics": [
+          "electric current",
+          "potential difference",
+          "Ohm's law",
+          "resistance in series and parallel",
+          "heating effect"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Magnetic Effects of Electric Current",
+        "topics": [
+          "magnetic field lines",
+          "field due to current",
+          "Fleming's left-hand rule",
+          "electromagnetic induction",
+          "domestic circuits"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Sources of Energy",
+        "topics": [
+          "conventional sources",
+          "fossil fuels",
+          "renewable energy",
+          "nuclear energy"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Reflection of Light",
+        "topics": [
+          "laws of reflection",
+          "spherical mirrors",
+          "mirror formula",
+          "magnification"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Refraction of Light",
+        "topics": [
+          "laws of refraction",
+          "refractive index",
+          "spherical lenses",
+          "lens formula",
+          "power of a lens"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "The Human Eye and the Colourful World",
+        "topics": [
+          "human eye",
+          "defects of vision",
+          "dispersion",
+          "scattering of light"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/lakhmir-singh-solutions-class-10-physics/",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-10/physics/chapter-1-electricity"
+    ],
+    "verified": true,
+    "notes": "BYJU'S and Aakash Lakhmir Singh solutions agree on titles and order. Neither page states an edition year; the S. Chand and retailer listings for the 2025-26/2026-27 printings show no contents. Sources of Energy was removed from the CBSE syllabus in the 2023 rationalisation; whether the latest printing still has it was not confirmed."
+  },
+  {
+    "id": "lakhmir-singh-10-chemistry",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Chemistry for Class 10",
+    "spineTitle": "Lakhmir Singh Chemistry 10",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 10,
+    "subject": "chemistry",
+    "subjectLabel": "Chemistry",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Chemical Reactions and Equations",
+        "topics": [
+          "balancing equations",
+          "types of reactions",
+          "oxidation and reduction",
+          "corrosion and rancidity"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Acids, Bases and Salts",
+        "topics": [
+          "acids and bases",
+          "pH scale",
+          "neutralisation",
+          "common salts"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Metals and Non-metals",
+        "topics": [
+          "properties of metals",
+          "reactivity series",
+          "ionic compounds",
+          "extraction of metals"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Carbon and Its Compounds",
+        "topics": [
+          "covalent bonding",
+          "hydrocarbons",
+          "functional groups",
+          "soaps and detergents"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Periodic Classification of Elements",
+        "topics": [
+          "Dobereiner's triads",
+          "Mendeleev's periodic table",
+          "modern periodic table",
+          "periodic trends"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/lakhmir-singh-solutions-class-10-chemistry/",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-10/chemistry/chapter-1-chemical-reactions-and-equations"
+    ],
+    "verified": true,
+    "notes": "BYJU'S and Aakash Lakhmir Singh solutions agree on titles and order. Neither page states an edition year; the S. Chand and retailer listings for the 2025-26/2026-27 printings show no contents. Periodic Classification of Elements was removed from the CBSE syllabus in the 2023 rationalisation; whether the latest printing still has it was not confirmed."
+  },
+  {
+    "id": "lakhmir-singh-10-biology",
+    "source": "catalogue",
+    "series": "Lakhmir Singh",
+    "title": "Biology for Class 10",
+    "spineTitle": "Lakhmir Singh Biology 10",
+    "authors": [
+      "Lakhmir Singh",
+      "Manjit Kaur"
+    ],
+    "publisher": "S. Chand",
+    "classLevel": 10,
+    "subject": "biology",
+    "subjectLabel": "Biology",
+    "language": "en",
+    "board": "CBSE",
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Life Processes",
+        "topics": [
+          "nutrition",
+          "respiration",
+          "transportation",
+          "excretion"
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Control and Coordination",
+        "topics": [
+          "nervous system",
+          "reflex action",
+          "plant hormones",
+          "human hormones"
+        ]
+      },
+      {
+        "n": 3,
+        "title": "How Do Organisms Reproduce?",
+        "topics": [
+          "asexual reproduction",
+          "sexual reproduction in plants",
+          "human reproductive system",
+          "reproductive health"
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Heredity and Evolution",
+        "topics": [
+          "Mendel's experiments",
+          "inheritance",
+          "sex determination",
+          "evolution"
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Our Environment",
+        "topics": [
+          "ecosystem",
+          "food chains",
+          "trophic levels",
+          "ozone depletion",
+          "waste management"
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Management of Natural Resources",
+        "topics": [
+          "conservation",
+          "forests and wildlife",
+          "water harvesting",
+          "coal and petroleum"
+        ]
+      }
+    ],
+    "sourceUrls": [
+      "https://byjus.com/lakhmir-singh-solutions-class-10-biology/",
+      "https://www.aakash.ac.in/book-solutions/lakhmir-singh-solutions/class-10/biology/chapter-1-life-process"
+    ],
+    "verified": true,
+    "notes": "BYJU'S and Aakash Lakhmir Singh solutions agree on titles and order. Neither page states an edition year; the S. Chand and retailer listings for the 2025-26/2026-27 printings show no contents. Management of Natural Resources and the evolution part of Heredity and Evolution were removed from the CBSE syllabus in the 2023 rationalisation (NCERT now titles the chapter 'Heredity'); whether the latest printing reflects this was not confirmed."
+  }
+]

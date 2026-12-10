@@ -1,0 +1,28 @@
+{
+  "id": "johnson-ee-fundamentals",
+  "title": "Fundamentals of Electrical Engineering I",
+  "spineTitle": "Electrical Engineering I",
+  "authors": ["Don H. Johnson"],
+  "publisher": "Rice University / LibreTexts",
+  "collection": "ee",
+  "department": "ee",
+  "departments": ["ee", "ece"],
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "sourceUrl": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fundamentals_of_Electrical_Engineering_I_(Johnson)",
+  "credit": "Fundamentals of Electrical Engineering I by Don H. Johnson, CC BY 3.0",
+  "attribution": "Fundamentals of Electrical Engineering I by Don H. Johnson (Rice University), licensed under Creative Commons Attribution 3.0 Unported (CC BY 3.0).",
+  "licenceEvidence": {
+    "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Fundamentals_of_Electrical_Engineering_I_(Johnson)",
+    "quote": "Content licensed under Creative Commons Attribution 3.0 Unported (CC BY 3.0) from Connexions / Rice University.",
+    "readOn": "2026-12-09"
+  },
+  "subject": "circuits",
+  "subjectLabel": "Circuits & Electrical Systems",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://eng.libretexts.org/@api/deki/files/58891/Fundamentals-of-Electrical-Engineering-I.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

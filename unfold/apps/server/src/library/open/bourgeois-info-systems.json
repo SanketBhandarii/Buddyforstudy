@@ -1,0 +1,28 @@
+{
+  "id": "bourgeois-info-systems",
+  "title": "Information Systems for Business and Beyond",
+  "spineTitle": "Information Systems",
+  "authors": ["David T. Bourgeois"],
+  "publisher": "Saylor Academy",
+  "collection": "it",
+  "department": "it",
+  "departments": ["it", "cse"],
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://opentextbook.site/informationsystems2019/",
+  "credit": "Information Systems for Business and Beyond by David T. Bourgeois, CC BY 4.0",
+  "attribution": "Information Systems for Business and Beyond (2019 edition) by David T. Bourgeois, licensed under CC BY 4.0.",
+  "licenceEvidence": {
+    "url": "https://opentextbook.site/informationsystems2019/",
+    "quote": "Information Systems for Business and Beyond is licensed under a Creative Commons Attribution 4.0 International License.",
+    "readOn": "2026-12-09"
+  },
+  "subject": "software-engineering",
+  "subjectLabel": "Software Engineering & IT",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://opentextbook.site/informationsystems2019/wp-content/uploads/2019/03/Information-Systems-for-Business-and-Beyond-2019.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

@@ -1,0 +1,71 @@
+/* Trust and safety: the "report a mistake" sheet, the microphone explanation, the "Your data" page. Tokens from
+   index.css only; the sheets reuse the quiz card (learn.css). */
+.trust-card { gap: var(--space-3); }
+.trust-card h2 { font-size: 26px; }
+.trust-lede { color: var(--pencil-soft); font-size: 17px; }
+.trust-small { color: var(--pencil-soft); font-size: 16px; line-height: 1.4; }
+.trust-about { font-size: 18px; }
+.trust-form { display: grid; gap: var(--space-3); }
+
+/* what is wrong: big radio cards, the chosen one ticked and outlined (never colour alone) */
+.trust-choices { border: 0; margin: 0; padding: 0; display: grid; gap: var(--space-2); min-width: 0; }
+.trust-choices legend { font-family: var(--font-head); font-weight: 700; font-size: 22px; margin-bottom: var(--space-2); padding: 0; }
+.trust-choice { display: flex; align-items: center; gap: var(--space-3); min-height: 48px; padding: 8px 14px; background: var(--white); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); box-shadow: var(--shadow-faint); cursor: pointer; font-size: 19px; line-height: 1.25; }
+.trust-choice input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--pen); }
+.trust-choice:hover { background: var(--postit); }
+.trust-choice.on { background: var(--postit); border-width: 3px; box-shadow: var(--shadow-sm); font-weight: 700; }
+.trust-choice:has(input:focus-visible) { outline: 3px dashed var(--pen); outline-offset: 3px; }
+
+.trust-note-label { font-family: var(--font-head); font-weight: 700; font-size: 19px; }
+.trust-note { width: 100%; min-height: 88px; resize: vertical; padding: 10px 12px; font: inherit; font-size: 18px; color: var(--pencil); background: var(--white); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); }
+.trust-note:focus-visible { outline: 3px dashed var(--pen); outline-offset: 3px; }
+.trust-error { display: flex; align-items: center; gap: var(--space-2); color: var(--marker-deep); font-weight: 700; }
+.trust-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.trust-actions .primary { font-size: 20px; padding: 10px 22px; }
+.trust-done { display: grid; gap: var(--space-3); justify-items: start; }
+
+/* the microphone explanation */
+.trust-points { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.trust-points li { display: flex; gap: var(--space-3); align-items: flex-start; font-size: 18px; line-height: 1.4; }
+.trust-points svg { flex: none; margin-top: 2px; color: var(--pen); }
+.trust-inline { display: grid; gap: var(--space-3); padding: var(--space-3); background: var(--white); border: 2px dashed var(--pencil); border-radius: var(--wobbly-sm); }
+.trust-inline h3 { font-size: 22px; }
+
+/* the lesson: the flag in the top bar, and the note when the tutor stopped on purpose */
+.report-button { flex: none; }
+.caption.tutor-rest { background: var(--postit); }
+@media (max-width: 400px) { .top-bar .report-button, .story-top .report-button { width: 44px; height: 44px; } }
+
+/* Your data */
+.data-page { max-width: 760px; margin: 0 auto; padding: var(--space-6) var(--space-4) var(--space-6); display: grid; gap: var(--space-5); }
+.data-head h1 { font-size: 44px; transform: rotate(-1deg); transform-origin: left; }
+.data-lede { margin-top: var(--space-3); font-size: 21px; line-height: 1.45; max-width: 60ch; }
+.data-wait { color: var(--pencil-soft); }
+.data-card { display: grid; gap: var(--space-3); padding: var(--space-5); background: var(--white); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); box-shadow: var(--shadow); }
+.data-card h2 { font-size: 28px; }
+.data-card.data-delete { border-style: dashed; border-color: var(--marker-deep); }
+.data-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.data-list li { display: flex; gap: var(--space-3); align-items: flex-start; font-size: 19px; line-height: 1.4; }
+.data-list svg { flex: none; margin-top: 2px; }
+.data-plain { margin: 0; padding-left: 1.3em; display: grid; gap: var(--space-2); line-height: 1.45; }
+.data-plain li::marker { color: var(--marker); }
+.data-card a, .trust-card a { color: var(--pen); text-underline-offset: 4px; }
+/* deleting: the deep marker, a trash can and the words carry it, not the colour alone */
+.primary.danger-button { background: var(--marker-deep); color: var(--white); }
+.primary.danger-button:hover:not(:disabled) { background: var(--pencil); color: var(--white); }
+.postit.danger-note { background: var(--marker-wash); }
+.trust-check { display: flex; align-items: center; gap: var(--space-3); min-height: 48px; font-size: 19px; cursor: pointer; }
+.trust-check input { width: 24px; height: 24px; margin: 0; flex: none; accent-color: var(--pen); }
+.trust-check:has(input:focus-visible) { outline: 3px dashed var(--pen); outline-offset: 3px; }
+.trust-local { justify-self: start; min-height: 44px; }
+
+@media (max-width: 600px) {
+  .data-page { padding: var(--space-5) var(--space-3); gap: var(--space-4); }
+  .data-head h1 { font-size: 34px; }
+  .data-lede { font-size: 19px; }
+  .data-card { padding: var(--space-4); }
+  .data-card h2 { font-size: 24px; }
+  .trust-choice { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .data-head h1 { transform: none; } }
+:root[data-motion="reduced"] .data-head h1 { transform: none; }

@@ -1,0 +1,28 @@
+{
+  "id": "peterson-davie-networks",
+  "title": "Computer Networks: A Systems Approach",
+  "spineTitle": "Computer Networks",
+  "authors": ["Larry L. Peterson", "Bruce S. Davie"],
+  "publisher": "Systems Approach LLC",
+  "collection": "cse",
+  "department": "cse",
+  "departments": ["cse", "it"],
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://book.systemsapproach.org/",
+  "credit": "Computer Networks: A Systems Approach by Larry L. Peterson & Bruce S. Davie, CC BY 4.0",
+  "attribution": "Computer Networks: A Systems Approach by Larry L. Peterson and Bruce S. Davie, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+  "licenceEvidence": {
+    "url": "https://book.systemsapproach.org/",
+    "quote": "This work is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).",
+    "readOn": "2026-12-09"
+  },
+  "subject": "computer-networks",
+  "subjectLabel": "Computer Networks",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://book.systemsapproach.org/book.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "baraniuk-signals-systems",
+  "title": "Signals and Systems",
+  "spineTitle": "Signals & Systems",
+  "authors": ["Richard G. Baraniuk"],
+  "publisher": "Rice University / OpenStax CNX",
+  "collection": "ece",
+  "department": "ece",
+  "departments": ["ece", "ee"],
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Signals_and_Systems_(Baraniuk_et_al.)",
+  "credit": "Signals and Systems by Richard G. Baraniuk et al., CC BY 4.0",
+  "attribution": "Signals and Systems by Richard G. Baraniuk et al. (Rice University), licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+  "licenceEvidence": {
+    "url": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Signals_and_Systems_(Baraniuk_et_al.)",
+    "quote": "This text is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).",
+    "readOn": "2026-12-09"
+  },
+  "subject": "signals-systems",
+  "subjectLabel": "Signals & Systems",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://eng.libretexts.org/@api/deki/files/59001/Signals-and-Systems.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

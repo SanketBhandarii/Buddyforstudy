@@ -1,0 +1,28 @@
+{
+  "id": "watt-database-design",
+  "title": "Database Design (2nd Edition)",
+  "spineTitle": "Database Design",
+  "authors": ["Adrienne Watt", "Nelson Eng"],
+  "publisher": "BCcampus OpenEd",
+  "collection": "cse",
+  "department": "cse",
+  "departments": ["cse", "it"],
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://opentextbc.ca/dbdesign01/",
+  "credit": "Database Design by Adrienne Watt & Nelson Eng, BCcampus, CC BY 4.0",
+  "attribution": "Database Design (2nd Edition) by Adrienne Watt and Nelson Eng is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).",
+  "licenceEvidence": {
+    "url": "https://opentextbc.ca/dbdesign01/",
+    "quote": "Database Design - 2nd Edition by Adrienne Watt and Nelson Eng is licensed under a Creative Commons Attribution 4.0 International License.",
+    "readOn": "2026-12-09"
+  },
+  "subject": "dbms",
+  "subjectLabel": "Database Management Systems",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://opentextbc.ca/dbdesign01/open/download?type=pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

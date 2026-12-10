@@ -1,0 +1,28 @@
+{
+  "id": "openstax-data-science",
+  "title": "Principles of Data Science & AI",
+  "spineTitle": "Data Science & AI",
+  "authors": ["OpenStax Contributors"],
+  "publisher": "OpenStax",
+  "collection": "cse",
+  "department": "cse",
+  "departments": ["cse", "it"],
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourceUrl": "https://openstax.org/details/books/principles-data-science",
+  "credit": "Principles of Data Science by OpenStax, CC BY 4.0",
+  "attribution": "Principles of Data Science by OpenStax, licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+  "licenceEvidence": {
+    "url": "https://openstax.org/books/principles-data-science/pages/preface",
+    "quote": "Textbook content is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).",
+    "readOn": "2026-12-09"
+  },
+  "subject": "artificial-intelligence",
+  "subjectLabel": "Artificial Intelligence",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://assets.openstax.org/oscms-prodcms/media/documents/Principles_of_Data_Science_-_WEB.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

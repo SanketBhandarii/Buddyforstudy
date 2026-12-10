@@ -1,0 +1,28 @@
+{
+  "id": "ellingson-electromagnetics",
+  "title": "Electromagnetics, Volume 1",
+  "spineTitle": "Electromagnetics",
+  "authors": ["Steven W. Ellingson"],
+  "publisher": "Virginia Tech Publishing",
+  "collection": "ece",
+  "department": "ece",
+  "departments": ["ece", "ee"],
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://doi.org/10.21061/electromagnetics-vol-1",
+  "credit": "Electromagnetics Vol. 1 by Steven W. Ellingson, Virginia Tech Publishing, CC BY-SA 4.0",
+  "attribution": "Electromagnetics, Volume 1 by Steven W. Ellingson, licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).",
+  "licenceEvidence": {
+    "url": "https://doi.org/10.21061/electromagnetics-vol-1",
+    "quote": "Electromagnetics Vol. 1 by Steven W. Ellingson is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.",
+    "readOn": "2026-12-09"
+  },
+  "subject": "electromagnetics",
+  "subjectLabel": "Electromagnetics",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://vtechworks.lib.vt.edu/bitstream/handle/10919/84164/Electromagnetics_Vol_1_v1_2018.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

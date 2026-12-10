@@ -1,0 +1,41 @@
+# Dependencies & build outputs
+node_modules/
+.pnpm-store/
+dist/
+build/
+.vite/
+*.log
+*.tsbuildinfo
+coverage/
+.turbo/
+
+# Secrets & local environment overrides (never commit API keys)
+.env
+.env.*
+!.env.example
+*.local
+
+# Local server storage & runtime state
+.data/
+**/.data/
+eval/output/
+eval/pages/private/
+eval/pages-ncert/
+
+# Large PDFs & rendered textbook page assets (generated locally via ingest script)
+data/
+unfold/data/
+living-textbook/
+
+# Desk kit previews
+booth/.preview-data/
+booth/src/.html/
+booth/book/
+booth/print/
+booth/.preview-server.log
+booth/video/raw/
+booth/video/made/
+
+# OS files
+.DS_Store
+Thumbs.db

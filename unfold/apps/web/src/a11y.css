@@ -1,0 +1,123 @@
+/* Accessibility: what the reader's settings change everywhere (lib/a11y.ts writes the data attributes on <html>), and
+   the pieces that belong to no one screen (skip link, focus ring, reading ruler, the settings panel, word-lit captions).
+   Only tokens from index.css. A reader who changes nothing gets none of the rules under :root[data-...]. */
+
+/* ---- for screen readers only, and the way past the header */
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.lt-skip { position: fixed; left: var(--space-3); top: -80px; z-index: 100; background: var(--postit); color: var(--pencil); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); padding: 8px 14px; box-shadow: var(--shadow-sm); font-family: var(--font-head); font-weight: 700; }
+.lt-skip:focus { top: calc(var(--space-2) + var(--safe-top)); }
+/* the public pages bring their own skip link */
+:root:has(.skip-link) .lt-skip { display: none; }
+
+/* ---- one focus ring for everything that can take focus */
+a:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible, [role="button"]:focus-visible, [role="radio"]:focus-visible, [role="switch"]:focus-visible { outline: 3px dashed var(--pen); outline-offset: 3px; }
+main:focus-visible, [tabindex="-1"]:focus-visible { outline: none; }
+:root[data-contrast="high"] :focus-visible { outline: 4px solid var(--pen) !important; outline-offset: 3px; box-shadow: 0 0 0 7px var(--white) !important; }
+
+/* ---- reading: clear fonts and room between letters, words and lines (line height: lib/a11y.ts scaleText) */
+:root[data-font="dyslexia"] { --font-head: "Lexend", "Noto Sans Devanagari", system-ui, sans-serif; --font-body: "Lexend", "Noto Sans Devanagari", system-ui, sans-serif; }
+:root[data-font="legible"] { --font-head: "Atkinson Hyperlegible Next", "Noto Sans Devanagari", system-ui, sans-serif; --font-body: "Atkinson Hyperlegible Next", "Noto Sans Devanagari", system-ui, sans-serif; }
+:root[data-font="dyslexia"] body, :root[data-font="legible"] body { font-weight: 400; }
+/* a clear face reads best upright: the hand-drawn tilt of notes and buttons goes */
+:root[data-font="dyslexia"] :is(.title-pill, .chip, .note-pill, .caption, .postit, .gen-words, .wordmark), :root[data-font="legible"] :is(.title-pill, .chip, .note-pill, .caption, .postit, .gen-words, .wordmark) { transform: none; rotate: none; }
+:root[data-spacing="wide"] body { letter-spacing: 0.06em; word-spacing: 0.16em; }
+:root[data-spacing="wide"] :is(p, li, .caption, .note, .lede) { max-width: 68ch; }
+:root[data-spacing="wide"] p + p { margin-top: 0.6em; }
+
+/* the reading ruler: a clear band over the line being read, the rest of the screen a little dimmer */
+.lt-ruler { --band: var(--ruler-h, calc(2.2em * var(--text-size, 1) + 12px)); position: fixed; left: 0; right: 0; top: calc(var(--ruler-y, 40vh) - var(--band) / 2); height: var(--band); box-sizing: content-box; margin-top: -3px; z-index: 90; pointer-events: none; border-top: 3px solid var(--pen); border-bottom: 3px solid var(--pen); box-shadow: 0 0 0 100vmax color-mix(in srgb, var(--pencil) 28%, transparent); transition: top 80ms linear; }
+:root[data-motion="reduced"] .lt-ruler { transition: none; }
+
+/* ---- calm: nothing moves on its own; at most a short fade */
+:root[data-motion="reduced"] *, :root[data-motion="reduced"] *::before, :root[data-motion="reduced"] *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+:root[data-motion="reduced"] .page-canvas { clip-path: none; transition: opacity 200ms linear !important; }
+:root[data-motion="reduced"] .experience.on-camera.found .page-layer::after { border-color: color-mix(in srgb, var(--marker) 85%, transparent); }
+
+/* ---- pictures of the page are recoloured for the reader's colour vision (filters: lib/a11y.ts) */
+:root[data-cvd="protanopia"] :is(.page-photo, .lt-recolour) { filter: url(#lt-recolour-protanopia); }
+:root[data-cvd="deuteranopia"] :is(.page-photo, .lt-recolour) { filter: url(#lt-recolour-deuteranopia); }
+:root[data-cvd="tritanopia"] :is(.page-photo, .lt-recolour) { filter: url(#lt-recolour-tritanopia); }
+
+/* ---- high contrast: no paper grain, heavier lines, solid outlines on every control */
+:root[data-contrast="high"] .paper, :root[data-contrast="high"] body { background-image: none !important; }
+:root[data-contrast="high"] :is(.primary, .secondary, .pill, .round, .chip, .seal, .caption, .title-pill, .note-pill, .card, .knob-panel, .quiz-option, .a11y-choice, .a11y-preset, .search-bar) { border-width: 3px; border-style: solid; }
+:root[data-contrast="high"] :is(.muted, .note) { color: var(--pencil-soft); }
+:root[data-contrast="high"] .link { text-decoration-style: solid; text-decoration-thickness: 2px; }
+
+/* ---- patterns: every state that colour shows is also shown by a shape or a word */
+:root[data-patterns="on"] :is(.pill.on, .chip.on, .round.on, .a11y-choice[aria-checked="true"]) { background-image: repeating-linear-gradient(-45deg, transparent 0 6px, color-mix(in srgb, var(--pencil) 22%, transparent) 6px 8px); }
+:root[data-patterns="on"] .dots span.on { border-radius: 2px; transform: rotate(45deg) scale(1.3); }
+:root[data-patterns="on"] .quiz-option.wrong { background-image: repeating-linear-gradient(45deg, transparent 0 7px, color-mix(in srgb, var(--marker) 30%, transparent) 7px 9px); border-style: dashed; }
+:root[data-patterns="on"] .quiz-option.right { border-width: 4px; }
+:root[data-patterns="on"] .seal.warn { border-style: dashed; }
+:root[data-patterns="on"] .seal.bad { border-style: dotted; border-width: 3.5px; }
+
+/* ---- captions: the word being spoken is lit like a highlighter stroke */
+.cap-word { border-radius: 4px; padding: 0 1px; transition: background-color 120ms linear; }
+.cap-word.spoken { color: var(--pencil); }
+.cap-word.ahead { color: var(--pencil-soft); }
+.cap-word.now { background: var(--postit); box-shadow: 0 0 0 2px var(--postit); color: var(--pencil); text-decoration: underline 3px var(--marker); text-underline-offset: 4px; }
+:root[data-contrast="high"] .cap-word.now { background: var(--pencil); color: var(--white); box-shadow: 0 0 0 2px var(--pencil); text-decoration: none; }
+/* captions on for everything: larger and never clipped to three lines when the reader asked for captions */
+:root[data-captions="off"] .caption { display: none; }
+/* with words lit, the caption scrolls itself to the line being spoken (CaptionWords) */
+:root[data-words="on"] .caption-clip { justify-content: flex-start; }
+
+/* ---- the settings: a panel that opens in place, and the same settings on /settings/accessibility */
+.a11y-back { position: fixed; inset: 0; z-index: 70; background: color-mix(in srgb, var(--pencil) 40%, transparent); display: flex; justify-content: flex-end; }
+.a11y-panel { position: relative; width: min(460px, 100%); height: 100%; overflow-y: auto; background: var(--paper); color: var(--pencil); border-left: 3px solid var(--pencil); box-shadow: -6px 0 0 0 var(--pencil); padding: calc(var(--space-4) + var(--safe-top)) var(--space-4) calc(var(--space-6) + var(--safe-bottom)); display: grid; gap: var(--space-4); align-content: start; animation: a11y-in var(--standard) var(--ease-out) 1; }
+@keyframes a11y-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+.a11y-panel-head { display: flex; align-items: center; gap: var(--space-3); }
+.a11y-panel-head h2 { flex: 1; font-size: 30px; }
+@media (max-width: 600px) {
+  .a11y-back { align-items: flex-end; }
+  .a11y-panel { height: auto; max-height: 92dvh; width: 100%; border-left: 0; border-top: 3px solid var(--pencil); border-radius: 28px 60px 0 0 / 40px 28px 0 0; box-shadow: none; }
+}
+.a11y-settings { display: grid; gap: var(--space-5); }
+.a11y-settings :is(h2, h3) { font-size: 24px; margin-bottom: var(--space-2); }
+.a11y-lede { color: var(--pencil-soft); font-size: 18px; }
+.a11y-presets { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--space-3); }
+.a11y-preset { display: grid; grid-template-columns: auto 1fr; gap: 2px var(--space-3); align-items: start; text-align: left; background: var(--white); color: var(--pencil); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); box-shadow: var(--shadow-sm); padding: 12px 14px; min-height: 44px; }
+.a11y-preset svg { grid-row: span 2; margin-top: 2px; color: var(--pen); }
+.a11y-preset b { font-family: var(--font-head); font-size: 20px; line-height: 1.2; }
+.a11y-preset span { color: var(--pencil-soft); font-size: 15px; line-height: 1.3; }
+.a11y-preset[aria-pressed="true"] { background: var(--postit); box-shadow: var(--shadow); }
+.a11y-preset[aria-pressed="true"] b::after { content: " (on)"; font-family: var(--font-body); font-weight: 400; font-size: 16px; color: var(--pen); }
+.a11y-preset:hover { transform: translate(1px, 1px); box-shadow: 2px 2px 0 0 var(--pencil); }
+.a11y-group { border: 0; margin: 0; padding: 0; display: grid; gap: var(--space-2); min-width: 0; }
+.a11y-group .legend { font-family: var(--font-head); font-weight: 700; font-size: 19px; padding: 0; margin-bottom: var(--space-1); }
+.a11y-group .hint { color: var(--pencil-soft); font-size: 15px; }
+.a11y-choices { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.a11y-choice { min-height: 44px; padding: 6px 14px; background: var(--white); color: var(--pencil); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); box-shadow: var(--shadow-faint); font-size: 17px; display: inline-flex; align-items: center; gap: var(--space-2); }
+.a11y-choice[aria-checked="true"] { background: var(--pen); color: var(--white); box-shadow: var(--shadow-sm); }
+.a11y-choice[aria-checked="true"]::before { content: ""; width: 8px; height: 14px; border: solid currentColor; border-width: 0 3px 3px 0; transform: rotate(45deg) translate(-1px, -2px); }
+.a11y-switch { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); min-height: 48px; padding: 8px 12px; background: var(--white); color: var(--pencil); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); text-align: left; width: 100%; font-size: 17px; }
+.a11y-switch .label { flex: 1; display: grid; gap: 2px; }
+.a11y-switch .label small { color: var(--pencil-soft); font-size: 14px; }
+.a11y-switch .knob { flex: none; position: relative; width: 52px; height: 30px; border: 2.5px solid var(--pencil); border-radius: 16px; background: var(--paper-deep); }
+.a11y-switch .knob::after { content: ""; position: absolute; top: 3px; left: 3px; width: 19px; height: 19px; border-radius: 50%; background: var(--white); border: 2px solid var(--pencil); transition: left var(--fast) var(--ease-out); }
+.a11y-switch[aria-checked="true"] .knob { background: var(--pen); }
+.a11y-switch[aria-checked="true"] .knob::after { left: 25px; }
+.a11y-switch .state { font-size: 14px; color: var(--pencil-soft); min-width: 2em; text-align: right; }
+.a11y-switches { display: grid; gap: var(--space-2); }
+.a11y-preview { background: var(--white); color: var(--pencil); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); box-shadow: var(--shadow); padding: var(--space-4); display: grid; gap: var(--space-3); }
+.a11y-preview .tag { justify-self: start; background: var(--postit); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); padding: 2px 10px; font-family: var(--font-head); font-weight: 700; font-size: 15px; }
+.a11y-preview svg { width: 100%; max-width: 380px; height: auto; justify-self: center; }
+.a11y-preview .caption-preview { background: var(--white); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); padding: 10px 14px; font-size: 19px; box-shadow: var(--shadow-sm); }
+@media (min-width: 980px) {
+  .a11y-page .a11y-settings { grid-template-columns: minmax(0, 1fr) 360px; column-gap: var(--space-6); }
+  .a11y-page .a11y-settings > :first-child { grid-column: 1 / -1; }
+  .a11y-page .a11y-settings > .a11y-preview { grid-column: 2; grid-row: 2 / span 5; position: sticky; top: var(--space-4); align-self: start; }
+  .a11y-page .a11y-settings > :not(:first-child):not(.a11y-preview) { grid-column: 1; }
+}
+.a11y-preview p { font-size: 18px; }
+.a11y-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+.a11y-page { max-width: 880px; }
+.a11y-page h1 { font-size: clamp(34px, 6vw, 46px); }
+
+/* ---- a question typed to the tutor (hard of hearing, or a quiet room) */
+.ask-form { display: flex; gap: var(--space-2); width: 100%; align-items: center; }
+.ask-input { flex: 1; min-width: 0; min-height: 46px; padding: 8px 14px; background: var(--white); color: var(--pencil); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); box-shadow: var(--shadow-sm); font: inherit; font-size: 18px; }
+.ask-input::placeholder { color: var(--pencil-soft); }
+.ask-input:focus-visible { outline: 3px dashed var(--pen); outline-offset: 3px; border-color: var(--pen); }
+:root[data-contrast="high"] .quiz-option.dim { opacity: 1; }

@@ -1,0 +1,21 @@
+**/node_modules
+**/dist
+**/.data
+**/uploads
+.git
+docs
+spikes/tracking/src
+spikes/tracking/server
+spikes/tracking/index.html
+**/public/dev
+eval/output
+eval/pages
+# the library, agent worktrees, test pages and secrets never go into the image
+data
+.claude
+eval/pages-ncert
+**/.env
+**/.env.*
+**/*.local
+# the desk kit for the finale (print files, the demo book's sources and pictures) is not part of the app
+booth

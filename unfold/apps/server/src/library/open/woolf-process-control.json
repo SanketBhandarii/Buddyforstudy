@@ -1,0 +1,28 @@
+{
+  "id": "woolf-process-control",
+  "title": "Chemical Process Dynamics and Controls",
+  "spineTitle": "Process Control",
+  "authors": ["Peter Woolf"],
+  "publisher": "University of Michigan / LibreTexts",
+  "collection": "che",
+  "department": "che",
+  "departments": ["che"],
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "sourceUrl": "https://eng.libretexts.org/Bookshelves/Industrial_and_Systems_Engineering/Chemical_Process_Dynamics_and_Controls_(Woolf)",
+  "credit": "Chemical Process Dynamics and Controls by Peter Woolf et al., UMich, CC BY 3.0",
+  "attribution": "Chemical Process Dynamics and Controls by Peter Woolf et al. (University of Michigan OpenMichigan), licensed under Creative Commons Attribution 3.0 (CC BY 3.0).",
+  "licenceEvidence": {
+    "url": "https://eng.libretexts.org/Bookshelves/Industrial_and_Systems_Engineering/Chemical_Process_Dynamics_and_Controls_(Woolf)",
+    "quote": "This work is licensed under a Creative Commons Attribution 3.0 Unported License (CC BY 3.0).",
+    "readOn": "2026-12-09"
+  },
+  "subject": "process-control",
+  "subjectLabel": "Process Dynamics & Control",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://eng.libretexts.org/@api/deki/files/22330/Chemical-Process-Dynamics-and-Controls.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

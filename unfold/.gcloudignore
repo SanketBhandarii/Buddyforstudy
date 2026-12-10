@@ -1,0 +1,28 @@
+# What a deploy does not upload. The build needs the source and the lockfile only.
+.git
+.gitignore
+.gcloudignore
+**/node_modules/
+**/dist/
+**/.data/
+**/uploads/
+# the library, its downloads and the search index live in the bucket, never in the image
+data/
+# agent worktrees and local tooling
+.claude/
+# evaluation runs and test pages (NCERT pages may not be republished)
+eval/output/
+eval/pages/
+eval/pages-ncert/
+docs/
+spikes/tracking/src/
+spikes/tracking/server/
+spikes/tracking/index.html
+**/public/dev/
+*.log
+# secrets never leave this machine: the live service reads them from Secret Manager
+**/.env
+**/.env.*
+**/*.local
+# the desk kit for the finale (print files, the demo book's sources and pictures) is not part of the app
+booth/

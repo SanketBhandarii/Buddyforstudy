@@ -1,0 +1,21 @@
+{
+  "name": "Living Engineering",
+  "short_name": "Living Engineering",
+  "description": "Point your phone at an engineering textbook page. Diagrams animate on the paper, and an AI tutor explains them out loud.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#fdfbf7",
+  "theme_color": "#fdfbf7",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

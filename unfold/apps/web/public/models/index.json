@@ -1,0 +1,1886 @@
+[
+ {
+  "id": "seasons",
+  "title": "Why we have seasons",
+  "blurb": "The Earth goes round the Sun on a tilted axis. See which half leans to the Sun in June and in December.",
+  "subject": "Geography",
+  "level": "Class 6",
+  "figureId": "gecu1-12-009-f1",
+  "steps": [
+   {
+    "title": "Round the Sun",
+    "say": "The Earth spins like a top, once a day. At the same time it travels round the Sun, once a year."
+   },
+   {
+    "title": "A tilted axis",
+    "say": "The axis of the Earth is tilted. It points the same way all year, wherever the Earth is on its path."
+   },
+   {
+    "title": "June",
+    "say": "In June the north leans to the Sun. The north has long days and summer. The south has winter."
+   },
+   {
+    "title": "December",
+    "say": "In December the north leans away from the Sun. Now the north has winter and the south has summer."
+   },
+   {
+    "title": "March and September",
+    "say": "Halfway between, neither half leans to the Sun. Day and night are equal everywhere."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "solar-system",
+  "title": "The Solar System",
+  "blurb": "The Sun and its eight planets, each going round at its own speed. See the small rocky planets, the giants, and why a year is longer far from the Sun.",
+  "subject": "Astronomy",
+  "level": "Class 6",
+  "figureId": "fecu1-12-011-f1",
+  "steps": [
+   {
+    "title": "Round the Sun",
+    "say": "Eight planets go round the Sun. Each keeps to its own path, called its orbit. A moon goes round a planet, as our Moon goes round the Earth."
+   },
+   {
+    "title": "Rocky planets",
+    "say": "The four planets nearest the Sun are small and made of rock: Mercury, Venus, Earth and Mars. Past Mars lies a belt of small rocky asteroids."
+   },
+   {
+    "title": "Gas giants",
+    "say": "Jupiter, Saturn, Uranus and Neptune are giants made mostly of gas, with no solid ground. All four have rings. The rings of Saturn are the widest."
+   },
+   {
+    "title": "A longer year",
+    "say": "A planet far from the Sun has a longer path and moves more slowly along it. Mercury goes round in 88 days. Neptune takes 165 years."
+   },
+   {
+    "title": "Not to scale",
+    "say": "This model is not to scale. Beside the real Sun, Jupiter is a bead and the Earth a speck, and the planets lie much farther apart than here."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "moon-phases",
+  "title": "Phases of the Moon",
+  "blurb": "The Moon goes round the Earth with one half always lit by the Sun. See why we see a crescent, a half Moon and a full Moon.",
+  "subject": "Astronomy",
+  "level": "Class 8",
+  "figureId": "hecu1-11-007-f1",
+  "steps": [
+   {
+    "title": "Round the Earth",
+    "say": "The Moon goes round the Earth in about a month. The Sun always lights the half that faces it. Sizes and distances are not to scale."
+   },
+   {
+    "title": "New Moon",
+    "say": "The Moon is between the Earth and the Sun. Its lit half faces away from us, so we see no Moon in the sky."
+   },
+   {
+    "title": "Crescent",
+    "say": "The Moon has moved a little way round. From the Earth we now see a thin edge of its lit half: a crescent."
+   },
+   {
+    "title": "Half Moon",
+    "say": "A quarter of the way round, we see half of the lit half. The Moon looks like half a circle."
+   },
+   {
+    "title": "Gibbous",
+    "say": "Now most of the lit half faces the Earth. This shape, more than half but not yet full, is called gibbous."
+   },
+   {
+    "title": "Full Moon",
+    "say": "The Earth is between the Sun and the Moon. The whole lit half faces us. After this, the part we see shrinks again."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "eclipses",
+  "title": "Eclipses of the Sun and the Moon",
+  "blurb": "The Sun, the Earth and the Moon with their shadows. See the shadow of the Moon touch the Earth, the Moon go dark in the shadow of the Earth, and why this is rare.",
+  "subject": "Astronomy",
+  "level": "Class 7",
+  "figureId": "gecu1-12-013-f1",
+  "steps": [
+   {
+    "title": "Two shadows",
+    "say": "The Earth and the Moon each throw a shadow, away from the Sun. An eclipse happens when one goes into the shadow of the other. Sizes are not to scale."
+   },
+   {
+    "title": "Solar eclipse",
+    "say": "The Moon comes between the Sun and the Earth. Its shadow falls on a small part of the Earth. People there see the Moon hide the Sun."
+   },
+   {
+    "title": "Total and partial",
+    "say": "In the dark middle of the shadow the Sun is fully hidden: a total eclipse. In the lighter shadow round it, a part is hidden. Never look straight at the Sun."
+   },
+   {
+    "title": "Lunar eclipse",
+    "say": "The Earth comes between the Sun and the Moon. The full Moon moves into the shadow of the Earth and turns dark, often a dull red."
+   },
+   {
+    "title": "Not every month",
+    "say": "The path of the Moon is tilted (drawn steeper here). In most months the Moon passes above or below the line, and the shadows miss."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "day-night",
+  "title": "Day and night",
+  "blurb": "The Earth spins in the light of the Sun. Follow a flag on India from night through sunrise, noon and sunset, and see why the Sun seems to cross the sky.",
+  "subject": "Geography",
+  "level": "Class 7",
+  "figureId": "gecu1-12-004-f2",
+  "steps": [
+   {
+    "title": "The Earth spins",
+    "say": "The Earth spins like a top on its axis, a line through its two poles. It turns from west to east. This is called rotation."
+   },
+   {
+    "title": "Day and night",
+    "say": "The Sun lights only the half of the Earth that faces it. That half has day. The other half is dark and has night. The real Sun is far bigger and much farther away."
+   },
+   {
+    "title": "Sunrise in the east",
+    "say": "Watch the flag on India. The turning Earth carries it out of the dark, and the Sun comes into view in the east. That is sunrise."
+   },
+   {
+    "title": "One turn, 24 hours",
+    "say": "The Earth takes 24 hours for one full turn. So every place passes through sunrise, noon, sunset and midnight once each day."
+   },
+   {
+    "title": "Sun across the sky",
+    "say": "The Sun stays where it is. We turn with the Earth, so to us the Sun seems to cross the sky from east to west."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "circuit",
+  "title": "A circuit and Ohm's law",
+  "blurb": "Cells push electrons round a loop through a resistor and two meters. Add cells and see the volts and the amperes rise together.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-11-005-f2",
+  "steps": [
+   {
+    "title": "A closed loop",
+    "say": "Cells, a switch, a resistor and an ammeter stand in one loop. Charge flows only while the switch is closed."
+   },
+   {
+    "title": "Which way?",
+    "say": "We say the current flows from the + end of the cells, round the loop, to the − end. The electrons move the other way."
+   },
+   {
+    "title": "The ammeter",
+    "say": "The ammeter stands in the loop, in series. All the current passes through it. It reads the current in amperes."
+   },
+   {
+    "title": "The voltmeter",
+    "say": "The voltmeter joins the two ends of the resistor, in parallel. It reads the potential difference in volts."
+   },
+   {
+    "title": "Add cells",
+    "say": "Move the slider to add cells. More cells give more volts. The electrons move faster and the current grows."
+   },
+   {
+    "title": "Ohm's law",
+    "say": "Divide the volts by the amperes. The answer is always 5 ohms: the resistance. V is proportional to I. This is Ohm's law."
+   }
+  ],
+  "controls": [
+   {
+    "id": "cells",
+    "label": "Cells",
+    "min": 1,
+    "max": 4,
+    "step": 1,
+    "init": 2
+   }
+  ]
+ },
+ {
+  "id": "electric-motor",
+  "title": "An electric motor",
+  "blurb": "A coil of wire turns between the poles of a magnet. Arrows show the current in its two arms and the force on each, and a split ring turns the current round every half turn.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "openstax-physics-20-018-f2",
+  "steps": [
+   {
+    "title": "The parts",
+    "say": "A coil of wire sits on an axle between the poles of a magnet. A battery sends current into the coil through two brushes and a split ring."
+   },
+   {
+    "title": "Two forces",
+    "say": "Near the N pole the current flows to the back; near the S pole it comes to the front. By Fleming's left-hand rule one arm is pushed down, the other up."
+   },
+   {
+    "title": "Half a turn",
+    "say": "After half a turn the yellow arm and the purple arm have changed places. Each arm now needs its current the other way, or the coil would turn back."
+   },
+   {
+    "title": "The split ring",
+    "say": "The split ring is the commutator. Each half turns with its arm and slides to the other brush every half turn. This turns the current in the coil round."
+   },
+   {
+    "title": "It keeps turning",
+    "say": "So the arm near N is always pushed down and the arm near S is always pushed up. The coil keeps turning the same way. This is an electric motor."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "magnet",
+  "title": "The field of a bar magnet",
+  "blurb": "A bar magnet with its field lines on every side of it, not only flat on paper. Beads run along the lines and compass needles turn to follow them.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-12-003-f2",
+  "steps": [
+   {
+    "title": "North to south",
+    "say": "Field lines leave the north pole of the magnet, curve round and enter the south pole. The beads show which way."
+   },
+   {
+    "title": "On every side",
+    "say": "A book draws the lines flat on paper. In fact they go round the magnet on every side: above, below, in front and behind."
+   },
+   {
+    "title": "Compass needles",
+    "say": "A compass needle is a small magnet. Its red north end points along the field. The needles turn as the magnet turns."
+   },
+   {
+    "title": "Strong and weak",
+    "say": "Near the poles the lines crowd together: the field is strong there. Far from the magnet they spread out: the field is weak."
+   },
+   {
+    "title": "Closed loops",
+    "say": "Inside the magnet the lines run from the south pole back to the north pole. So every field line is a closed loop."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "solenoid",
+  "title": "The field of a solenoid",
+  "blurb": "Current runs round the turns of a coil of wire. Field lines go straight through the inside and loop round outside, as for a bar magnet. An iron core makes it an electromagnet.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-12-007-f2",
+  "steps": [
+   {
+    "title": "A coil of wire",
+    "say": "A solenoid is a coil of many turns of wire, wound like a cylinder. The battery sends a current through it. The beads show the current going round every turn."
+   },
+   {
+    "title": "Its magnetic field",
+    "say": "Inside the coil the field lines are straight, parallel and close together. The field there is strong, and the same at every point. Outside, the lines loop round."
+   },
+   {
+    "title": "Like a bar magnet",
+    "say": "The field is like the field of a bar magnet. The lines leave one end of the coil, its north pole, and come back into the other end, its south pole."
+   },
+   {
+    "title": "Which end is north?",
+    "say": "Curl the fingers of your right hand the way the current goes round. Your thumb points to the north end. Seen from that end, the current runs anticlockwise."
+   },
+   {
+    "title": "More current",
+    "say": "A larger current makes a stronger field. Move the slider: more beads run in the wire and the field lines grow thicker."
+   },
+   {
+    "title": "An iron core",
+    "say": "Slide a rod of soft iron into the coil. The iron becomes a magnet too and the field grows much stronger. This is an electromagnet: it works while the current flows."
+   }
+  ],
+  "controls": [
+   {
+    "id": "i",
+    "label": "Current",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "init": 2,
+    "unit": "A"
+   }
+  ]
+ },
+ {
+  "id": "atom",
+  "title": "Inside an atom",
+  "blurb": "Protons and neutrons sit in the nucleus and electrons go round it in shells. Pick an element and watch the shells fill.",
+  "subject": "Chemistry",
+  "level": "Class 9",
+  "figureId": "iesc1-08-012-f1",
+  "steps": [
+   {
+    "title": "The nucleus",
+    "say": "At the centre is the nucleus. It holds protons, which have a positive charge, and neutrons, which have no charge. Nearly all the mass is here."
+   },
+   {
+    "title": "The shells",
+    "say": "Electrons are very light and have a negative charge. They go round the nucleus in fixed paths called shells: K, L and M."
+   },
+   {
+    "title": "How shells fill",
+    "say": "The shells fill from the inside. The first shell holds 2 electrons and the second holds 8. Move the slider and watch."
+   },
+   {
+    "title": "Outermost electrons",
+    "say": "The electrons in the outermost shell are the valence electrons. Sodium has only 1. They decide how an atom joins with other atoms."
+   },
+   {
+    "title": "Mostly empty space",
+    "say": "This model is not to scale. A real nucleus is about 100,000 times smaller than its atom, so an atom is mostly empty space."
+   }
+  ],
+  "controls": [
+   {
+    "id": "z",
+    "label": "Atomic number",
+    "min": 1,
+    "max": 11,
+    "step": 1,
+    "init": 11
+   }
+  ]
+ },
+ {
+  "id": "ionic-bond",
+  "title": "An ionic bond",
+  "blurb": "A sodium atom gives its one outer electron to a chlorine atom. The two atoms become ions with opposite charges and pull together.",
+  "subject": "Chemistry",
+  "level": "Class 10",
+  "figureId": "jesc1-03-011-f2",
+  "steps": [
+   {
+    "title": "Outer electrons",
+    "say": "A sodium atom has 1 electron in its outer shell. A chlorine atom has 7. With 8 in the outer shell an atom is stable."
+   },
+   {
+    "title": "The transfer",
+    "say": "Sodium gives its one outer electron to chlorine. Follow the electron with the yellow ring as it jumps across."
+   },
+   {
+    "title": "Two ions",
+    "say": "Sodium now has 11 protons but 10 electrons: it is a positive ion, Na⁺, and smaller. Chlorine has one electron extra: it is a negative ion, Cl⁻."
+   },
+   {
+    "title": "The attraction",
+    "say": "Opposite charges attract. The two ions pull each other close and hold together. This strong pull is an ionic bond."
+   },
+   {
+    "title": "Full outer shells",
+    "say": "Each ion now has 8 electrons in its outer shell: sodium is 2, 8 and chloride is 2, 8, 8. Together they make sodium chloride, NaCl."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "molecule-shapes",
+  "title": "Shapes of molecules",
+  "blurb": "Electron pairs push each other apart and give a molecule its shape. Turn methane, ammonia, water and carbon dioxide and compare their bond angles.",
+  "subject": "Chemistry",
+  "level": "Class 11",
+  "figureId": "kech1-04-014-f1",
+  "steps": [
+   {
+    "title": "Pairs push apart",
+    "say": "The yellow dots are pairs of electrons. Every pair has a negative charge, so the pairs push each other as far apart as they can."
+   },
+   {
+    "title": "A tetrahedron",
+    "say": "Methane has four pairs, one in each bond. They are farthest apart at the corners of a tetrahedron. Every angle is 109.5°."
+   },
+   {
+    "title": "A lone pair",
+    "say": "Ammonia has four pairs too, but one joins no atom: a lone pair. It pushes harder than a bond, so the bonds close to 107°. The shape is a pyramid."
+   },
+   {
+    "title": "Water is bent",
+    "say": "Water has two lone pairs. They squeeze its two bonds to 104.5°. That is why a water molecule is bent and not straight."
+   },
+   {
+    "title": "A straight line",
+    "say": "In carbon dioxide the carbon atom has no lone pair. Its two double bonds get farthest apart on opposite sides: 180°. The molecule is linear."
+   }
+  ],
+  "controls": [
+   {
+    "id": "mol",
+    "label": "Molecule",
+    "min": 1,
+    "max": 4,
+    "step": 1,
+    "init": 1
+   }
+  ]
+ },
+ {
+  "id": "water-cycle",
+  "title": "The water cycle",
+  "blurb": "A small sea, a hill, a river and a cloud. Watch water rise from the sea, gather in the cloud, fall as rain and run back to the sea.",
+  "subject": "Geography",
+  "level": "Class 7",
+  "figureId": "gecu1-07-010-f1",
+  "steps": [
+   {
+    "title": "Round and round",
+    "say": "Water never stops moving. It goes from the sea to the sky, falls on the land and runs back to the sea. This is the water cycle."
+   },
+   {
+    "title": "Evaporation",
+    "say": "The Sun heats the sea. Some water turns into water vapour, a gas we cannot see, and rises. Plants give out water vapour too."
+   },
+   {
+    "title": "Condensation",
+    "say": "High up, the air is cold. The vapour cools and turns back into tiny drops of water. Millions of these drops make a cloud."
+   },
+   {
+    "title": "Precipitation",
+    "say": "The drops in the cloud join and grow heavy. They fall as rain. On cold mountain tops they fall as snow."
+   },
+   {
+    "title": "Collection",
+    "say": "Rain water runs down the hill in streams and rivers, and some soaks into the ground. It collects in the sea again."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "volcano",
+  "title": "Inside a volcano",
+  "blurb": "A volcano cut open. Watch magma rise from its chamber up the vent, burst out of the crater as lava, ash and gas, and build the cone layer on layer.",
+  "subject": "Geography",
+  "level": "Class 7",
+  "figureId": "kegy2-03-007-f2",
+  "steps": [
+   {
+    "title": "Inside a volcano",
+    "say": "A volcano is an opening in the crust of the Earth. Hot molten rock from deep below comes out through it. Here one is cut open."
+   },
+   {
+    "title": "Magma chamber",
+    "say": "Deep under the volcano the rock is so hot that it melts. The molten rock is called magma. It collects in a magma chamber."
+   },
+   {
+    "title": "The vent",
+    "say": "Magma is lighter than the solid rock round it, and the gas in it pushes too. It rises through a pipe called the vent."
+   },
+   {
+    "title": "Eruption",
+    "say": "Magma bursts out of the crater at the top. Now it is called lava. It runs down the sides, and ash and gas shoot into the sky."
+   },
+   {
+    "title": "Layer on layer",
+    "say": "Each eruption leaves a layer of lava and ash, which cools and hardens. Layer on layer, over thousands of years, they build the cone."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "earthquake",
+  "title": "How an earthquake spreads",
+  "blurb": "A block of the ground cut open. Rock slips along a fault deep down, waves spread out from the focus, and houses near the epicentre shake more than houses far away.",
+  "subject": "Geography",
+  "level": "Class 8",
+  "figureId": "hesc1-12-011-f2",
+  "steps": [
+   {
+    "title": "The fault slips",
+    "say": "Deep in the crust, two blocks of rock push against each other along a crack called a fault. They stay stuck, then slip all at once. The ground shakes."
+   },
+   {
+    "title": "Focus and epicentre",
+    "say": "The place deep down where the rock slips is the focus. The point on the surface straight above it is the epicentre."
+   },
+   {
+    "title": "The waves spread",
+    "say": "The slip sends out seismic waves. They travel through the rock in all directions and spread over the surface like ripples."
+   },
+   {
+    "title": "Weaker with distance",
+    "say": "The waves grow weaker as they travel. The house near the epicentre shakes hard. The house far away shakes only a little. Nothing here is drawn to scale."
+   },
+   {
+    "title": "A seismograph",
+    "say": "A seismograph records the waves. Its frame and drum shake with the ground, but the heavy bob stays still, so the pen draws the shaking on the turning drum."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "plant-cell",
+  "title": "Inside a plant cell",
+  "blurb": "A plant cell stands on your desk with one corner cut away. Look inside at the wall, the membrane, the vacuole, the nucleus and the small parts that drift in the cytoplasm.",
+  "subject": "Biology",
+  "level": "Class 9",
+  "figureId": "iesc1-02-007-f1",
+  "steps": [
+   {
+    "title": "A plant cell",
+    "say": "This is one plant cell with a corner cut away. It is drawn far larger than life, and its parts are not to scale. Each part has its own job."
+   },
+   {
+    "title": "Wall and membrane",
+    "say": "The stiff cell wall gives the cell its shape and strength. Just inside it, the thin cell membrane controls what enters and leaves the cell."
+   },
+   {
+    "title": "The nucleus",
+    "say": "The nucleus controls what the cell does. It holds the chromosomes, which carry the instructions of the cell. The dark spot in it is the nucleolus."
+   },
+   {
+    "title": "Vacuole and cytoplasm",
+    "say": "The large vacuole stores water and wastes and keeps the cell firm. Around it is the jelly-like cytoplasm, in which the small parts drift."
+   },
+   {
+    "title": "Food and energy",
+    "say": "Green chloroplasts use sunlight to make food. Mitochondria release the energy of that food for the cell to use."
+   },
+   {
+    "title": "Not in animal cells",
+    "say": "An animal cell has no cell wall, no chloroplasts and no large vacuole. It does have a cell membrane, a nucleus, cytoplasm and mitochondria."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "heart",
+  "title": "Double circulation",
+  "blurb": "A beating heart with four chambers, the lungs above it and the body below. Follow the blood round its two loops.",
+  "subject": "Biology",
+  "level": "Class 10",
+  "figureId": "jesc1-05-014-f2",
+  "steps": [
+   {
+    "title": "Two loops",
+    "say": "The heart pumps blood round two loops: one to the lungs and one to the rest of the body. This is a plan of the flow, not the real shape."
+   },
+   {
+    "title": "The right side",
+    "say": "Oxygen-poor blood from the body fills the right atrium. The right ventricle then pumps it to the lungs. Seen from the front, the right side is on our left."
+   },
+   {
+    "title": "In the lungs",
+    "say": "In the lungs the blood gives up carbon dioxide and takes in oxygen. It changes from oxygen-poor (blue here) to oxygen-rich (red)."
+   },
+   {
+    "title": "The left side",
+    "say": "Oxygen-rich blood from the lungs fills the left atrium. The strong left ventricle pumps it through the aorta to the whole body."
+   },
+   {
+    "title": "Double circulation",
+    "say": "Follow the yellow drop. In one full round it goes through the heart twice. That is why this is called double circulation."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "human-eye",
+  "title": "The human eye",
+  "blurb": "An eyeball cut open. Light from an object bends at the cornea and the lens and meets on the retina as a small upside-down image. The lens gets fatter for near things.",
+  "subject": "Biology",
+  "level": "Class 10",
+  "figureId": "jesc1-10-001-f1",
+  "steps": [
+   {
+    "title": "Inside the eye",
+    "say": "This eyeball is cut open. Light enters through the clear cornea, passes through the pupil and the lens, and falls on the retina at the back."
+   },
+   {
+    "title": "An upside-down image",
+    "say": "The cornea bends the light most and the lens a little more. The rays meet on the retina in a small upside-down image. The optic nerve signals the brain."
+   },
+   {
+    "title": "Near and far",
+    "say": "For a near object the ciliary muscles tighten and the lens gets fatter, so it bends light more. For a far object they relax and the lens gets thin."
+   },
+   {
+    "title": "The pupil",
+    "say": "The pupil is the opening in the iris. In bright light the iris makes it small. In dim light the iris opens it wide to let in more light."
+   },
+   {
+    "title": "Not to scale",
+    "say": "A real eyeball is only about 2.3 cm across, and the things we look at are much farther away than drawn here. Move the slider and watch the lens."
+   }
+  ],
+  "controls": [
+   {
+    "id": "far",
+    "label": "Object from the eye",
+    "min": 25,
+    "max": 200,
+    "step": 5,
+    "init": 100,
+    "unit": "cm"
+   }
+  ]
+ },
+ {
+  "id": "human-ear",
+  "title": "How we hear",
+  "blurb": "A human ear stands cut open on your desk. Sound waves run down the canal, the eardrum shakes, three tiny bones pass the shake on, the liquid in the cochlea moves and a signal runs to the brain.",
+  "subject": "Physics",
+  "level": "Class 9",
+  "figureId": "iesc1-10-016-f1",
+  "steps": [
+   {
+    "title": "The outer ear",
+    "say": "The outer ear collects sound waves and sends them down the ear canal. This is an ear cut open and drawn much larger than life."
+   },
+   {
+    "title": "The eardrum",
+    "say": "At the end of the canal is the eardrum, a thin skin stretched tight. The sound waves hit it and make it shake back and forth."
+   },
+   {
+    "title": "Three tiny bones",
+    "say": "Three tiny bones, the hammer, the anvil and the stirrup, pass the shake from the eardrum to the inner ear and make it stronger."
+   },
+   {
+    "title": "The cochlea",
+    "say": "The stirrup pushes on the cochlea, a tube coiled like a snail shell. The cochlea is filled with liquid, and the liquid starts to move."
+   },
+   {
+    "title": "To the brain",
+    "say": "The cochlea turns these movements into electrical signals. A nerve carries the signals to the brain, and the brain hears them as sound."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "digestive-system",
+  "title": "The journey of food",
+  "blurb": "The food canal stands on your desk. A ball of food is squeezed down the food pipe, churned in the stomach, taken into the blood in the small intestine, and the waste leaves at the end.",
+  "subject": "Biology",
+  "level": "Class 7",
+  "figureId": "gecu1-09-002-f1",
+  "steps": [
+   {
+    "title": "The food canal",
+    "say": "Food travels through one long tube, from the mouth to the anus. On the way it is broken down and taken into the blood. This model is not to scale."
+   },
+   {
+    "title": "Mouth and food pipe",
+    "say": "Teeth crush the food and saliva wets it. Then the walls of the food pipe squeeze in a wave behind the food and push it down to the stomach."
+   },
+   {
+    "title": "Stomach",
+    "say": "The walls of the stomach churn the food and mix it with digestive juice and acid. The food becomes a half-liquid mass."
+   },
+   {
+    "title": "Small intestine",
+    "say": "Bile from the liver and juice from the pancreas help to finish digestion here. The digested food passes through the wall into the blood."
+   },
+   {
+    "title": "Large intestine",
+    "say": "The large intestine takes water and some salts from what is left. The waste then leaves the body through the anus."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "dna",
+  "title": "The DNA double helix",
+  "blurb": "Two strands wind round each other like a twisted ladder. See how the bases pair, and how the helix unzips to be copied.",
+  "subject": "Biology",
+  "level": "Class 12",
+  "figureId": "lebo1-05-004-f2",
+  "steps": [
+   {
+    "title": "Two strands",
+    "say": "DNA has two long strands. Each has a backbone of sugar and phosphate. They wind round each other in a double helix."
+   },
+   {
+    "title": "The rungs",
+    "say": "Bases join the two strands, like the rungs of a ladder. Each rung is a pair of bases, one from each strand."
+   },
+   {
+    "title": "The pairing rule",
+    "say": "There are four bases. A always pairs with T, and G always pairs with C. So one strand tells you the other."
+   },
+   {
+    "title": "Opposite directions",
+    "say": "The two strands run in opposite directions. One runs from its 5′ end to its 3′ end going up, the other going down."
+   },
+   {
+    "title": "Unzip to copy",
+    "say": "To make a copy, the two strands move apart like a zip. Each strand is then the pattern for building a new partner."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "mitosis",
+  "title": "Mitosis: one cell becomes two",
+  "blurb": "A see-through cell with four chromosomes divides on your desk. The chromosomes appear, line up in the middle and are pulled apart, and the cell pinches into two cells that have the same chromosomes.",
+  "subject": "Biology",
+  "level": "Class 11",
+  "figureId": "kebo1-10-004-f1",
+  "steps": [
+   {
+    "title": "One cell, two cells",
+    "say": "In mitosis one cell divides into two cells with the same chromosomes. This cell has four chromosomes. Watch the stages follow one another."
+   },
+   {
+    "title": "Prophase",
+    "say": "The chromosomes shorten and thicken until they can be seen. Each is made of two chromatids joined at the centromere. The nuclear envelope breaks down."
+   },
+   {
+    "title": "Metaphase",
+    "say": "Spindle fibres from the two poles attach to each chromosome. The chromosomes line up at the middle of the cell, the equator."
+   },
+   {
+    "title": "Anaphase",
+    "say": "Each centromere splits. The spindle fibres pull the two chromatids of every chromosome apart, to the opposite poles of the cell."
+   },
+   {
+    "title": "Telophase",
+    "say": "The chromosomes gather at the two poles and a nuclear envelope forms round each group. Then the cell itself pinches in two."
+   },
+   {
+    "title": "Two daughter cells",
+    "say": "Each daughter cell has the same four chromosomes as the parent cell. Before it divides again, a cell grows and copies its chromosomes."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "neuron",
+  "title": "How a nerve cell carries a message",
+  "blurb": "A nerve cell lies over your desk. A glowing impulse runs from its dendrites along the axon, crosses the gap to the next cell as a puff of chemicals, and starts again there.",
+  "subject": "Biology",
+  "level": "Class 10",
+  "figureId": "jesc1-06-002-f1",
+  "steps": [
+   {
+    "title": "A nerve cell",
+    "say": "This nerve cell (neuron) is drawn far larger than life. It has dendrites, a cell body with a nucleus, one long axon in a fatty myelin sheath, and nerve endings."
+   },
+   {
+    "title": "One way only",
+    "say": "A message enters at the dendrites as an electrical impulse. It passes through the cell body and runs along the axon to the nerve endings, never the other way."
+   },
+   {
+    "title": "The synapse",
+    "say": "The nerve endings do not touch the next cell. At this gap, the synapse, the impulse sets off the release of chemicals. They cross the gap and start a new impulse."
+   },
+   {
+    "title": "To a muscle",
+    "say": "Here the next cell is a muscle fibre. When the chemicals reach it, the muscle fibre shortens. This is how a nerve makes a part of the body move."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "breathing",
+  "title": "How we breathe",
+  "blurb": "A see-through chest with two lungs, the ribs and the diaphragm. Watch the ribs lift and the diaphragm flatten as air flows in, and the reverse as it flows out.",
+  "subject": "Biology",
+  "level": "Class 7",
+  "figureId": "gecu1-09-010-f2",
+  "steps": [
+   {
+    "title": "Inside the chest",
+    "say": "Two lungs hang inside the chest, in a cage of ribs. Under them lies the diaphragm, a dome of muscle. This is a simple model, not the real shapes."
+   },
+   {
+    "title": "Breathing in",
+    "say": "When you breathe in, the ribs move up and outwards and the diaphragm flattens and moves down. The chest gets bigger and air is drawn into the lungs."
+   },
+   {
+    "title": "Breathing out",
+    "say": "When you breathe out, the ribs move down and inwards and the diaphragm rises into a dome again. The chest gets smaller and air is forced out."
+   },
+   {
+    "title": "Why air moves",
+    "say": "A bigger chest gives the air in the lungs more room, so its pressure falls and outside air pushes in. A smaller chest presses the air and it flows out."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "joints",
+  "title": "Hinge and ball and socket joints",
+  "blurb": "Two joints move side by side on your desk. The elbow bends one way only, like a door on its hinge. The shoulder lets the arm swing forward, back, sideways and round in a circle.",
+  "subject": "Biology",
+  "level": "Class 9",
+  "figureId": "iesc1-03-013-f1",
+  "steps": [
+   {
+    "title": "Where bones meet",
+    "say": "A joint is a place where two bones meet. Different joints let the bones move in different ways. Here are two kinds, drawn as simple shapes."
+   },
+   {
+    "title": "The hinge joint",
+    "say": "The elbow is a hinge joint. It bends and straightens in one direction only, like a door on its hinge. It cannot bend backwards or sideways."
+   },
+   {
+    "title": "Ball and socket",
+    "say": "In the shoulder, the round top of the arm bone fits into a hollow of the shoulder bone. The arm can swing forward, back, sideways and round in a circle."
+   },
+   {
+    "title": "Which moves more?",
+    "say": "The hinge moves its bone along one arc only. The ball and socket lets its bone move in every direction, so it gives much freer movement."
+   },
+   {
+    "title": "In your body",
+    "say": "Your elbows and knees are hinge joints. Your shoulders and hips are ball and socket joints. Move each of them now and feel the difference."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "stomata",
+  "title": "How a stoma opens and closes",
+  "blurb": "A piece of the skin of a leaf stands on your desk with one pore made large. Two guard cells swell with water and open it, gases pass through, and the cells shrink and close it.",
+  "subject": "Biology",
+  "level": "Class 10",
+  "figureId": "jesc1-05-005-f1",
+  "steps": [
+   {
+    "title": "Guard cells",
+    "say": "This is a tiny piece of the skin of a leaf, drawn far larger than life. Two bean-shaped guard cells lie around a small pore, a stoma."
+   },
+   {
+    "title": "The pore opens",
+    "say": "Water flows into the guard cells. They swell and bend apart, and the pore between them opens."
+   },
+   {
+    "title": "The pore closes",
+    "say": "When the guard cells lose water they shrink and straighten. The gap between them shuts, and the pore is closed."
+   },
+   {
+    "title": "Gases in and out",
+    "say": "Through the open pore, carbon dioxide enters the leaf for photosynthesis. Oxygen and water vapour pass out into the air."
+   },
+   {
+    "title": "Saving water",
+    "say": "A leaf loses a lot of water through its open pores. The plant closes them when it does not need carbon dioxide, and so it saves water."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "flower-pollination",
+  "title": "How a flower is pollinated",
+  "blurb": "A large flower stands on your desk, cut open. A bee brings pollen from a second flower to its stigma, a pollen tube grows down to an ovule, and the ovule becomes a seed.",
+  "subject": "Biology",
+  "level": "Class 9",
+  "figureId": "iesc1-11-007-f1",
+  "steps": [
+   {
+    "title": "Parts of a flower",
+    "say": "This flower is cut open. Each stamen, a filament with an anther, is a male part. The pistil in the middle, with stigma, style and ovary, is the female part."
+   },
+   {
+    "title": "Pollen and ovules",
+    "say": "The anthers make pollen grains, which carry the male gametes. The ovary holds ovules, and each ovule has an egg cell, the female gamete."
+   },
+   {
+    "title": "Pollination",
+    "say": "A bee picks up sticky pollen in one flower and leaves some on the stigma of another. This transfer of pollen from anther to stigma is pollination."
+   },
+   {
+    "title": "The pollen tube",
+    "say": "A pollen grain on the stigma grows a pollen tube. The tube grows down through the style into the ovary, until it reaches an ovule."
+   },
+   {
+    "title": "Fertilisation and seed",
+    "say": "The male gamete moves down the tube and fuses with the egg cell. This is fertilisation. The ovule becomes a seed, and the ovary grows into a fruit."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "projectile",
+  "title": "The path of a thrown ball",
+  "blurb": "A launcher throws a ball over the desk. Two arrows on the ball show its sideways velocity, which stays the same, and its up-and-down velocity, which changes.",
+  "subject": "Physics",
+  "level": "Class 11",
+  "figureId": "keph1-03-013-f2",
+  "steps": [
+   {
+    "title": "The path",
+    "say": "The launcher throws the ball at an angle. Gravity pulls it down all the way, so its path is a curve: a parabola. Here it is in slow motion."
+   },
+   {
+    "title": "Sideways: steady",
+    "say": "No force acts sideways, so the horizontal velocity never changes. Each fifth of a second the ball moves the same distance across."
+   },
+   {
+    "title": "Up and down: changing",
+    "say": "Gravity changes the vertical velocity at a steady rate. It shrinks on the way up, is zero at the top, then grows downward."
+   },
+   {
+    "title": "The highest point",
+    "say": "At the top the ball does not rise or fall for an instant. It still moves sideways, so it does not stop."
+   },
+   {
+    "title": "The best angle",
+    "say": "Change the angle. At the same speed, 45° sends the ball farthest. 30° and 60° land at the same place."
+   }
+  ],
+  "controls": [
+   {
+    "id": "angle",
+    "label": "Launch angle",
+    "min": 15,
+    "max": 75,
+    "step": 1,
+    "init": 60,
+    "unit": "°"
+   }
+  ]
+ },
+ {
+  "id": "pendulum",
+  "title": "A simple pendulum",
+  "blurb": "A bob swings on a thread. Change the length and see the time period change. Two bars show its energy going from potential to kinetic and back, while the total stays the same.",
+  "subject": "Physics",
+  "level": "Class 7",
+  "figureId": "gecu1-08-005-f1",
+  "steps": [
+   {
+    "title": "One oscillation",
+    "say": "Pull the bob to A and let go. It swings through O to B and comes back to A. One full swing, there and back, is one oscillation."
+   },
+   {
+    "title": "The time period",
+    "say": "The time for one oscillation is the time period. Make the thread longer: the time period grows. You see the swing in slow motion, three times slower than real."
+   },
+   {
+    "title": "Energy changes form",
+    "say": "At A and B the bob is highest and stops for a moment: all its energy is potential. At O it is lowest and fastest: all its energy is kinetic."
+   },
+   {
+    "title": "The total stays",
+    "say": "Stack the two bars at any moment. The pile is always as tall: the total energy stays the same. Energy is not lost here, it only changes its form."
+   },
+   {
+    "title": "Try it",
+    "say": "A wider start angle lifts the bob higher and gives it more energy, but the time period stays almost the same. Only the length of the thread changes it."
+   }
+  ],
+  "controls": [
+   {
+    "id": "len",
+    "label": "Length of the thread",
+    "min": 6,
+    "max": 24,
+    "step": 2,
+    "init": 20,
+    "unit": "cm"
+   },
+   {
+    "id": "angle",
+    "label": "Start angle",
+    "min": 10,
+    "max": 35,
+    "step": 5,
+    "init": 30,
+    "unit": "°"
+   }
+  ]
+ },
+ {
+  "id": "convex-lens",
+  "title": "Images made by a convex lens",
+  "blurb": "Three rays leave a candle flame, bend in a convex lens and meet again to make an image. Move the candle and the image moves, grows, turns over, and at last becomes virtual.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-09-022-f1",
+  "steps": [
+   {
+    "title": "The principal focus",
+    "say": "A convex lens is thick in the middle. Rays parallel to its principal axis bend in it and meet at one point: the principal focus F. 2F is twice as far."
+   },
+   {
+    "title": "Three rays",
+    "say": "From the flame: a ray parallel to the axis bends through F. A ray through the centre O goes straight on. A ray through F comes out parallel to the axis."
+   },
+   {
+    "title": "Beyond 2F",
+    "say": "The image forms where the rays meet again. With the candle beyond 2F, the image is real, upside down and smaller. A screen there catches it."
+   },
+   {
+    "title": "Between F and 2F",
+    "say": "Slide the candle nearer. At 2F the image is as large as the candle. Between 2F and F it is larger than the candle and far from the lens."
+   },
+   {
+    "title": "Inside F",
+    "say": "Inside F the rays spread out after the lens and never meet. Traced back, they seem to come from a large upright image behind the candle: a virtual image."
+   },
+   {
+    "title": "Try it",
+    "say": "Move the slider and watch the image. Its place obeys the lens formula 1/v − 1/u = 1/f. Here f is 6 cm, and u is negative: the candle is on the left."
+   }
+  ],
+  "controls": [
+   {
+    "id": "u",
+    "label": "Candle to lens",
+    "min": 2.5,
+    "max": 18,
+    "step": 0.5,
+    "init": 15,
+    "unit": "cm"
+   }
+  ]
+ },
+ {
+  "id": "concave-mirror",
+  "title": "Images in a concave mirror",
+  "blurb": "Three rays leave a candle flame, fold back from a concave mirror and meet to make an image. Move the candle and the image moves, grows, turns over, and at last stands behind the mirror.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-09-007-f1",
+  "steps": [
+   {
+    "title": "The principal focus",
+    "say": "A concave mirror curves inwards, like the inside of a spoon. Rays parallel to its principal axis are reflected and meet at the principal focus F. C is twice as far."
+   },
+   {
+    "title": "Three rays",
+    "say": "From the flame: a ray parallel to the axis is reflected through F. A ray through F is reflected parallel to the axis. A ray to the pole P leaves at an equal angle."
+   },
+   {
+    "title": "Beyond C",
+    "say": "The image forms where the reflected rays meet. With the candle beyond C, the image lies between C and F. It is real, upside down and smaller."
+   },
+   {
+    "title": "Between C and F",
+    "say": "Slide the candle nearer. At C the image is as large as the candle. Between C and F the image is beyond C: real, upside down and larger than the candle."
+   },
+   {
+    "title": "Inside F",
+    "say": "Inside F the reflected rays spread out and never meet. Traced back, they seem to come from a large upright image behind the mirror: a virtual image."
+   },
+   {
+    "title": "Try it",
+    "say": "Move the slider and watch the image. Its place obeys the mirror formula 1/v + 1/u = 1/f. Here f is −8 cm: distances in front of the mirror are negative."
+   }
+  ],
+  "controls": [
+   {
+    "id": "u",
+    "label": "Candle to mirror",
+    "min": 2.5,
+    "max": 26,
+    "step": 0.5,
+    "init": 22,
+    "unit": "cm"
+   }
+  ]
+ },
+ {
+  "id": "prism",
+  "title": "Light through a prism",
+  "blurb": "A narrow beam of white light goes through a glass prism and comes out as a band of seven colours on a screen.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-10-007-f1",
+  "steps": [
+   {
+    "title": "White light arrives",
+    "say": "A narrow beam of white light falls on a glass prism. Colours come out on the other side and land on the screen."
+   },
+   {
+    "title": "It bends going in",
+    "say": "Light travels slower in glass than in air. So the beam bends as it enters the prism. This bending is called refraction."
+   },
+   {
+    "title": "The colours spread",
+    "say": "The beam bends again as it leaves, and the colours fan out. This splitting of white light into its colours is called dispersion."
+   },
+   {
+    "title": "The spectrum",
+    "say": "The band of colours is a spectrum: violet, indigo, blue, green, yellow, orange and red. Remember it as VIBGYOR."
+   },
+   {
+    "title": "Why it splits",
+    "say": "White light is a mix of colours. In glass each colour bends by a different amount: red the least, violet the most. The spread is drawn larger than real."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "refraction-slab",
+  "title": "Refraction through a glass slab",
+  "blurb": "A ray of light crosses a glass slab on a drawing board. It bends towards the normal going in and away from it coming out, and leaves parallel to its first path but shifted sideways.",
+  "subject": "Physics",
+  "level": "Class 10",
+  "figureId": "jesc1-09-014-f1",
+  "steps": [
+   {
+    "title": "Into the glass",
+    "say": "A ray of light meets a glass slab at a slant. It does not go straight on. It bends where it enters the glass, and again where it leaves. This is refraction."
+   },
+   {
+    "title": "Towards the normal",
+    "say": "The normal is the line at right angles to the surface. Going from air into glass, the ray bends towards the normal: angle r is smaller than angle i."
+   },
+   {
+    "title": "Away again",
+    "say": "Leaving the glass for the air, the ray bends away from the normal, by just as much. The angle of emergence e is equal to the angle of incidence i."
+   },
+   {
+    "title": "Parallel, but shifted",
+    "say": "So the ray that comes out is parallel to the ray that went in. It is only shifted sideways. The dashes show where the ray would have gone without the glass."
+   },
+   {
+    "title": "Slower in glass",
+    "say": "Light travels slower in glass than in air: watch the beads. That is why the ray bends. For this glass, sin i divided by sin r is always 1.5, its refractive index."
+   },
+   {
+    "title": "Try it",
+    "say": "Change the angle of incidence. A ray along the normal goes straight through and does not bend. The more the ray slants, the more it is shifted sideways."
+   }
+  ],
+  "controls": [
+   {
+    "id": "i",
+    "label": "Angle of incidence",
+    "min": 0,
+    "max": 70,
+    "step": 5,
+    "init": 45,
+    "unit": "°"
+   }
+  ]
+ },
+ {
+  "id": "wave-types",
+  "title": "Transverse and longitudinal waves",
+  "blurb": "A wave runs along two rows of beads. In one row the beads move up and down, in the other they move back and forth and make bunches and gaps, as air does in a sound wave.",
+  "subject": "Physics",
+  "level": "Class 9",
+  "figureId": "iesc1-10-007-f3",
+  "steps": [
+   {
+    "title": "Two kinds of wave",
+    "say": "A wave travels along each row of beads, from left to right. But the beads of the two rows do not move in the same way."
+   },
+   {
+    "title": "Transverse",
+    "say": "Here each bead moves up and down, across the way the wave travels. The high points are crests and the low points are troughs. A wave on a rope is like this."
+   },
+   {
+    "title": "Longitudinal",
+    "say": "Here each bead moves back and forth, along the way the wave travels. The beads bunch up in compressions and spread out in rarefactions. Sound is like this."
+   },
+   {
+    "title": "The beads stay",
+    "say": "Watch the red beads. Each one only moves about its own place. It is the pattern that travels along the row, and it carries energy with it."
+   },
+   {
+    "title": "Wavelength",
+    "say": "The wavelength is the distance from one crest to the next, or from one compression to the next. These two waves have the same wavelength."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "em-wave",
+  "title": "An electromagnetic wave",
+  "blurb": "A wave of light moves along a rod. Red arrows are its electric field, swinging up and down; blue arrows are its magnetic field, swinging side to side.",
+  "subject": "Physics",
+  "level": "Class 12",
+  "figureId": "leph1-08-006-f2",
+  "steps": [
+   {
+    "title": "Two fields, one wave",
+    "say": "Light is an electromagnetic wave: an electric field and a magnetic field that travel together. A real light wave is far too small to see."
+   },
+   {
+    "title": "The electric field",
+    "say": "The red arrows show the electric field E. At each point it swings up and down as the wave passes."
+   },
+   {
+    "title": "The magnetic field",
+    "say": "The blue arrows show the magnetic field B. It swings from side to side as the wave passes."
+   },
+   {
+    "title": "At right angles",
+    "say": "E, B and the direction of travel are all at right angles to each other. So this is a transverse wave."
+   },
+   {
+    "title": "In step",
+    "say": "E and B rise and fall together. Where E is largest, B is largest. Where E is zero, B is zero."
+   },
+   {
+    "title": "Which way it goes",
+    "say": "Curl the fingers of your right hand from E to B. Your thumb points the way the wave travels: the direction of E × B."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "ac-generator",
+  "title": "An AC generator",
+  "blurb": "A handle turns a coil between the poles of a magnet. Beads of current run one way, stop, and run back; a needle swings to both sides and a curve of the current is drawn.",
+  "subject": "Physics",
+  "level": "Class 12",
+  "figureId": "leph1-06-017-f1",
+  "steps": [
+   {
+    "title": "The parts",
+    "say": "A handle turns a coil between the poles of a magnet. Each end of the coil is joined to its own slip ring. Two brushes lead the current out to a meter."
+   },
+   {
+    "title": "Cutting the field",
+    "say": "As the coil turns, its two long arms cut across the magnetic field. This drives a current along the wire. Fleming's right-hand rule gives its direction."
+   },
+   {
+    "title": "Every half turn",
+    "say": "After half a turn the arm that went up comes down. It cuts the field the other way, so the current in it turns round. The needle swings to the other side."
+   },
+   {
+    "title": "Alternating current",
+    "say": "The current grows, falls to nothing, flows the other way and falls again, once in every turn. A current that keeps changing direction is alternating current: AC."
+   },
+   {
+    "title": "Two slip rings",
+    "say": "Each end of the coil keeps its own slip ring and brush, so the current comes out alternating. A split ring, as in a motor, would turn it into a one-way current."
+   },
+   {
+    "title": "Turn it faster",
+    "say": "Move the slider to turn the handle faster. The arms cut the field faster, so the current is larger, and it changes direction more often."
+   }
+  ],
+  "controls": [
+   {
+    "id": "speed",
+    "label": "Speed of turning",
+    "min": 0.5,
+    "max": 1.5,
+    "step": 0.25,
+    "init": 1,
+    "unit": "×"
+   }
+  ]
+ },
+ {
+  "id": "hydraulic-lift",
+  "title": "A hydraulic lift",
+  "blurb": "A small push on a narrow piston lifts a car on a wide one. Equal arrows in the liquid show the same pressure everywhere; the narrow piston moves far and the wide one a little.",
+  "subject": "Physics",
+  "level": "Class 11",
+  "figureId": "keph2-02-006-f2",
+  "steps": [
+   {
+    "title": "A small push",
+    "say": "A narrow cylinder and a wide one are joined by a pipe and filled with oil. A small push on the narrow piston lifts a heavy car on the wide piston."
+   },
+   {
+    "title": "Pascal's law",
+    "say": "Push on a liquid that is shut in, and its pressure rises by the same amount everywhere in it. The small arrows are all equal. This is Pascal's law."
+   },
+   {
+    "title": "A larger force",
+    "say": "Pressure is the force on each unit of area. The wide piston has more area, so the same pressure pushes it with a larger force: F2 = F1 × A2 ÷ A1."
+   },
+   {
+    "title": "Change the area",
+    "say": "Move the slider to make the wide piston wider. More arrows push on it. The lifting force grows by as many times as the area."
+   },
+   {
+    "title": "Nothing for free",
+    "say": "The narrow piston moves far and the car rises only a little. Force times distance is the same on both sides, so the lift does not multiply work."
+   }
+  ],
+  "controls": [
+   {
+    "id": "ratio",
+    "label": "Area of the wide piston",
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "init": 5,
+    "unit": "× the narrow one"
+   }
+  ]
+ },
+ {
+  "id": "satellite-orbit",
+  "title": "A satellite in orbit",
+  "blurb": "Two satellites go round the turning Earth: a low one that races round, and a far one that takes a whole day and so stays above one place. Arrows show velocity and gravity.",
+  "subject": "Physics",
+  "level": "Class 11",
+  "figureId": "kegy3-06-006-f2",
+  "steps": [
+   {
+    "title": "Falling round the Earth",
+    "say": "A satellite moves sideways very fast. Without gravity it would fly off along the dotted line. Gravity bends its path, so it falls round and round the Earth."
+   },
+   {
+    "title": "Velocity and gravity",
+    "say": "The green arrow is the velocity: it points along the path. The red arrow is gravity: it always points to the centre of the Earth and is weaker far away."
+   },
+   {
+    "title": "A low orbit",
+    "say": "Close to the Earth gravity is strong, so a satellite must be fast: a round in about 90 minutes, quicker than shown. Each time it sees a new strip of the Earth."
+   },
+   {
+    "title": "A geostationary orbit",
+    "say": "About 36,000 km above the equator, much farther out than drawn here, a satellite moves more slowly and has further to go. One round takes 24 hours."
+   },
+   {
+    "title": "Above one place",
+    "say": "The Earth also turns once in 24 hours, the same way. So this satellite stays above the same place, and a dish on the ground can point at it all the time."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "earth-layers",
+  "title": "Inside our Earth",
+  "blurb": "A globe with a slice cut out turns on your desk. See the crust, the mantle, the outer core and the inner core, one inside the other.",
+  "subject": "Geography",
+  "level": "Class 7",
+  "figureId": "hesc1-12-009-f1",
+  "steps": [
+   {
+    "title": "Inside the Earth",
+    "say": "If we could cut the Earth open, we would see layers inside it, like the layers of an onion. There are four main layers."
+   },
+   {
+    "title": "The crust",
+    "say": "We live on the crust, a thin layer of solid rock: about 35 km thick under the land and 5 km under the sea. The model draws it thicker than it is."
+   },
+   {
+    "title": "The mantle",
+    "say": "Under the crust is the mantle, the thickest layer. It goes down to about 2,900 km. Its hot rock moves very slowly."
+   },
+   {
+    "title": "The outer core",
+    "say": "Deeper still is the outer core. It is so hot that its iron and nickel have melted: this layer is liquid."
+   },
+   {
+    "title": "The inner core",
+    "say": "At the centre is the inner core, a ball of iron and nickel. It is the hottest part, but the huge pressure keeps it solid."
+   },
+   {
+    "title": "To the centre",
+    "say": "From the ground to the centre of the Earth is about 6,400 km. The deepest hole ever drilled is about 12 km deep: it is still in the crust."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "plate-tectonics",
+  "title": "Moving plates of the Earth",
+  "blurb": "Plates of crust ride on the hot, soft mantle. See them move apart at a ridge, collide so that one sinks under the other, and slide past each other along a fault.",
+  "subject": "Geography",
+  "level": "Class 11",
+  "figureId": "kegy2-04-005-f1",
+  "steps": [
+   {
+    "title": "Plates on the mantle",
+    "say": "The hard outer shell of the Earth is broken into big plates. They ride on the hot, soft rock of the mantle, which turns over very slowly and carries them along."
+   },
+   {
+    "title": "Moving apart",
+    "say": "Here two plates move apart. Magma rises into the gap, cools and becomes new crust. This builds a long ridge on the floor of the ocean."
+   },
+   {
+    "title": "Coming together",
+    "say": "Here two plates collide. The heavier plate bends and sinks into the mantle. A deep trench forms, and volcanoes and mountains rise on the other plate."
+   },
+   {
+    "title": "Sliding past",
+    "say": "Here two plates slide past each other along a fault. No crust is made or lost, but the plates stick and slip, and that causes earthquakes."
+   },
+   {
+    "title": "Three kinds of edge",
+    "say": "Real plates move only a few centimetres a year, as fast as your nails grow, and are far thinner than drawn. Most earthquakes and volcanoes lie along their edges."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "tides",
+  "title": "High tide and low tide",
+  "blurb": "The water of the Earth bulges towards the Moon and away from it. Watch a place on the coast pass through both bulges in a day, and see the Sun make spring and neap tides.",
+  "subject": "Geography",
+  "level": "Class 9",
+  "figureId": "iest2-01-006-f1",
+  "steps": [
+   {
+    "title": "Two bulges",
+    "say": "The Moon pulls on the water of the Earth. The sea bulges out on the side that faces the Moon, and on the far side too. The bulges are drawn far too big."
+   },
+   {
+    "title": "Twice a day",
+    "say": "The Earth turns once a day under the two bulges. So a place on the coast has two high tides and two low tides each day."
+   },
+   {
+    "title": "Spring tide",
+    "say": "At new Moon and at full Moon, the Sun, the Earth and the Moon are in one line. The pull of the Sun adds to that of the Moon. High tides are at their highest."
+   },
+   {
+    "title": "Neap tide",
+    "say": "At half Moon, the Sun and the Moon pull at right angles. The bulges are smaller, so the sea rises and falls less than at other times."
+   },
+   {
+    "title": "Through a month",
+    "say": "The Moon goes round the Earth in about a month. Spring tides come twice in that time, at new and at full Moon, with neap tides in between."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "sea-breeze",
+  "title": "Sea breeze and land breeze",
+  "blurb": "A strip of coast by day and by night. The land heats and cools faster than the sea, so the air goes round in a loop: a sea breeze by day, a land breeze by night.",
+  "subject": "Geography",
+  "level": "Class 7",
+  "figureId": "gecu1-07-007-f1",
+  "steps": [
+   {
+    "title": "The Sun heats both",
+    "say": "The Sun shines on the land and on the sea. Watch the two thermometers: the land heats up much faster than the water."
+   },
+   {
+    "title": "Warm air rises",
+    "say": "The hot land warms the air above it. Warm air is lighter, so it rises. Over the cooler sea the air is heavier and sinks."
+   },
+   {
+    "title": "Sea breeze",
+    "say": "Cool air from the sea flows in to take the place of the air that rose. This wind from the sea to the land is the sea breeze."
+   },
+   {
+    "title": "At night",
+    "say": "After sunset the land loses its heat quickly, but the water cools slowly. Now the sea is warmer than the land."
+   },
+   {
+    "title": "Land breeze",
+    "say": "Now the air rises over the warmer sea, and cool air flows out from the land to the sea: the land breeze. The real loop of air is far bigger than drawn."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "globe-grid",
+  "title": "Latitudes and longitudes",
+  "blurb": "A turning globe with the Equator, the Tropics, the polar circles and the meridians. Light up one family of lines at a time, then find a place by its latitude and its longitude.",
+  "subject": "Geography",
+  "level": "Class 6",
+  "figureId": "fees1-01-015-f1",
+  "steps": [
+   {
+    "title": "A net of lines",
+    "say": "A globe is a small model of the Earth. A net of lines is drawn on it. With these lines we can say exactly where any place is."
+   },
+   {
+    "title": "The Equator",
+    "say": "The Equator is a circle halfway between the two poles. It divides the Earth into a northern half and a southern half. Its latitude is 0°."
+   },
+   {
+    "title": "Parallels of latitude",
+    "say": "Circles parallel to the Equator are parallels of latitude. They grow smaller towards the poles, which are at 90°. Move the latitude slider."
+   },
+   {
+    "title": "Meridians of longitude",
+    "say": "Half circles from pole to pole are meridians of longitude. The Prime Meridian, through Greenwich, is 0°. We count east and west from it, up to 180°."
+   },
+   {
+    "title": "Find a place",
+    "say": "A parallel and a meridian cross at one point. Delhi is near 29°N and 77°E. Move the two sliders to find other places."
+   }
+  ],
+  "controls": [
+   {
+    "id": "lat",
+    "label": "Latitude",
+    "min": 0,
+    "max": 90,
+    "step": 1,
+    "init": 29,
+    "unit": "°N"
+   },
+   {
+    "id": "lon",
+    "label": "Longitude",
+    "min": 0,
+    "max": 180,
+    "step": 1,
+    "init": 77,
+    "unit": "°E"
+   }
+  ]
+ },
+ {
+  "id": "salt-crystal",
+  "title": "Inside a grain of salt",
+  "blurb": "Sodium ions and chloride ions sit in turn on a cube grid. See the six neighbours of one ion and watch the crystal grow.",
+  "subject": "Chemistry",
+  "level": "Class 9",
+  "figureId": "iesc1-09-012-f3",
+  "steps": [
+   {
+    "title": "Two kinds of ions",
+    "say": "Common salt is sodium chloride. It is made of small sodium ions with a positive charge and larger chloride ions with a negative charge."
+   },
+   {
+    "title": "Six neighbours",
+    "say": "Opposite charges pull together. Each sodium ion has six chloride ions around it, and each chloride ion has six sodium ions."
+   },
+   {
+    "title": "The pattern repeats",
+    "say": "The same pattern goes on in every direction. In real salt the ions touch each other. The rods here only show which ions are neighbours."
+   },
+   {
+    "title": "Why salt is cubes",
+    "say": "Because the ions stack in this square pattern, a salt crystal grows as a cube. Look at grains of salt through a magnifying glass."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "diamond-graphite",
+  "title": "Diamond and graphite",
+  "blurb": "The same carbon atoms, joined in two ways: a rigid network in diamond, and flat sheets that slide over each other in graphite.",
+  "subject": "Chemistry",
+  "level": "Class 10",
+  "figureId": "jesc1-04-004-f2",
+  "steps": [
+   {
+    "title": "Four bonds",
+    "say": "Diamond is pure carbon. Each carbon atom joins four others with strong bonds, and the same pattern goes on in every direction."
+   },
+   {
+    "title": "Why diamond is hard",
+    "say": "The bonds make one rigid network. It has no weak place where it can give way. That is why diamond is the hardest natural substance known."
+   },
+   {
+    "title": "Sheets of hexagons",
+    "say": "Graphite is pure carbon too. Here each atom joins only three others, in flat sheets of hexagons that lie one over the other."
+   },
+   {
+    "title": "Slippery sheets",
+    "say": "The sheets are far apart and hold each other weakly, so they slide. Graphite feels slippery, and a pencil leaves sheets of it on paper."
+   },
+   {
+    "title": "Graphite conducts",
+    "say": "In graphite each atom has one electron that is free. These electrons move along the sheets, so graphite conducts electricity. Diamond does not."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "states-of-matter",
+  "title": "Solid, liquid and gas",
+  "blurb": "Three boxes hold the same kind of particles: packed and trembling in a solid, sliding in a liquid, flying in a gas. Heat them and watch.",
+  "subject": "Chemistry",
+  "level": "Class 8",
+  "figureId": "hecu1-07-012-f1",
+  "steps": [
+   {
+    "title": "Solid",
+    "say": "In a solid the particles are packed close together in neat rows. They cannot leave their places. They only tremble. So a solid keeps its shape."
+   },
+   {
+    "title": "Liquid",
+    "say": "In a liquid the particles are still close, but they slide past each other. So a liquid flows and takes the shape of its container."
+   },
+   {
+    "title": "Gas",
+    "say": "In a gas the particles are far apart. They fly fast in all directions and bounce off the walls. So a gas fills all the space it gets."
+   },
+   {
+    "title": "Hotter means faster",
+    "say": "Heat gives the particles more energy, so they move faster. Move the slider to heat or cool all three boxes."
+   },
+   {
+    "title": "Melting and boiling",
+    "say": "Heat a solid enough and its particles break out of their rows: it melts. Heat the liquid more and the particles fly apart: it boils into a gas."
+   }
+  ],
+  "controls": [
+   {
+    "id": "heat",
+    "label": "Heat",
+    "min": 1,
+    "max": 5,
+    "step": 1,
+    "init": 2
+   }
+  ]
+ },
+ {
+  "id": "electrolysis",
+  "title": "Splitting water with electricity",
+  "blurb": "A battery sends a current through water. Bubbles of hydrogen and oxygen rise into two test tubes, twice as much hydrogen as oxygen.",
+  "subject": "Chemistry",
+  "level": "Class 10",
+  "figureId": "jesc1-01-009-f1",
+  "steps": [
+   {
+    "title": "The set-up",
+    "say": "Two graphite rods stand in water that has a few drops of acid in it. A test tube full of water covers each rod. Wires join the rods to a battery."
+   },
+   {
+    "title": "The current flows",
+    "say": "The battery sends a current through the water, from one rod to the other. Pure water conducts badly. The few drops of acid help it."
+   },
+   {
+    "title": "Hydrogen",
+    "say": "Bubbles of hydrogen form on the rod joined to the negative end of the battery: the cathode. They rise and push the water down the tube."
+   },
+   {
+    "title": "Oxygen",
+    "say": "Bubbles of oxygen form on the rod joined to the positive end: the anode. Fewer bubbles rise here, so this tube fills with gas more slowly."
+   },
+   {
+    "title": "Two volumes to one",
+    "say": "At every moment there is twice as much hydrogen as oxygen. Water is H₂O: it has two atoms of hydrogen for every atom of oxygen."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "galvanic-cell",
+  "title": "The Daniell cell",
+  "blurb": "A zinc rod and a copper rod stand in two beakers joined by a salt bridge. Electrons run through the wire from zinc to copper while the zinc rod gets thinner and the copper rod thicker.",
+  "subject": "Chemistry",
+  "level": "Class 12",
+  "figureId": "lech1-02-002-f1",
+  "steps": [
+   {
+    "title": "Two half cells",
+    "say": "A zinc rod stands in zinc sulphate solution and a copper rod in copper sulphate solution. A wire and a salt bridge join the two beakers."
+   },
+   {
+    "title": "Oxidation at zinc",
+    "say": "Zinc atoms leave the rod as zinc ions, and each leaves two electrons behind. The zinc rod, the anode, gets thinner (far faster here than in a real cell)."
+   },
+   {
+    "title": "Reduction at copper",
+    "say": "The electrons run through the wire to the copper rod. There, copper ions take them and settle on the rod as copper. This rod, the cathode, gets thicker."
+   },
+   {
+    "title": "The salt bridge",
+    "say": "Ions move through the salt bridge: negative ions to the zinc side, positive ions to the copper side. Both solutions stay neutral and the circuit is complete."
+   },
+   {
+    "title": "1.1 volts",
+    "say": "The voltmeter reads 1.1 volts. Electrons flow from zinc to copper. By convention the current flows the other way, from copper to zinc."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "distillation",
+  "title": "Distillation",
+  "blurb": "A mixture of acetone and water boils in a flask. The vapour runs down a cold condenser, turns into drops and collects as pure acetone.",
+  "subject": "Chemistry",
+  "level": "Class 9",
+  "figureId": "iesc1-05-009-f2",
+  "steps": [
+   {
+    "title": "The set-up",
+    "say": "A flask holds a mixture of acetone and water. A sloping glass tube, the condenser, joins it to a second flask. Cold water runs round the tube."
+   },
+   {
+    "title": "Heating",
+    "say": "The burner heats the mixture. At 56 °C it starts to boil. Bubbles rise and vapour goes up the neck, past the thermometer."
+   },
+   {
+    "title": "The condenser",
+    "say": "Cold water goes in at the bottom of the condenser and comes out at the top. It cools the vapour, and the vapour turns back into drops of liquid."
+   },
+   {
+    "title": "The distillate",
+    "say": "The drops run down and fall into the conical flask. This liquid is the distillate: pure acetone. The water stays behind in the first flask."
+   },
+   {
+    "title": "Why acetone first",
+    "say": "Acetone boils at 56 °C, water at 100 °C. The liquid that boils at the lower temperature turns to vapour first, so it comes over first."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "cone-volume",
+  "title": "Volume of a cone",
+  "blurb": "A cone and a cylinder have the same base and height. Pour sand from the cone three times and the cylinder is full.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "figureId": "iemh2-06-010-f1",
+  "steps": [
+   {
+    "title": "Same base and height",
+    "say": "A cone and a cylinder stand side by side. They have the same round base and the same height."
+   },
+   {
+    "title": "The first pour",
+    "say": "Fill the cone with sand to the brim and pour it into the cylinder. The sand fills one third of the cylinder."
+   },
+   {
+    "title": "The second pour",
+    "say": "Fill the cone again and pour. Now the cylinder is two thirds full."
+   },
+   {
+    "title": "The third pour",
+    "say": "The third cone of sand fills the cylinder to the top. Three cones fill one cylinder exactly."
+   },
+   {
+    "title": "The formula",
+    "say": "The volume of the cylinder is π r² h. The cone holds one third of that, so the volume of a cone is V = 1/3 π r² h."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "sphere-volume",
+  "title": "Volume of a sphere",
+  "blurb": "A glass ball just fits inside a cylinder. It opens into two bowls of water, and the two bowls fill two thirds of the cylinder.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "figureId": "iemh2-06-016-f1",
+  "steps": [
+   {
+    "title": "It just fits",
+    "say": "A hollow ball goes into a cylinder and just fits. The cylinder has the same radius r as the ball, and its height is 2r, the width of the ball."
+   },
+   {
+    "title": "Two halves",
+    "say": "The ball opens into two halves. Each half is a bowl, a hemisphere. Two bowls full of water are as much as the whole ball holds."
+   },
+   {
+    "title": "The first bowl",
+    "say": "Fill the first bowl to the brim and pour it into the cylinder. The water rises to one third of the height."
+   },
+   {
+    "title": "The second bowl",
+    "say": "Pour the second bowl. Now the water stands at two thirds. A sphere holds two thirds of what its cylinder holds."
+   },
+   {
+    "title": "The formula",
+    "say": "The cylinder holds π r² × 2r = 2π r³. Two thirds of that is the volume of the sphere: V = 4/3 π r³."
+   }
+  ],
+  "controls": []
+ },
+ {
+  "id": "pythagoras",
+  "title": "The Pythagoras theorem",
+  "blurb": "A right triangle has a square tray on each side. The sand from the two small trays fills the tray on the longest side exactly.",
+  "subject": "Mathematics",
+  "level": "Class 8",
+  "figureId": "hegp2-02-014-f1",
+  "steps": [
+   {
+    "title": "A right triangle",
+    "say": "A right triangle has one square corner. The two short sides are a and b. The longest side, opposite the right angle, is c: the hypotenuse."
+   },
+   {
+    "title": "A square on each side",
+    "say": "Build a square on each side, as a shallow tray. The two small trays are full of sand, to the same depth. The big tray is empty."
+   },
+   {
+    "title": "Fill the big square",
+    "say": "Pour both small trays into the big one. The sand fills the big tray exactly, to the same depth. Nothing is left over and no gap stays."
+   },
+   {
+    "title": "a² + b² = c²",
+    "say": "The depth is the same, so the areas add up. The squares on the two short sides together equal the square on the longest side: a² + b² = c²."
+   },
+   {
+    "title": "Try another triangle",
+    "say": "Move the slider to change the triangle. The numbers change, but the two small squares always fill the big one, as long as the corner is a right angle."
+   }
+  ],
+  "controls": [
+   {
+    "id": "triangle",
+    "label": "Triangle",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "init": 1
+   }
+  ]
+ },
+ {
+  "id": "conic-sections",
+  "title": "Conic sections",
+  "blurb": "A flat sheet cuts two cones that stand tip to tip. Tilt the sheet and the cut changes from a circle to an ellipse, a parabola and a hyperbola.",
+  "subject": "Mathematics",
+  "level": "Class 11",
+  "figureId": "kemh1-10-002-f2",
+  "steps": [
+   {
+    "title": "Cutting a cone",
+    "say": "Two cones stand tip to tip. A flat sheet cuts them. As the sheet tilts, the edge of the cut changes shape. These curves are the conic sections."
+   },
+   {
+    "title": "Circle",
+    "say": "Hold the sheet straight across the cone, at a right angle to its axis. The cut is a circle. Move the sheet up or down: it is still a circle."
+   },
+   {
+    "title": "Ellipse",
+    "say": "Tilt the sheet a little. The circle stretches into an ellipse. It is still a closed curve, because the sheet goes right through one cone."
+   },
+   {
+    "title": "Parabola",
+    "say": "Tilt until the sheet is parallel to the side of the cone. Now the curve never closes. It is a parabola, open at one end."
+   },
+   {
+    "title": "Hyperbola",
+    "say": "Tilt more and the sheet cuts both cones. The curve has two separate branches, one on each cone. It is a hyperbola."
+   }
+  ],
+  "controls": [
+   {
+    "id": "tilt",
+    "label": "Tilt of the sheet",
+    "min": 0,
+    "max": 90,
+    "step": 1,
+    "init": 30,
+    "unit": "°"
+   }
+  ]
+ },
+ {
+  "id": "cube-net",
+  "title": "The net of a cube",
+  "blurb": "A flat cross of six squares lies on your desk, folds up into a dice and opens again. Try three different nets, count faces, edges and corners, and see a shape that does not close.",
+  "subject": "Mathematics",
+  "level": "Class 8",
+  "figureId": "hegp2-04-011-f1",
+  "steps": [
+   {
+    "title": "A net of a cube",
+    "say": "This flat shape is made of six squares joined edge to edge. It is a net of a cube: cut it out, fold along the joins, and it closes into a cube."
+   },
+   {
+    "title": "Folding",
+    "say": "Each square folds up along the edge that joins it to the next, and the six squares become the faces of a dice. The slider folds two other nets of the same cube."
+   },
+   {
+    "title": "Faces, edges, corners",
+    "say": "A cube has 6 square faces, 12 edges and 8 corners. On a dice, the dots on opposite faces add up to 7. Check it as the cube turns."
+   },
+   {
+    "title": "Not every shape",
+    "say": "Not every shape of six squares is a net of a cube. Here two squares land on the same face and one side stays open. A cube has just 11 different nets."
+   }
+  ],
+  "controls": [
+   {
+    "id": "net",
+    "label": "Which net",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "init": 1
+   }
+  ]
+ }
+]

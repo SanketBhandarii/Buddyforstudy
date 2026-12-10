@@ -1,0 +1,28 @@
+{
+  "id": "morin-open-data-structures",
+  "title": "Open Data Structures",
+  "spineTitle": "Data Structures",
+  "authors": ["Pat Morin"],
+  "publisher": "Athabasca University Press",
+  "collection": "cse",
+  "department": "cse",
+  "departments": ["cse", "it"],
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "sourceUrl": "https://opendatastructures.org/",
+  "credit": "Open Data Structures by Pat Morin, AU Press, CC BY 3.0",
+  "attribution": "Open Data Structures by Pat Morin is licensed under a Creative Commons Attribution License (CC BY 3.0).",
+  "licenceEvidence": {
+    "url": "https://opendatastructures.org/",
+    "quote": "These books are released under a Creative Commons Attribution license (CC BY).",
+    "readOn": "2026-12-09"
+  },
+  "subject": "data-structures",
+  "subjectLabel": "Data Structures & Algorithms",
+  "language": "en",
+  "classLevel": 0,
+  "level": "Undergraduate",
+  "pdf": { "url": "https://opendatastructures.org/ods-cpp.pdf" },
+  "cover": null,
+  "chapters": "auto"
+}

@@ -1,0 +1,69 @@
+/* The homepage section "For every learner" (components/home/EveryLearner.tsx). Only tokens from index.css; the
+   colours inside the printed figure are the figure's own, like any printed page. */
+.every-learner { display: grid; gap: var(--space-5); padding-top: var(--space-7); padding-bottom: var(--space-7); }
+.every-learner h2 { font-size: clamp(30px, 5vw, 46px); text-align: center; }
+.el-lede { text-align: center; font-size: 19px; color: var(--pencil-soft); max-width: 60ch; margin: 0 auto; }
+.el-filters { position: absolute; width: 0; height: 0; overflow: hidden; }
+.el-controls { display: grid; gap: var(--space-3); justify-items: center; }
+.el-controls .a11y-group { justify-items: center; text-align: center; }
+.el-controls .a11y-choices { justify-content: center; }
+.el-sub { display: grid; gap: var(--space-2); justify-items: center; padding: var(--space-3) var(--space-4); background: var(--white); border: 2px dashed var(--pencil-faint); border-radius: var(--wobbly-md); }
+.el-sub .hint { max-width: 52ch; }
+.el-see { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; background: none; padding: 6px 10px; font-size: 17px; color: var(--pencil); }
+.el-see .knob { position: relative; width: 46px; height: 26px; border: 2.5px solid var(--pencil); border-radius: 14px; background: var(--paper-deep); }
+.el-see .knob::after { content: ""; position: absolute; top: 2px; left: 2px; width: 17px; height: 17px; border-radius: 50%; background: var(--white); border: 2px solid var(--pencil); transition: left var(--fast) var(--ease-out); }
+.el-see[aria-checked="true"] .knob { background: var(--pen); }
+.el-see[aria-checked="true"] .knob::after { left: 21px; }
+
+.el-compare { display: grid; grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr); gap: var(--space-3); align-items: stretch; }
+.el-arrow { align-self: center; color: var(--marker); }
+.el-arrow svg { width: 56px; height: 30px; }
+.el-panel { margin: 0; display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-3); min-width: 0; }
+.el-panel-head { display: grid; gap: var(--space-1); justify-items: start; }
+.el-panel-head b { font-family: var(--font-head); font-size: 21px; line-height: 1.2; }
+.el-tag { font-family: var(--font-head); font-weight: 700; font-size: 15px; padding: 2px 10px; border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); }
+.el-tag-before { background: var(--paper-deep); }
+.el-tag-after { background: var(--postit); transform: rotate(-1.5deg); }
+.el-note { font-size: 16px; color: var(--pencil-soft); }
+.el-view { position: relative; min-width: 0; }
+.el-circuit { display: block; width: 100%; height: auto; max-height: 240px; }
+
+/* the printed page: a plain sheet in a book's serif type */
+.el-print { position: relative; height: 100%; display: grid; gap: var(--space-2); align-content: start; background: var(--white); border: 1px solid var(--pencil-faint); box-shadow: var(--shadow-faint); padding: var(--space-4); font-family: "Noto Serif", Georgia, serif; overflow: hidden; }
+.el-print-text { font-size: 14px; line-height: 1.4; text-align: justify; color: var(--pencil); font-family: "Noto Serif", Georgia, serif; letter-spacing: 0; word-spacing: 0; }
+.el-print .el-circuit text { font-family: "Noto Serif", Georgia, serif; }
+.el-dense { font-size: 13px; line-height: 1.2; letter-spacing: -0.01em; }
+.el-blur { filter: blur(2.2px) contrast(0.7); }
+.el-blur .el-print-text { font-size: 12px; }
+
+/* the same page in Unfold: paper, pencil and a caption, as in a lesson */
+.el-live { position: relative; height: 100%; display: grid; gap: var(--space-3); align-content: start; background: var(--paper); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); box-shadow: var(--shadow); padding: var(--space-4); }
+.el-live .el-circuit text { font-family: var(--font-body); }
+.el-caption { background: var(--white); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); padding: 10px 14px; font-size: 18px; line-height: 1.4; box-shadow: var(--shadow-sm); }
+.el-said { display: flex; gap: var(--space-2); align-items: flex-start; }
+.el-said svg { flex: none; margin-top: 3px; color: var(--pen); }
+.el-dys { font-family: "Lexend", system-ui, sans-serif; }
+.el-dys p { font-family: "Lexend", system-ui, sans-serif; font-size: 19px; line-height: 1.9; letter-spacing: 0.06em; word-spacing: 0.18em; position: relative; z-index: 1; }
+.el-dys .el-ruler { position: absolute; left: 0; right: 0; height: 1.8em; font-size: 19px; transform: translateY(-50%); background: var(--postit); border-top: 2px solid var(--pen); border-bottom: 2px solid var(--pen); transition: top 120ms linear; }
+.el-dys p { margin: 0; }
+.el-strong { background: var(--white); border-width: 3.5px; }
+.el-strong .el-caption { font-size: 20px; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif; border-width: 3px; }
+.el-sound .el-bubble { display: flex; align-items: center; gap: var(--space-2); justify-self: start; background: var(--paper-deep); border: 2px dashed var(--pencil-faint); border-radius: var(--wobbly-md); padding: 8px 14px; color: var(--pencil-soft); font-family: var(--font-body); }
+.el-wave { letter-spacing: 0.3em; font-size: 20px; }
+.el-ask { display: flex; gap: var(--space-2); align-items: center; }
+.el-ask span { flex: 1; min-width: 0; background: var(--white); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); padding: 8px 12px; color: var(--pencil-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.el-ask b { background: var(--white); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); padding: 8px 14px; box-shadow: var(--shadow-sm); }
+
+/* motion: dots that fly round the circuit and a page that wobbles (still for anyone whose device or settings ask for calm) */
+.el-moving .el-circuit { animation: el-sway 2.2s var(--ease-inout) infinite; }
+@keyframes el-sway { 0%, 100% { transform: translateX(-4px) rotate(-1deg); } 50% { transform: translateX(4px) rotate(1deg); } }
+
+.el-apply { display: grid; justify-items: center; gap: var(--space-2); text-align: center; }
+.el-on { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-head); font-weight: 700; font-size: 20px; background: var(--postit); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); padding: 8px 16px; box-shadow: var(--shadow-sm); }
+.el-small { font-size: 16px; color: var(--pencil-soft); max-width: 52ch; }
+
+@media (max-width: 760px) {
+  .el-compare { grid-template-columns: minmax(0, 1fr); }
+  .el-arrow { justify-self: center; transform: rotate(90deg); }
+  .el-print, .el-live { padding: var(--space-3); }
+}

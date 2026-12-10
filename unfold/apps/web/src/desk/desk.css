@@ -1,0 +1,121 @@
+/* "On your desk": the gallery of 3D models (/ar) and one model (/ar/<id>). */
+
+/* ---- the gallery */
+.dk-page { max-width: 1120px; margin: 0 auto; padding: var(--space-5) var(--space-5) var(--space-6); display: grid; gap: var(--space-5); }
+.dk-head { display: grid; gap: var(--space-2); max-width: 720px; }
+.dk-head h1 { font-size: clamp(34px, 6vw, 52px); }
+.dk-head p { margin: 0; font-size: 20px; color: var(--pencil-soft); }
+.dk-filter { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.dk-chip { font-family: var(--font-head); font-weight: 700; font-size: 18px; padding: 6px 14px; min-height: 44px; background: var(--white); color: var(--pencil); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); }
+.dk-chip.on { background: var(--postit); box-shadow: var(--shadow-sm); transform: rotate(-1deg); }
+.dk-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: var(--space-5); }
+.dk-card { display: grid; gap: 6px; align-content: start; height: 100%; padding: 10px 10px 14px; background: var(--white); color: var(--pencil); text-decoration: none; border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); box-shadow: var(--shadow); transition: transform 0.12s, box-shadow 0.12s; }
+.dk-card:hover { transform: translate(-2px, -2px) rotate(-0.5deg); box-shadow: var(--shadow-lg); }
+.dk-card-pic { display: block; aspect-ratio: 4 / 3; overflow: hidden; border: 2px solid var(--pencil); border-radius: 10px 14px 9px 13px; background: var(--paper-deep); }
+.dk-card-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.dk-card-tags { display: flex; gap: 6px; flex-wrap: wrap; font-size: 15px; }
+.dk-card-tags span { background: var(--pen-wash); border: 1.5px solid var(--pencil); border-radius: 999px; padding: 0 9px; }
+.dk-card b { font-family: var(--font-head); font-size: 22px; line-height: 1.15; }
+.dk-card-blurb { color: var(--pencil-soft); font-size: 17px; line-height: 1.3; }
+.dk-note { display: grid; gap: var(--space-3); justify-items: start; padding: var(--space-5); background: var(--white); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); box-shadow: var(--shadow); }
+
+/* ---- one model: the model fills the window, the words lie over it */
+.desk { position: absolute; inset: 0; overflow: hidden; padding: 0 var(--safe-right) 0 var(--safe-left); }
+.dk-stage { position: absolute; inset: 0; }
+.dk-top { position: absolute; left: var(--safe-left); right: var(--safe-right); top: 0; z-index: 3; display: flex; align-items: center; gap: var(--space-2); padding: calc(var(--space-3) + var(--safe-top)) var(--space-4) var(--space-2); pointer-events: none; }
+.dk-top > * { pointer-events: auto; }
+.dk-top .title-pill { margin: 0; font-size: clamp(18px, 4.2vw, 24px); max-width: 560px; }
+.dk-top .title-pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dk-wait { position: absolute; left: 0; right: 0; top: 42%; text-align: center; margin: 0; }
+.dk-plain { position: absolute; inset: 90px var(--space-4) 240px; display: grid; gap: var(--space-3); justify-items: center; align-content: center; }
+.dk-plain img { max-width: 100%; max-height: 50vh; border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); box-shadow: var(--shadow); }
+
+.dk-panel { position: absolute; z-index: 3; left: calc(var(--space-4) + var(--safe-left)); bottom: calc(var(--space-4) + var(--safe-bottom)); width: min(430px, calc(100% - 2 * var(--space-4))); display: grid; gap: var(--space-3); padding: var(--space-4); background: var(--white); color: var(--pencil); border: 2.5px solid var(--pencil); border-radius: var(--wobbly-md); box-shadow: var(--shadow); }
+.dk-step { display: grid; gap: 2px; min-height: 104px; align-content: start; }
+.dk-step-n { font-size: 15px; color: var(--pencil-soft); }
+.dk-step h3 { font-size: 24px; }
+.dk-step p { margin: 0; font-size: 19px; line-height: 1.3; }
+.dk-knobs { display: grid; gap: var(--space-2); }
+.dk-knob { display: grid; gap: 2px; font-size: 17px; }
+.dk-knob b { font-family: var(--font-head); color: var(--pen); }
+.dk-knob input { width: 100%; min-height: 32px; accent-color: var(--pen); }
+.dk-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; }
+.dk-steps-nav { display: flex; align-items: center; gap: var(--space-2); }
+.dk-dots { display: inline-flex; gap: 6px; }
+.dk-dots i { width: 10px; height: 10px; border: 2px solid var(--pencil); border-radius: 50%; background: var(--white); }
+.dk-dots i.done { background: var(--pencil-faint); }
+.dk-dots i.on { background: var(--marker); transform: scale(1.25); }
+.dk-ar-tools { display: inline-flex; gap: var(--space-2); }
+.dk-ar-tools .secondary { min-height: 44px; padding: 6px 14px; }
+.dk-ar { font-size: 19px; padding: 8px 18px; min-height: 48px; background: var(--postit); }
+.dk-error { margin: 0; color: var(--marker-deep); font-size: 17px; }
+.dk-source { margin: 0; }
+.dk-quick { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
+.dk-hint { position: absolute; z-index: 3; left: 50%; top: calc(84px + var(--safe-top)); translate: -50% 0; width: max-content; max-width: calc(100% - 2 * var(--space-4)); text-align: center; }
+.dk-hint.small { font-size: 16px; }
+
+/* the stored picture: the model alone on the paper */
+.desk.is-poster .dk-top, .desk.is-poster .dk-panel, .desk.is-poster .dk-hint { display: none; }
+.desk.is-poster, .desk.is-poster.paper { background: #fdfbf7; background-image: none; }
+
+/* in AR the camera picture is behind everything: nothing of the page may cover it */
+.desk.in-ar, .desk.in-ar.paper { background: transparent !important; background-image: none !important; touch-action: none; }
+.desk.in-ar .dk-stage { visibility: hidden; }
+.desk.in-ar .dk-panel { padding: var(--space-3); gap: var(--space-2); background: color-mix(in srgb, var(--white) 92%, transparent); }
+.desk.in-ar .dk-step { min-height: 0; }
+.desk.in-ar .dk-step h3 { font-size: 20px; }
+.desk.in-ar .dk-step p { font-size: 17px; }
+
+@media (max-width: 720px) {
+  .dk-page { padding: var(--space-4); gap: var(--space-4); }
+  .dk-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--space-3); }
+  .dk-card b { font-size: 19px; } .dk-card-blurb { font-size: 15px; }
+  .dk-panel { left: var(--space-2); right: var(--space-2); bottom: calc(var(--space-2) + var(--safe-bottom)); width: auto; padding: var(--space-3); gap: var(--space-2); }
+  .dk-step { min-height: 92px; } .dk-step h3 { font-size: 21px; } .dk-step p { font-size: 17px; }
+  .dk-top { padding: calc(var(--space-2) + var(--safe-top)) var(--space-2) var(--space-2); }
+  .dk-source { display: none; }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  .dk-panel { width: min(340px, 46%); } .dk-step { min-height: 0; } .dk-step p { font-size: 16px; }
+}
+
+/* ---- the tutor's line under the step */
+.dk-tutor { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: center; font-size: 16px; color: var(--pencil); background: var(--pen-wash); border: 2px solid var(--pencil); border-radius: 12px 16px 11px 15px; padding: 6px 10px; }
+.dk-tutor i { grid-column: 1 / -1; font-style: normal; color: var(--pencil-soft); line-height: 1.25; max-height: 3.8em; overflow: hidden; }
+.dk-tutor.unavailable { background: var(--paper-deep); }
+
+/* ---- over a lesson: the model takes the whole window, with a way back */
+.desk.is-layer { position: fixed; z-index: 40; }
+
+/* ---- inside a diagram's page: the model in the figure's frame, its words under it */
+.desk.is-inline { position: relative; inset: auto; overflow: visible; padding: 0; display: grid; gap: var(--space-3); }
+.desk.is-inline .dk-stage { position: relative; inset: auto; height: clamp(300px, 54vh, 560px); border: 2px solid var(--pencil); border-radius: 12px 18px 11px 16px; overflow: hidden; background-color: var(--paper); background-image: radial-gradient(var(--paper-deep) 1px, transparent 1px); background-size: 24px 24px; }
+.desk.is-inline .dk-top { left: auto; right: 0; top: 0; padding: var(--space-2); }
+.desk.is-inline .dk-panel { position: static; width: auto; padding: 0; border: 0; box-shadow: none; background: none; }
+.desk.is-inline .dk-step { min-height: 0; }
+.desk.is-inline .dk-wait { top: 120px; }
+.desk.is-inline .dk-plain { position: static; inset: auto; }
+/* in AR the same element lies over the camera picture: it takes the window's layout again */
+.desk.is-inline.in-ar { position: fixed; inset: 0; display: block; }
+.desk.is-inline.in-ar .dk-top { left: var(--safe-left); right: var(--safe-right); padding: calc(var(--space-3) + var(--safe-top)) var(--space-4) var(--space-2); }
+.desk.is-inline.in-ar .dk-panel { position: absolute; left: var(--space-2); right: var(--space-2); bottom: calc(var(--space-2) + var(--safe-bottom)); width: auto; max-width: 460px; padding: var(--space-3); border: 2.5px solid var(--pencil); box-shadow: var(--shadow); background: color-mix(in srgb, var(--white) 92%, transparent); }
+.dk-url { overflow-wrap: anywhere; }
+
+/* ---- "this diagram can stand on your desk": the mark on a diagram, in the gallery and in the search */
+.sr-desk { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-head); font-weight: 700; font-size: 14px; line-height: 1; padding: 4px 9px; color: var(--pencil); background: var(--postit); border: 2px solid var(--pencil); border-radius: 999px; white-space: nowrap; }
+.sr-desk.big { font-size: 16px; padding: 5px 12px; }
+.dk-tabs { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+.dk-tab { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-head); font-weight: 700; font-size: 18px; min-height: 44px; padding: 6px 14px; background: var(--white); color: var(--pencil); border: 2px solid var(--pencil); border-radius: var(--wobbly-sm); }
+.dk-tab[aria-pressed="true"] { background: var(--postit); box-shadow: var(--shadow-sm); transform: rotate(-1deg); }
+.dk-row { display: grid; gap: var(--space-3); }
+.dk-row h2 { display: flex; align-items: center; gap: 8px; font-size: 24px; }
+.dk-row ul { list-style: none; margin: 0; padding: 4px 4px 12px; display: flex; gap: var(--space-4); overflow-x: auto; scroll-snap-type: x proximity; }
+.dk-row li { flex: 0 0 210px; scroll-snap-align: start; }
+.dk-row .dk-card { padding: 8px 8px 10px; box-shadow: var(--shadow-sm); }
+.dk-row .dk-card b { font-size: 19px; }
+.dk-find { display: grid; grid-template-columns: 132px 1fr; gap: var(--space-4); align-items: center; padding: var(--space-3); background: var(--white); color: var(--pencil); text-decoration: none; border: 2.5px solid var(--pencil); border-radius: var(--wobbly-sm); box-shadow: var(--shadow); }
+.dk-find img { width: 132px; aspect-ratio: 4 / 3; object-fit: cover; border: 2px solid var(--pencil); border-radius: 10px 14px 9px 13px; }
+.dk-find span { display: grid; gap: 4px; justify-items: start; }
+.dk-find b { font-family: var(--font-head); font-size: 22px; line-height: 1.15; }
+.dk-find small { color: var(--pencil-soft); font-size: 16px; }
+@media (max-width: 720px) { .dk-find { grid-template-columns: 96px 1fr; gap: var(--space-3); } .dk-find img { width: 96px; } .dk-find b { font-size: 19px; } .dk-row li { flex-basis: 170px; } }
