@@ -6,8 +6,12 @@
 **/dist/
 **/.data/
 **/uploads/
-# the library, its downloads and the search index live in the bucket, never in the image
-data/
+# Include runtime textbook library (~2.15 GB), excluding raw PDFs, temp work, and obsolete search indexes
+data/library/_raw/
+data/library/_work/
+data/library/index/eng-1796826333051/
+data/library/index/eng-1796828748874/
+data/library/index/eng-1796834433995/
 # agent worktrees and local tooling
 .claude/
 # evaluation runs and test pages (NCERT pages may not be republished)

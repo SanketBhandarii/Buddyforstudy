@@ -102,7 +102,7 @@ export function A11ySettings({ headingLevel = 2 }: { headingLevel?: 2 | 3 }) {
 
       <Section title="Motion and the tutor" level={headingLevel}>
         <Choices label="Tutor mode" hint="Calm Lesson Tutor explains step by step without background mic interruption." value={p.tutorVoice} options={[{ v: 'natural', l: 'Lesson Tutor (Calm)' }, { v: 'live', l: 'Gemini Live AI' }]} onPick={pick('tutorVoice')} />
-        <Choices label="Voice accent & tone" value={p.indianVoice} options={[{ v: 'indian_calm', l: 'Calm Human (Vindemiatrix)' }, { v: 'warm_male', l: 'Warm Male (Umbriel)' }, { v: 'warm_female', l: 'Soft Female (Sulafat)' }, { v: 'indian_male', l: 'Lightweight TTS' }]} onPick={pick('indianVoice')} />
+        <Choices label="Voice accent & tone" value={p.indianVoice} options={[{ v: 'indian_calm', l: 'Calm Indian (Neerja)' }, { v: 'warm_male', l: 'Warm Male (Umbriel)' }, { v: 'warm_female', l: 'Soft Female (Sulafat)' }, { v: 'indian_male', l: 'Indian Male (Prabhat)' }]} onPick={pick('indianVoice')} />
         <div className="a11y-switches">
           <Switch on={p.motion === 'reduced'} label="Calm pictures" hint="Nothing moves on its own; each step shows its final picture" onFlip={(v) => set({ motion: v ? 'reduced' : 'default' })} />
           <Switch on={p.describeVisuals} label="Describe the pictures" hint="The tutor says in words what is drawn and what moves" onFlip={pick('describeVisuals')} />

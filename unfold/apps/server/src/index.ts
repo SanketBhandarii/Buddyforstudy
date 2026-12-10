@@ -724,7 +724,7 @@ if (fs.existsSync(webDist)) {
 }
 
 warmTracking().then(() => console.log('[tracking] worker pool warm')).catch((e) => console.warn('[tracking] pool failed', e));
-const server = serve({ fetch: app.fetch, port: config.port }, (info) => console.log(`[server] listening on http://localhost:${info.port} (project ${config.project}, ${config.location})`));
+const server = serve({ fetch: app.fetch, port: config.port, hostname: '0.0.0.0' }, (info) => console.log(`[server] listening on http://0.0.0.0:${info.port} (project ${config.project}, ${config.location})`));
 // on Cloud Run: one request to this service's own address, so the processor stays on while the index loads (see
 // /api/warm). The request may reach another server of the service; that one is then warm too, or was already.
 if (process.env.K_REVISION && process.env.PUBLIC_ORIGIN) {

@@ -1,6 +1,6 @@
 # Living Book — single Cloud Run service: API + pipeline + built web app.
 FROM node:24-slim AS build
-RUN corepack enable && corepack prepare pnpm@9.4.0 --activate
+RUN npm install -g pnpm@9.4.0
 WORKDIR /app
 COPY package.json pnpm-workspace.yaml pnpm-lock.yaml tsconfig.base.json ./
 COPY packages/scene/package.json packages/scene/
@@ -15,7 +15,7 @@ COPY apps ./apps
 RUN pnpm --filter @living-textbook/sdk build && pnpm --filter @living-book/web build && pnpm --filter @living-book/server build
 
 FROM node:24-slim
-RUN corepack enable && corepack prepare pnpm@9.4.0 --activate
+RUN npm install -g pnpm@9.4.0
 RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg poppler-utils && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 ENV NODE_ENV=production
@@ -33,7 +33,8 @@ COPY --from=build /app/apps/web/dist ./apps/web/dist
 COPY --from=build /app/packages/sdk/dist ./packages/sdk/dist
 COPY packages/scene/src ./packages/scene/src
 COPY apps/server/assets ./apps/server/assets
+COPY data/library ./data/library
 WORKDIR /app/apps/server
-ENV PORT=8080 WEB_DIST=/app/apps/web/dist SDK_DIST=/app/packages/sdk/dist DATA_DIR=/tmp/living-book-data
+ENV PORT=8080 WEB_DIST=/app/apps/web/dist SDK_DIST=/app/packages/sdk/dist LIBRARY_DIR=/app/data/library DATA_DIR=/tmp/unfold-data STORE=local
 EXPOSE 8080
 CMD ["node", "dist/index.mjs"]

@@ -76,9 +76,18 @@ export async function speakWithGateway(opts: {
 
   let res: { bytes: Buffer; mime: string; durationMs: number; provider: string } | null = null;
 
-  if (!pref.forceEdge && opts.allowAi !== false) {
+  if (pref.forceEdge && edgeTtsAvailable()) {
     try {
-      // synthesize() tries all Gemini keys on gemini-2.5-flash-preview-tts, then fails over to Groq Orpheus (3 keys)
+      const r = await synthesizeEdge({ text: clean, voice: pref.edge });
+      res = { bytes: r.bytes, mime: r.mime, durationMs: r.durationMs, provider: `edge:${pref.edge}` };
+    } catch (e: any) {
+      console.warn('[tts-gateway] edge voice unavailable, failing over to AI voice:', String(e?.message || e).slice(0, 100));
+    }
+  }
+
+  if (!res && opts.allowAi !== false) {
+    try {
+      // synthesize() tries all Gemini keys on gemini-3.1-flash-tts-preview / gemini-2.5-flash-preview-tts, then fails over to Groq Orpheus
       const r = await synthesize({ text: clean, voice: pref.gemini });
       res = {
         bytes: r.wav,

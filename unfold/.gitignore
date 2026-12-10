@@ -20,6 +20,7 @@ eval/pages-ncert/
 
 # Library data (NCERT books, page images, search index): kept on disk and in the private bucket, never in git
 data/
+docs/*.mp4
 
 # Agent worktrees
 .claude/worktrees/
