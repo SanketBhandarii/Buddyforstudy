@@ -162,7 +162,7 @@ export class DeskPlayer {
   /** The part of the window the words leave free: its share of the width and of the height, and where its middle is. */
   private free(w: number, h: number) {
     if (this.session || this.opts.alone || this.opts.inline) return { fw: 1, fh: 0.92, dx: 0, dy: 0 };
-    if (w >= 900 && w / h >= 0.9) return { fw: (w - 470) / w, fh: 0.9, dx: 235, dy: h * 0.03 };   // a card of words on the left
+    if (w >= 900 && w / h >= 0.9) return { fw: (w - 460) / w, fh: 1.12, dx: 230, dy: -h * 0.06 };   // a card of words on the left
     if (w / h >= 0.9) return { fw: 1, fh: 0.62, dx: 0, dy: -h * 0.12 };                           // a low wide window: the card is at the bottom
     return { fw: 1, fh: 0.62, dx: 0, dy: -h * 0.13 };                                             // a phone held upright: the words are a sheet at the bottom
   }
