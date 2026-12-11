@@ -1,4 +1,4 @@
-# Unfold — Interactive Engineering Textbook & AI Tutor Platform
+# Unfold - Interactive Engineering Textbook & AI Tutor Platform
 
 **Unfold** turns static engineering textbooks into interactive visual lessons with animated diagrams, a calm voice tutor, interactive 3D lab models, AR textbook tracking, voice Q&A, and instant chapter quizzes — built on a zero-cost, local-first AI architecture.
 
