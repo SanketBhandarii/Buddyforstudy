@@ -687,9 +687,9 @@ if (fs.existsSync(webDist)) {
   // checking views, ?poster and ?lab, stay).
   app.get('/ar', (c) => c.redirect('/diagrams', 301));
   app.get('/ar/:id', async (c, next) => {
-    if (c.req.query('poster') !== undefined || c.req.query('lab') !== undefined) return next();
     const m = deskModels().find((x) => x.id === c.req.param('id'));
-    return c.redirect(m?.figureId ? `/diagrams/${m.figureId}?3d=1` : '/diagrams', m ? 301 : 302);
+    if (m || c.req.query('poster') !== undefined || c.req.query('lab') !== undefined) return next();
+    return c.redirect('/diagrams', 302);
   });
   // the desk models' files for Apple's AR viewer: it opens a .usdz only when the file is sent as one
   app.get('/models/:name{[a-z0-9-]+\\.usdz}', (c) => {

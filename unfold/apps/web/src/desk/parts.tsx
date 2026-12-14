@@ -2,7 +2,7 @@
 // the row of such diagrams at the top of the gallery, and the card a search shows. No three.js here.
 import { Icon } from '../components/Icon';
 import { Link } from '../lib/nav';
-import { ENGINEERING_DESK, deskPoster, deskUrl } from './catalog';
+import { ENGINEERING_DESK, deskPoster } from './catalog';
 import type { DeskMeta } from './types';
 import './desk.css';
 
@@ -11,7 +11,7 @@ export function DeskMark({ big }: { big?: boolean }) {
   return <span className={`sr-desk ${big ? 'big' : ''}`} title="This diagram has a 3D model that can stand on your desk"><Icon name="shapes" size={big ? 17 : 14} />Stands on your desk</span>;
 }
 
-/** The engineering diagrams that stand on a desk, in a row: each opens its diagram's own page with the model showing. */
+/** The engineering diagrams that stand on a desk, in a row: each opens the full interactive 3D lab. */
 export function DeskRow({ limit }: { limit?: number }) {
   const list = limit ? ENGINEERING_DESK.slice(0, limit) : ENGINEERING_DESK;
   if (!list.length) return null;
@@ -21,7 +21,7 @@ export function DeskRow({ limit }: { limit?: number }) {
       <ul>
         {list.map((m) => (
           <li key={m.id}>
-            <Link to={deskUrl(m)} className="dk-card">
+            <Link to={`/ar/${m.id}?lab`} className="dk-card">
               <span className="dk-card-pic"><img src={deskPoster(m.id)} alt="" loading="lazy" decoding="async" width={320} height={240} /></span>
               <span className="dk-card-tags"><span>{m.topic}</span><span>{m.level}</span></span>
               <b>{m.title}</b>
@@ -33,10 +33,10 @@ export function DeskRow({ limit }: { limit?: number }) {
   );
 }
 
-/** A search found an idea we have as a 3D model: the way to it (its diagram's page). */
+/** A search found an idea we have as a 3D model: open its interactive 3D view directly. */
 export function DeskFind({ meta }: { meta: DeskMeta }) {
   return (
-    <Link to={deskUrl(meta)} className="dk-find">
+    <Link to={`/ar/${meta.id}?lab`} className="dk-find">
       <img src={deskPoster(meta.id)} alt="" width={132} height={99} />
       <span>
         <DeskMark />

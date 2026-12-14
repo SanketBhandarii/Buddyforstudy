@@ -22,8 +22,8 @@ import './desk.css';
 /** `?poster` in the address: the model alone, for taking its stored picture. `?lab`: the model's own page, for checks. */
 const QUERY = new URLSearchParams(location.search);
 const POSTER = QUERY.has('poster'), LAB = QUERY.has('lab');
-/** Old links to a model's own page lead to its diagram. (Set it to false while models are written and checked on /ar/<id>.) */
-const SEND_ON = true;
+/** Keep /ar/:id opening the interactive 3D view directly rather than redirecting to pruned legacy figure URLs. */
+const SEND_ON = false;
 // a handle for the script that makes the stored files (scripts/desk-store.mjs)
 (window as unknown as { __deskList?: unknown }).__deskList = DESK.map(({ id, title, blurb, subject, level, posterStep, steps, controls, source }) => (
   { id, title, blurb, subject, level, posterStep: posterStep ?? 0, figureId: source?.figureId, steps: steps.map((s) => ({ title: s.title, say: s.say })), controls: controls ?? [] }));
