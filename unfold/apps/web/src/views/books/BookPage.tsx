@@ -4,7 +4,8 @@ import { Icon } from '../../components/Icon';
 import { Link, navigate } from '../../lib/nav';
 import { NotFound, bookUrl, firstPageUrl, getBook, isListed, pageUrl, peekBook, type BookView } from '../../lib/books';
 import { parsePageId } from '@living-book/scene';
-import { Cover, Failed, Loading, levelOf } from './parts';
+import { Cover, Failed, Loading, levelOf, sharedDepartments } from './parts';
+import { DEPT_MAP } from '../../lib/books';
 import { backToShelf } from './view';
 
 export function BookPage({ bookId }: { bookId: string }) {
@@ -52,6 +53,7 @@ export function BookPage({ bookId }: { bookId: string }) {
             <span className="bk-postit">{book.subjectLabel}{levelOf(book) ? <> &middot; {levelOf(book)}</> : null}</span>
             <h1>{book.title}</h1>
             <p className="bk-book-by">{byline(book)}</p>
+            {sharedDepartments(book).length > 1 ? <p className="bk-shared-note">Shared textbook · {sharedDepartments(book).map((d) => DEPT_MAP[d].short).join(' / ')}. The same book appears on each branch’s shelf.</p> : null}
             <div className="bk-stat-row">
               <span className="bk-stat-pill">{book.chapters.length} Chapters</span>
               <span className="bk-stat-pill">{book.pageCount} Pages</span>

@@ -16,7 +16,7 @@ import { prefetchPictures } from '../../three/pictures';
 import { arrivalCaseOf } from './world/hall';
 import { profileClass, profileDepartment } from '../../lib/profile';
 import { addressOf, arrivalPlace, findPlace, nearestClass, placeFromAddress, planOf, wingOf, type Place, type Wing } from './plan';
-import { Failed } from './parts';
+import { Failed, sharedDepartments } from './parts';
 import { Shelves } from './Shelves';
 import { noteShelf, useLibraryView, useViewStore, type ViewWhy } from './view';
 import type { Stage3DHandle } from './world/Stage3D';
@@ -137,8 +137,9 @@ export function Library({ active, returning, onOpen, onTake, taking }: LibraryPr
     ? <>{place.cls ? `Class ${place.cls}` : place.label}</>
     : <>Choose a department</>;
   const soon = place ? place.books.length - place.opens : 0;
+  const shared = place?.books.filter((b) => sharedDepartments(b).length > 1).length ?? 0;
   const status = !place ? 'Select a branch to focus its engineering shelves.'
-    : `${place.opens} of ${place.books.length} textbooks ready${soon ? ` · ${soon} queued` : ''}`;
+    : `${place.opens} of ${place.books.length} textbooks ready${soon ? ` · ${soon} queued` : ''}${shared ? ` · ${shared} shared across branches` : ''}`;
 
   const header = (
     <header ref={top} className="bk-top">

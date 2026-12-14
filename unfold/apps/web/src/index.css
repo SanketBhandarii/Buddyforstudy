@@ -96,7 +96,7 @@ button:focus-visible, label:focus-visible, input:focus-visible { outline: 2px so
 .spark-button.on { background: var(--postit); }
 
 .wordmark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-head); font-weight: 700; font-size: 18px; letter-spacing: 0.04em; text-transform: uppercase; }
-.wordmark .mark { width: 16px; height: 22px; border: 2px solid var(--pencil); border-radius: 4px 7px 7px 4px; background: var(--postit); box-shadow: 2px 2px 0 0 var(--pencil); flex: none; }
+.wordmark .mark { width: 28px; height: 28px; background: url('/icons/icon.svg?v=unfold-2') center / contain no-repeat; flex: none; }
 @keyframes bang { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(10deg); } }
 @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
 @media (max-width: 380px) { .how-arrow { display: none; } .how-step { width: 32%; } }

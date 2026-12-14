@@ -158,14 +158,20 @@ export function buildScenery(stage: Stage, hall: HallPlan, opts: { extras: boole
           const u = cw / 100;
           note(ctx, x, y, cw, ch, t.white, t, rnd, u * 0.9);
           ctx.fillStyle = cssOf(rgb(t.pencil), 0.2); ctx.fillRect(x + cw / 2 - 11 * u, y + 0.2 * u, 22 * u, 5.5 * u); // a strip of tape
-          const title = fitText(ctx, wing.title, cw - 18 * u, 2, [13 * u, 11 * u, 9 * u], head);
+          const title = fitText(ctx, wing.title, cw - 18 * u, 2, [11 * u, 10 * u, 9 * u], head);
+          const titleHeight = title.size * (1 + (title.lines.length - 1) * 1.12);
+          const titleTop = y + 9 * u;
           ctx.fillStyle = t.pencil; ctx.font = head(title.size);
-          drawLines(ctx, title.lines, x + cw / 2, y + ch * 0.26, title.size, 1.05);
+          drawLines(ctx, title.lines, x + cw / 2, titleTop + titleHeight / 2, title.size, 1.12);
+          // Follow the final title line, including wrapped headings, instead of crossing it at a fixed height.
+          const underlineY = titleTop + titleHeight + 2.2 * u;
+          const underlineWidth = Math.min(cw - 22 * u, ctx.measureText(title.lines.at(-1) || '').width);
           ctx.strokeStyle = t.marker; ctx.lineWidth = 0.9 * u; ctx.lineCap = 'round';
-          wobblyLine(ctx, x + 22 * u, y + ch * 0.4, x + cw - 22 * u, y + ch * 0.395, rnd, 0.5 * u);
-          const blurb = fitText(ctx, wing.blurb || 'Take a book. Open any page.', cw - 20 * u, 3, [6.2 * u, 5.4 * u, 4.8 * u], body);
+          wobblyLine(ctx, x + (cw - underlineWidth) / 2, underlineY, x + (cw + underlineWidth) / 2, underlineY, rnd, 0.18 * u);
+          const blurb = fitText(ctx, wing.blurb || 'Take a book. Open any page.', cw - 20 * u, 3, [5.4 * u, 4.8 * u], body);
+          const blurbHeight = blurb.size * (1 + (blurb.lines.length - 1) * 1.2);
           ctx.fillStyle = cssOf(rgb(t.pencilSoft, t.white)); ctx.font = body(blurb.size);
-          drawLines(ctx, blurb.lines, x + cw / 2, y + ch * 0.6, blurb.size, 1.2);
+          drawLines(ctx, blurb.lines, x + cw / 2, underlineY + 3 * u + blurbHeight / 2, blurb.size, 1.2);
           const tag = wing.licence || wing.credit || '';
           if (tag) { ctx.font = head(5 * u); ctx.fillStyle = t.pen; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(tag, x + cw / 2, y + ch * 0.85, cw - 20 * u); }
         });

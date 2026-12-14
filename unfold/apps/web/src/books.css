@@ -320,9 +320,9 @@ a.bk-spine:focus-visible { outline: 3px dashed var(--pen); outline-offset: 4px; 
 .bk-workspace-main { display: grid; gap: var(--space-6); min-width: 0; }
 .bk-chapters-head { display: grid; gap: 4px; }
 .bk-chapters.bk-chapters-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--space-3); background: transparent; border: 0; box-shadow: none; padding: 0; }
-.bk-ch-card { background: var(--white); border: 2px solid var(--pencil); border-radius: 14px; box-shadow: 0 3px 0 var(--pencil); transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease; min-width: 0; }
-.bk-ch-card.open:hover { transform: translateY(-2px); box-shadow: 0 5px 0 #0041ca; border-color: #0041ca; }
-.bk-ch-card .bk-ch-link { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto; gap: 6px 12px; align-items: start; padding: var(--space-3) var(--space-4); }
+.bk-ch-card { display: flex; flex-direction: column; background: var(--white); border: 2px solid var(--pencil); border-radius: 14px; box-shadow: 0 3px 0 var(--pencil); transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease; min-width: 0; }
+.bk-ch-card.open:is(:hover, :focus-within) { background: var(--postit); transform: translateY(-2px); box-shadow: 0 5px 0 var(--pen); border-color: var(--pen); }
+.bk-ch-card .bk-ch-link { flex: 1; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto; gap: 6px 12px; align-items: start; align-content: start; padding: var(--space-3) var(--space-4); border-radius: 12px; }
 .bk-ch-card .bk-ch-n { background: #f0d7ff; transform: none; border-radius: 10px; width: 34px; height: 34px; font-size: 16px; grid-row: 1; }
 .bk-ch-card .bk-ch-body { display: grid; gap: 4px; min-width: 0; grid-column: 2; grid-row: 1; }
 .bk-ch-card .bk-ch-title { font-size: 18px; line-height: 1.25; }
@@ -349,6 +349,8 @@ a.bk-spine:focus-visible { outline: 3px dashed var(--pen); outline-offset: 4px; 
 .bk-ch-link { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-4); align-items: start; padding: var(--space-2) var(--space-2); color: var(--pencil); text-decoration: none; border-radius: var(--wobbly-sm); min-height: 44px; }
 a.bk-ch-link:hover { background: var(--postit); }
 a.bk-ch-link:hover .bk-ch-title { text-decoration: underline wavy var(--marker); text-underline-offset: 5px; }
+.bk-ch-card a.bk-ch-link:is(:hover, :focus-visible) .bk-ch-title { text-decoration: underline; text-decoration-color: var(--marker); text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-skip-ink: auto; }
+.bk-shared-note { font-size: 14px; line-height: 1.5; color: var(--pencil-soft); }
 .bk-ch-n { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border: 2.5px solid var(--pencil); border-radius: var(--rough-circle); font-family: var(--font-head); font-weight: 700; font-size: 19px; background: var(--paper); transform: rotate(-4deg); }
 .bk-ch.open .bk-ch-n { background: var(--white); color: var(--pen); }
 .bk-ch-body { display: grid; gap: 2px; }

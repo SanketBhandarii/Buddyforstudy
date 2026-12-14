@@ -48,6 +48,10 @@ const imprint = (b: ShelfBook) => (!b.publisher ? '' : b.publisher.length <= 7 ?
 export const levelOf = (b: Pick<ShelfBook, 'classLevel' | 'level' | 'department'>) =>
   (b.department ? DEPT_MAP[b.department]?.label || b.department.toUpperCase() : b.classLevel >= 1 ? `Class ${b.classLevel}` : b.level || '');
 
+/** One textbook can serve several branches; its original cover stays the same on every shelf. */
+export const sharedDepartments = (b: Pick<ShelfBook, 'department' | 'departments'>) =>
+  [...new Set([b.department, ...(b.departments ?? [])])].filter((d): d is NonNullable<ShelfBook['department']> => !!d);
+
 const bBadge = (b: Pick<ShelfBook, 'classLevel' | 'department'>) =>
   b.department ? (DEPT_MAP[b.department]?.short ?? b.department.toUpperCase()) : b.classLevel >= 1 ? String(b.classLevel) : '';
 
@@ -74,7 +78,7 @@ export function Cover({ book, small = false, eager = false }: { book: ShelfBook;
   const [state, setState] = useState<'waiting' | 'shown' | 'broken'>('waiting');
   const img = useRef<HTMLImageElement>(null);
   // a picture the browser already has may be complete before React listens for its load
-  useLayoutEffect(() => { const el = img.current; if (el?.complete && el.naturalWidth > 0) setState('shown'); }, []);
+  useLayoutEffect(() => { const el = img.current; setState(el?.complete && el.naturalWidth > 0 ? 'shown' : 'waiting'); }, [book.id, book.coverUrl]);
   if (!book.coverUrl || isListed(book) || state === 'broken') return <DrawnCover book={book} small={small} />;
   return (
     <span className={`bk-cover-frame ${state === 'shown' ? 'is-shown' : ''}`}>
