@@ -51,23 +51,23 @@ const STEPS = [
 const FAQS: { id: string; q: string; a: string }[] = [
   {
     id: '01',
-    q: 'Are the engineering textbooks complete from Chapter 1?',
-    a: 'Yes. Every department shelf provides full openly licensed (CC BY / CC BY-SA) textbooks starting directly from Chapter 1.',
+    q: 'Which engineering branches and textbooks are included?',
+    a: 'Unfold provides 12 complete openly licensed (CC BY / CC BY-SA) textbooks across CSE, IT, Mechanical, Electrical, ECE, Civil, and Chemical Engineering starting from Chapter 1.',
   },
   {
     id: '02',
-    q: 'How do I animate a diagram on the right-hand page?',
-    a: 'In the two-page reader, click directly on the right-hand sheet (or select Right page in the bottom toolbar), then press Bring alive.',
+    q: 'Can I scan my own printed textbook or handwritten notes?',
+    a: 'Yes. Click Scan physical page to open your phone camera or Upload photo from your computer. Unfold reads the diagram, animates it, and lets you ask questions about that page.',
   },
   {
     id: '03',
-    q: 'Is Unfold free to use?',
-    a: 'Yes. Textbooks are free and open-license, lesson history is saved locally, and AI generation runs on free-tier Gemini API keys.',
+    q: 'How does the live AI voice tutor work while studying?',
+    a: 'Inside any lesson, tap Ask to speak naturally at 24 kHz low-latency audio. The tutor explains the exact concept on the page and highlights or steps through the diagram in real time.',
   },
   {
     id: '04',
-    q: 'Can I scan pages from a paper textbook?',
-    a: 'Yes. Click Scan physical page to open the camera on a phone, or upload a photo of any textbook page from your computer.',
+    q: 'Is Unfold free, and does it support accessibility modes?',
+    a: 'Yes, completely free. Unfold also includes OpenDyslexic font switching, a focus reading ruler, word-by-word captions, reduced motion, and 4 color-blindness modes calibrated in OKLab.',
   },
 ];
 
@@ -102,8 +102,8 @@ export function HomeView({ onScan, onPhoto }: Props) {
         <div className="uf-wrap uf-hero-grid">
           <div className="uf-hero-copy">
             <h1 id="hero-heading" className="uf-h1">
-              Turn static textbook diagrams into{' '}
-              <span className="uf-serif">interactive lessons.</span>
+              Understand engineering books{' '}
+              <span className="uf-serif">better with AI.</span>
             </h1>
 
             <p className="uf-lede">
@@ -115,12 +115,15 @@ export function HomeView({ onScan, onPhoto }: Props) {
                 <span>Browse Textbooks</span>
                 <Icon name="next" size={18} />
               </Link>
-              <button type="button" className="secondary" onClick={scan}>
-                <Icon name="camera" size={18} />
+            </div>
+            <div className="uf-hero-secondary">
+              <button type="button" className="uf-quiet-link" onClick={scan}>
+                <Icon name="camera" size={15} />
                 <span>Scan physical page</span>
               </button>
-              <button type="button" className="link" onClick={() => fileRef.current?.click()}>
-                <Icon name="upload" size={16} />
+              <span aria-hidden="true">·</span>
+              <button type="button" className="uf-quiet-link" onClick={() => fileRef.current?.click()}>
+                <Icon name="upload" size={15} />
                 <span>Upload photo</span>
               </button>
               <input

@@ -1,6 +1,7 @@
 // The search, the gallery and one figure, as the server sends them (apps/server/src/search/*), plus what the search
 // screens keep on this device: the last few searches.
 import type { LibDepartment, LibFigureKind, LibSource, LibSubject, SearchDocType, SearchHit, SearchSuggestion } from '@living-book/scene';
+import { apiUrl } from './net';
 
 /** `grade` is 'Class 10', or the level of a book without a class ('College'); older servers do not send it. */
 export type Place = { bookId: string; bookTitle: string; classLevel: number; grade?: string; subject: LibSubject; chapter: number; chapterTitle: string; url: string };
@@ -34,11 +35,25 @@ export type Gallery = { items: FigureCard[]; total: number; kinds: Partial<Recor
 export type FigurePage = { figure: FigureCard & BookCredit & { caption?: string; shows?: string; simIdea?: string; concepts: string[]; publisher?: string }; related: FigureCard[] };
 export type Filters = { class?: number; dept?: LibDepartment; subject?: LibSubject; type?: 'concept' | 'figure' | 'page' | 'chapter' | 'book'; kind?: LibFigureKind };
 
+function normalizeUrls(v: unknown): unknown {
+  if (Array.isArray(v)) return v.map(normalizeUrls);
+  if (v && typeof v === 'object') {
+    for (const [k, val] of Object.entries(v as Record<string, unknown>)) {
+      if (typeof val === 'string' && (k === 'thumbUrl' || k === 'imageUrl' || k === 'coverUrl')) {
+        (v as Record<string, unknown>)[k] = apiUrl(val);
+      } else if (val && typeof val === 'object') {
+        normalizeUrls(val);
+      }
+    }
+  }
+  return v;
+}
+
 async function getJson<T>(url: string, signal?: AbortSignal): Promise<T> {
   const r = await fetch(url, { signal });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error((j as any)?.error || `The search did not answer (${r.status}).`);
-  return j as T;
+  return normalizeUrls(j) as T;
 }
 const qs = (o: Record<string, string | number | undefined>) => {
   const p = new URLSearchParams();

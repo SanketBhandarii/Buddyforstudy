@@ -8,7 +8,7 @@ import '../generated/protocol.dart';
 
 String computeOriginFromEnv() =>
     Platform.environment['UNFOLD_COMPUTE_ORIGIN'] ??
-    'https://unfold-52520628828.asia-south1.run.app';
+    'https://unfold-api-gaog.onrender.com';
 
 /// Core Serverpod RPC endpoint managing Unfold study persistence,
 /// PostgreSQL state, and Serverpod Cloud Storage snapshots.
