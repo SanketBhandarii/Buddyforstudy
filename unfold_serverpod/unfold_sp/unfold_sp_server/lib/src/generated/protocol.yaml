@@ -1,0 +1,11 @@
+greeting:
+  - hello:
+study:
+  - saveBookmark:
+  - listBookmarks:
+  - deleteBookmark:
+  - recordQuizAttempt:
+  - listQuizAttempts:
+  - archiveScan:
+  - listScans:
+  - summary:

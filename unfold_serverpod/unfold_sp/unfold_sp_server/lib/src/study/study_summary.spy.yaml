@@ -1,0 +1,7 @@
+class: StudySummary
+fields:
+  bookmarkCount: int
+  quizCount: int
+  scanCount: int
+  computeBackendUrl: String
+  serverpodStatus: String

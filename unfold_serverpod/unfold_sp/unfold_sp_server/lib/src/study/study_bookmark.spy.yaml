@@ -1,0 +1,13 @@
+class: StudyBookmark
+table: study_bookmark
+fields:
+  bookId: String
+  chapter: int
+  pageId: String
+  title: String
+  subject: String
+  note: String?
+  createdAt: DateTime
+indexes:
+  study_bookmark_page_idx:
+    fields: pageId

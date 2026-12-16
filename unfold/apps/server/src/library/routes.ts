@@ -36,13 +36,13 @@ import { LivePageVectors, PageMatcher } from './match.js';
 import { indexFiles } from '../search/ixhome.js';
 import catalogue from './catalogue/books.json';
 
-/** In the bucket the files change rarely; on a developer's disk the ingestion is writing them right now. */
-const inBucket = libFiles.home.startsWith('gs://');
+/** In a remote bucket (GCS/B2/S3) the files change rarely; on disk, ingestion may write live. */
+const inBucket = libFiles.home.startsWith('gs://') || libFiles.home.startsWith('s3://');
 const AGE = inBucket ? 60 : 0; // seconds a browser may keep a JSON answer without asking
 /** Pages of these kinds have nothing to teach: no lesson is made for them. */
 const NOTHING_TO_TEACH = new Set(['blank', 'cover']);
 
-export const library = new Library(libFiles, { ttlMs: Number(process.env.LIBRARY_TTL_MS) || (inBucket ? 60_000 : 2_000), base: config.publicBase, catalogue });
+export const library = new Library(libFiles, { ttlMs: Number(process.env.LIBRARY_TTL_MS) || (libFiles.home.startsWith('s3://') ? 300_000 : inBucket ? 60_000 : 2_000), base: config.publicBase, catalogue });
 export const pageLessons = new PageLessons({
   store,
   run: (input, emit) => runPipeline(input, emit),

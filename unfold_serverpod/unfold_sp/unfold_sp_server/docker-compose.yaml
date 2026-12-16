@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: unfold_sp
+      POSTGRES_PASSWORD: "I-t17ISzrLa-szFY6rz2PVV2dEy_BQYU"
+    volumes:
+      - unfold_sp_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: unfold_sp_test
+      POSTGRES_PASSWORD: "qXGjpVX1PwZU466ZHcD4tMfphTxbbJVc"
+    volumes:
+      - unfold_sp_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  unfold_sp_data:
+  unfold_sp_test_data:

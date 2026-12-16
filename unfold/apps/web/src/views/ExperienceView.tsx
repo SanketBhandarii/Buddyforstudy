@@ -27,7 +27,7 @@ import { track } from '../lib/progress';
 import type { LessonMeta } from '../lib/types';
 import { storyFromLesson } from '../lib/stories';
 import { getJob } from '../lib/api';
-import { OFFLINE, UNREACHABLE } from '../lib/net';
+import { OFFLINE, UNREACHABLE, apiUrl } from '../lib/net';
 import { navigate } from '../lib/nav';
 import { deskFor, deskMatch } from '../desk/catalog';
 // the 3D model's view (and three.js with it) is loaded when a reader opens a model
@@ -190,7 +190,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
   // ---------- progress: what the reader did, for their own record (Firestore) and the analytics (BigQuery) ----------
   const tracking = !CONTAIN;
   // the page image for the reader's progress: the saved one, never the browser-only preview shown while a page is made
-  const meta = (): Partial<LessonMeta> => { const st = useStore.getState(), q = st.quickPartial; const img = st.pageImageUrl && !/^(blob|data):/.test(st.pageImageUrl) ? st.pageImageUrl : st.id ? `/api/files/${st.id}/page.jpg` : undefined; return { title: q?.title, subject: q?.subject, kind: q?.kind, language: q?.language, pageImageUrl: img }; };
+  const meta = (): Partial<LessonMeta> => { const st = useStore.getState(), q = st.quickPartial; const img = st.pageImageUrl && !/^(blob|data):/.test(st.pageImageUrl) ? st.pageImageUrl : st.id ? apiUrl(`/api/files/${st.id}/page.jpg`) : undefined; return { title: q?.title, subject: q?.subject, kind: q?.kind, language: q?.language, pageImageUrl: img }; };
   const openedFor = useRef<string | null>(null);
   useEffect(() => {
     if (!tracking || !revealed || !experienceId || !scene || openedFor.current === experienceId) return;
@@ -249,7 +249,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
       img.onerror = () => {
         if (cancelled) return;
         attempts++;
-        const savedUrl = experienceId ? `/api/files/${experienceId}/page.jpg` : undefined;
+        const savedUrl = experienceId ? apiUrl(`/api/files/${experienceId}/page.jpg`) : undefined;
         if (attempts === 1 && savedUrl && url !== savedUrl) { setDisplayImageUrl(savedUrl); return; }
         if (attempts <= 2) {
           retryTimer = window.setTimeout(() => load(`${url.split('?')[0]}?r=${attempts}`), 800 * attempts);
@@ -1024,7 +1024,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
   return (
     <main aria-labelledby={title ? 'lesson-title' : undefined} aria-label={title ? undefined : 'Lesson'} className={`experience ${onPhoto ? 'on-photo' : 'on-camera'} ${arLive && revealedVersion > 0 ? 'found' : ''} ${revealed ? 'revealed' : 'working'} ${PRESENT ? 'present' : ''} ${wide.on ? 'wide' : ''}`} style={{ ['--panel-w' as any]: `${wide.panel}px`, ['--group-x0' as any]: `${wide.x0}px`, ['--group-x1' as any]: `${wide.x1}px` }}>
       <div ref={stageRef} className="stage" onClick={() => mixer.unlock()}>
-        {displayImageUrl && page && <img className="page-photo" src={displayImageUrl} alt="" onError={() => { const saved = experienceId ? `/api/files/${experienceId}/page.jpg` : undefined; if (saved && !displayImageUrl.startsWith(saved)) setDisplayImageUrl(saved); }} style={{ transform: fitTransform, width: page.w, height: page.h, opacity: onPhoto ? 1 : 0 }} />}
+        {displayImageUrl && page && <img className="page-photo" src={displayImageUrl} alt="" onError={() => { const saved = experienceId ? apiUrl(`/api/files/${experienceId}/page.jpg`) : undefined; if (saved && !displayImageUrl.startsWith(saved)) setDisplayImageUrl(saved); }} style={{ transform: fitTransform, width: page.w, height: page.h, opacity: onPhoto ? 1 : 0 }} />}
         <div ref={layerRef} role="img" aria-label={pageDescription} className={`page-layer ${layerPlaced ? '' : 'hidden'} ${arLost && !onPhoto ? 'lost' : ''}`} style={{ width: page?.w, height: page?.h, ...(onPhoto ? { transform: fitTransform } : {}) }}>
           <div ref={(el) => { slotHostsRef.current[0] = el; }} className={`page-canvas ${activeSlot === 0 ? 'active' : ''}`} />
           <div ref={(el) => { slotHostsRef.current[1] = el; }} className={`page-canvas ${activeSlot === 1 ? 'active' : ''}`} />

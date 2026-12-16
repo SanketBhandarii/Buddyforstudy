@@ -4,6 +4,7 @@
 // The microphone can be switched off while the session stays alive, so a later question costs no new session.
 import { mixer } from './mixer';
 import { getA11y, onA11yChange } from '../lib/a11y';
+import { wsUrl } from '../lib/net';
 
 export type TutorState = 'off' | 'connecting' | 'ready' | 'listening' | 'thinking' | 'acting' | 'speaking' | 'interrupted' | 'reconnecting' | 'unavailable';
 export type TutorEvents = {
@@ -91,8 +92,7 @@ export class LiveTutor {
     this.rest = null;
     mixer.unlock();
     this.setState(this.attempts ? 'reconnecting' : 'connecting');
-    const proto = location.protocol === 'https:' ? 'wss' : 'ws';
-    const ws = new WebSocket(`${proto}://${location.host}/api/live`);
+    const ws = new WebSocket(wsUrl('/api/live'));
     this.ws = ws;
     await new Promise<void>((res, rej) => { ws.onopen = () => res(); ws.onerror = () => rej(new Error('voice connection failed')); ws.onclose = () => rej(new Error('voice connection closed')); });
     // the reader's accessibility settings go with the session: the tutor adapts to them (and to changes later)

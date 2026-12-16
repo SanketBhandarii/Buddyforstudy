@@ -1,0 +1,12 @@
+class: QuizAttempt
+table: quiz_attempt
+fields:
+  experienceId: String
+  title: String
+  subject: String
+  score: int
+  total: int
+  createdAt: DateTime
+indexes:
+  quiz_attempt_exp_idx:
+    fields: experienceId

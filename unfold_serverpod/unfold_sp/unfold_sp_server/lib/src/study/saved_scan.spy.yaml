@@ -1,0 +1,12 @@
+class: SavedScan
+table: saved_scan
+fields:
+  experienceId: String
+  title: String
+  subject: String
+  storagePath: String
+  mimeType: String
+  createdAt: DateTime
+indexes:
+  saved_scan_exp_idx:
+    fields: experienceId

@@ -5,7 +5,7 @@ import * as msgpack from '@msgpack/msgpack';
 import { buildImageList, buildTrackingImageList } from 'mind-ar/src/image-target/image-list.js';
 import { extractTrackingFeatures } from 'mind-ar/src/image-target/tracker/extract-utils.js';
 
-const N = Math.max(2, Math.min(os.cpus().length - 2, 6)); // leave cores for the event loop and streaming
+const N = Math.max(1, Number(process.env.TRACK_WORKERS) || Math.max(2, Math.min(os.cpus().length - 2, 6))); // leave cores for the event loop and streaming
 const MAX_LEVEL_WIDTH = Number(process.env.TRACK_MAX_LEVEL || 640);
 let pool: Worker[] | null = null;
 let ready: Promise<void> | null = null;

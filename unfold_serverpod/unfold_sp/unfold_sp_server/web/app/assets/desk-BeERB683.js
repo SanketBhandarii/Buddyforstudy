@@ -1,0 +1,1 @@
+var e=e=>`/models/${e}.jpg`,t=e=>`/models/${e}.usdz`,n=e=>e.source?.figureId?`/diagrams/${e.source.figureId}?3d=1`:`/ar/${e.id}`;export{n,t as r,e as t};
