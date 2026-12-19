@@ -19,7 +19,6 @@ import {
 } from '../../lib/books';
 import { camera, loadCamera } from '../../ar/current';
 import { mixer } from '../../audio/mixer';
-import { Credit } from './BookPage';
 import { Failed, Loading } from './parts';
 
 const WIDE_QUERY = '(min-width: 1100px) and (min-aspect-ratio: 5/4)';
@@ -374,7 +373,6 @@ export function Reader({ bookId, chapter, n }: { bookId: string; chapter: number
           <button className={`pill ${textOpen ? 'on' : ''}`} aria-pressed={textOpen} onClick={() => setTextOpen((v) => !v)}><Icon name="text" size={18} /> Text</button>
         </div>
         {alive.state === 'error' ? <p id="rd-alive-error" className="rd-alive-error" role="alert">{alive.message}</p> : null}
-        <Credit book={{ ...book, credit: view?.book.credit ?? book.credit, sourceUrl: view?.book.sourceUrl ?? book.sourceUrl }} />
       </div>
 
         <ol ref={strip} className="rd-strip" aria-label={`Pages of chapter ${chapter}`}>

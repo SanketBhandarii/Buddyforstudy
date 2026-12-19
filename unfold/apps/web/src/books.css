@@ -394,8 +394,6 @@ a.bk-ch-link:hover .bk-ch-title { text-decoration: underline wavy var(--marker);
 @media (min-width: 1000px) {
   .rd { grid-template-columns: 92px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "bar bar" "strip main" "strip dock"; }
   .rd .rd-strip { flex-direction: column; align-items: center; overflow-x: hidden; overflow-y: auto; max-width: none; padding: var(--space-3) 4px; border-right: 2px dashed var(--pencil-faint); background: var(--paper); gap: var(--space-3); }
-  .rd .rd-dock { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-2) var(--space-5); }
-  .rd .rd-dock .bk-credit { flex: none; }
 }
 .rd-bar { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-4); border-bottom: 1px solid var(--cream-line); background: var(--paper); }
 .rd-bar .round { text-decoration: none; color: var(--pencil); }
