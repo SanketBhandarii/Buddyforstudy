@@ -1,0 +1,642 @@
+[
+  {
+    "id": "fiore-dc-circuit-analysis",
+    "department": "ee",
+    "title": "DC Electrical Circuit Analysis: A Practical Approach",
+    "authors": [
+      "James M. Fiore"
+    ],
+    "publisher": "dissidents",
+    "subjectLabel": "DC Circuit Analysis",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://www.dissidents.com/resources/DCElectricalCircuitAnalysis.pdf",
+    "coverSource": "https://www.dissidents.com/resources/DCElectricalCircuitAnalysis.pdf#page=1",
+    "chapters": [
+      {
+        "title": "Fundamentals",
+        "start": 10
+      },
+      {
+        "title": "Basic Quantities",
+        "start": 30
+      },
+      {
+        "title": "Series Resistive Circuits",
+        "start": 74
+      },
+      {
+        "title": "Parallel Resistive Circuits",
+        "start": 110
+      },
+      {
+        "title": "Series-Parallel Resistive Circuits",
+        "start": 138
+      },
+      {
+        "title": "Analysis Theorems and Techniques",
+        "start": 170
+      },
+      {
+        "title": "Nodal & Mesh Analysis, Dependent Sources",
+        "start": 214
+      },
+      {
+        "title": "Capacitors",
+        "start": 260
+      },
+      {
+        "title": "Inductors",
+        "start": 294
+      },
+      {
+        "title": "Magnetic Circuits and Transformers",
+        "start": 324
+      }
+    ],
+    "lastPage": 354,
+    "subject": "circuits"
+  },
+  {
+    "id": "fiore-semiconductor-devices",
+    "department": "ece",
+    "title": "Semiconductor Devices: Theory and Application, 2E",
+    "authors": [
+      "James M. Fiore"
+    ],
+    "publisher": "dissidents",
+    "subjectLabel": "Semiconductor Devices",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://www.dissidents.com/resources/SemiconductorDevices.pdf",
+    "coverSource": "https://www.dissidents.com/resources/SemiconductorDevices.pdf#page=1",
+    "chapters": [
+      {
+        "title": "Semiconductor Fundamentals",
+        "start": 14
+      },
+      {
+        "title": "PN Junctions and Diodes",
+        "start": 29
+      },
+      {
+        "title": "Diode Applications",
+        "start": 63
+      },
+      {
+        "title": "Bipolar Junction Transistors (BJTs)",
+        "start": 90
+      },
+      {
+        "title": "BJT Biasing",
+        "start": 116
+      },
+      {
+        "title": "Amplifier Concepts",
+        "start": 141
+      },
+      {
+        "title": "BJT Small Signal Amplifiers",
+        "start": 158
+      },
+      {
+        "title": "BJT Class A Power Amplifiers",
+        "start": 199
+      },
+      {
+        "title": "BJT Class B Power Amplifiers",
+        "start": 231
+      },
+      {
+        "title": "Junction Field Effect Transistors (JFETs)",
+        "start": 266
+      },
+      {
+        "title": "JFET Small Signal Amplifiers",
+        "start": 296
+      },
+      {
+        "title": "Metal Oxide Semiconductor FETs (MOSFETs)",
+        "start": 325
+      },
+      {
+        "title": "MOSFET Small Signal Amplifiers",
+        "start": 348
+      },
+      {
+        "title": "Class D Power Amplifiers",
+        "start": 366
+      },
+      {
+        "title": "Insulated Gate Bipolar Transistors (IGBTs)",
+        "start": 382
+      },
+      {
+        "title": "Decibels and Bode Plots",
+        "start": 402
+      },
+      {
+        "title": "Frequency Limits",
+        "start": 429
+      }
+    ],
+    "lastPage": 473,
+    "subject": "electronics"
+  },
+  {
+    "id": "fiore-ac-circuit-analysis",
+    "department": "ee",
+    "title": "AC Electrical Circuit Analysis: A Practical Approach",
+    "authors": [
+      "James M. Fiore"
+    ],
+    "publisher": "dissidents",
+    "subjectLabel": "AC Circuit Analysis",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://www.dissidents.com/resources/ACElectricalCircuitAnalysis.pdf",
+    "coverSource": "https://www.dissidents.com/resources/ACElectricalCircuitAnalysis.pdf#page=1",
+    "chapters": [
+      {
+        "title": "Fundamentals",
+        "start": 10
+      },
+      {
+        "title": "Series RLC Circuits",
+        "start": 44
+      },
+      {
+        "title": "Parallel RLC Circuits",
+        "start": 80
+      },
+      {
+        "title": "Series-Parallel RLC Circuits",
+        "start": 110
+      },
+      {
+        "title": "Analysis Theorems and Techniques",
+        "start": 144
+      },
+      {
+        "title": "Nodal and Mesh Analysis",
+        "start": 204
+      },
+      {
+        "title": "AC Power",
+        "start": 260
+      },
+      {
+        "title": "Resonance",
+        "start": 294
+      },
+      {
+        "title": "Polyphase Power",
+        "start": 338
+      },
+      {
+        "title": "Decibels and Bode Plots",
+        "start": 372
+      }
+    ],
+    "lastPage": 398,
+    "subject": "circuits"
+  },
+  {
+    "id": "fiore-operational-amplifiers",
+    "department": "ece",
+    "title": "Operational Amplifiers & Linear Integrated Circuits: Theory and Application, 3E",
+    "authors": [
+      "James M. Fiore"
+    ],
+    "publisher": "dissidents",
+    "subjectLabel": "Operational Amplifiers",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://www.dissidents.com/resources/OperationalAmplifiersAndLinearICs_3E.pdf",
+    "coverSource": "https://www.dissidents.com/resources/OperationalAmplifiersAndLinearICs_3E.pdf#page=1",
+    "chapters": [
+      {
+        "title": "Introductory Concepts and Fundamentals",
+        "start": 15
+      },
+      {
+        "title": "Operational Amplifier Internals",
+        "start": 63
+      },
+      {
+        "title": "Negative Feedback",
+        "start": 85
+      },
+      {
+        "title": "Basic Op Amp Circuits",
+        "start": 117
+      },
+      {
+        "title": "Practical Limitations of Op Amp Circuits",
+        "start": 156
+      },
+      {
+        "title": "Specialized Op Amps",
+        "start": 201
+      },
+      {
+        "title": "Nonlinear Circuits",
+        "start": 243
+      },
+      {
+        "title": "Voltage Regulation",
+        "start": 298
+      },
+      {
+        "title": "Oscillators and Frequency Generators",
+        "start": 344
+      },
+      {
+        "title": "Integrators and Differentiators",
+        "start": 396
+      },
+      {
+        "title": "Active Filters",
+        "start": 435
+      },
+      {
+        "title": "Analog-to-Digital-to-Analog Conversion",
+        "start": 503
+      }
+    ],
+    "lastPage": 554,
+    "subject": "electronics"
+  },
+  {
+    "id": "watt-database-design",
+    "department": "it",
+    "title": "Database Design \u2013 2nd Edition",
+    "authors": [
+      "Adrienne Watt",
+      "Nelson Eng"
+    ],
+    "publisher": "BCcampus",
+    "subjectLabel": "Database Management Systems",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://openlibrary-repo.ecampusontario.ca/jspui/handle/123456789/247",
+    "coverSource": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/247/9/ECO_Database_Design_2ndED_COVER_FINAL.jpg",
+    "chapters": [
+      {
+        "title": "Before the Advent of Database Systems",
+        "start": 13
+      },
+      {
+        "title": "Fundamental Concepts",
+        "start": 17
+      },
+      {
+        "title": "Characteristics and Benefits of a Database",
+        "start": 20
+      },
+      {
+        "title": "Types of Data Models",
+        "start": 24
+      },
+      {
+        "title": "Data Modelling",
+        "start": 26
+      },
+      {
+        "title": "Classification of Database Management Systems",
+        "start": 31
+      },
+      {
+        "title": "The Relational Data Model",
+        "start": 34
+      },
+      {
+        "title": "The Entity Relationship Data Model",
+        "start": 39
+      },
+      {
+        "title": "Integrity Rules and Constraints",
+        "start": 53
+      },
+      {
+        "title": "ER Modelling",
+        "start": 63
+      },
+      {
+        "title": "Functional Dependencies",
+        "start": 67
+      },
+      {
+        "title": "Normalization",
+        "start": 72
+      },
+      {
+        "title": "Database Development Process",
+        "start": 81
+      },
+      {
+        "title": "Database Users",
+        "start": 88
+      },
+      {
+        "title": "SQL Structured Query Language",
+        "start": 90
+      },
+      {
+        "title": "SQL Data Manipulation Language",
+        "start": 102
+      }
+    ],
+    "lastPage": 122,
+    "subject": "dbms",
+    "pdfUrl": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/247/16/Database-Design-2nd-Edition-1540829576.pdf"
+  },
+  {
+    "id": "engineering-statics",
+    "department": "me",
+    "title": "Engineering Statics: Open and Interactive",
+    "authors": [
+      "Daniel W. Baker",
+      "William Haynes"
+    ],
+    "publisher": "EngineeringStatics.org",
+    "subjectLabel": "Engineering Mechanics",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://engineeringstatics.org/",
+    "coverSource": "https://engineeringstatics.org/pdf/statics.pdf#page=1",
+    "chapters": [
+      {
+        "title": "Introduction to Statics",
+        "start": 13
+      },
+      {
+        "title": "Forces and Other Vectors",
+        "start": 30
+      },
+      {
+        "title": "Equilibrium of Particles",
+        "start": 82
+      },
+      {
+        "title": "Moments and Static Equivalence",
+        "start": 124
+      },
+      {
+        "title": "Rigid Body Equilibrium",
+        "start": 173
+      },
+      {
+        "title": "Equilibrium of Structures",
+        "start": 199
+      },
+      {
+        "title": "Centroids and Centers of Gravity",
+        "start": 232
+      },
+      {
+        "title": "Internal Forces",
+        "start": 292
+      },
+      {
+        "title": "Friction",
+        "start": 331
+      },
+      {
+        "title": "Moments of Inertia",
+        "start": 370
+      }
+    ],
+    "lastPage": 417,
+    "subject": "mechanics",
+    "pdfUrl": "https://engineeringstatics.org/pdf/statics.pdf"
+  },
+  {
+    "id": "structural-analysis",
+    "department": "ce",
+    "title": "Structural Analysis",
+    "authors": [
+      "Felix F. Udoeyo"
+    ],
+    "publisher": "North Broad Press, Temple University Press",
+    "subjectLabel": "Structural Engineering",
+    "licence": "CC BY-NC-ND 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "sourceUrl": "https://tupress.temple.edu/open-access/north-broad-press/structural-analysis",
+    "coverSource": "https://tupress.temple.edu/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjcwNywicHVyIjoiYmxvYl9pZCJ9fQ==--8d754ee16fc44e58c20baa5ec0db4033002a3410/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJiYWNrZ3JvdW5kIjoidHJhbnNwYXJlbnQiLCJncmF2aXR5IjoiY2VudGVyIiwicmVzaXplX2FuZF9wYWQiOlsyNzEsNDIxXX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--070fa9db3724b1f1cd77cb50ab7fb44dc49f9146/Udoeyo_cover_092419.jpg",
+    "chapters": [
+      {
+        "title": "Introduction to Structural Analysis",
+        "start": 11
+      },
+      {
+        "title": "Structural Loads and Loading System",
+        "start": 24
+      },
+      {
+        "title": "Equilibrium Structures, Support Reactions, Determinacy and Stability of Beams and Frames",
+        "start": 53
+      },
+      {
+        "title": "Internal Forces in Beams and Frames",
+        "start": 91
+      },
+      {
+        "title": "Internal Forces in Plane Trusses",
+        "start": 119
+      },
+      {
+        "title": "Arches and Cables",
+        "start": 139
+      },
+      {
+        "title": "Deflection of Beams: Geometric Methods",
+        "start": 166
+      },
+      {
+        "title": "Deflections of Structures: Work-Energy Methods",
+        "start": 205
+      },
+      {
+        "title": "Influence Lines for Statically Determinate Structures",
+        "start": 240
+      },
+      {
+        "title": "Force Method of Analysis of Indeterminate Structures",
+        "start": 284
+      },
+      {
+        "title": "Slope-Deflection Method of Analysis of Indeterminate Structures",
+        "start": 320
+      },
+      {
+        "title": "Moment Distribution Method of Analysis of Structures",
+        "start": 352
+      },
+      {
+        "title": "Influence Lines for Statically Indeterminate Structures",
+        "start": 381
+      }
+    ],
+    "lastPage": 398,
+    "subject": "structural-analysis",
+    "pdfUrl": "https://tupress.temple.edu/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjcwOSwicHVyIjoiYmxvYl9pZCJ9fQ==--3000f095c62bd05ef2a9b5af4426f7f06b2c6d43/Udoeyo_Structural_Analysis_with_errata_020821.pdf"
+  },
+  {
+    "id": "knoop-traffic-flow",
+    "department": "ce",
+    "title": "Traffic Flow Theory: An introduction with exercises",
+    "authors": [
+      "Victor L. Knoop"
+    ],
+    "publisher": "TU Delft OPEN Books",
+    "subjectLabel": "Transportation Engineering",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://books.open.tudelft.nl/home/catalog/book/203",
+    "coverSource": "https://books.open.tudelft.nl/home/catalog/download/203/379/621#page=1",
+    "chapters": [
+      { "title": "Variables", "start": 14 },
+      { "title": "Cumulative curves", "start": 24 },
+      { "title": "Relationships of traffic variables", "start": 32 },
+      { "title": "Shock wave theory", "start": 42 },
+      { "title": "Shockwave theory: moving bottlenecks", "start": 52 },
+      { "title": "Traffic states and Phenomena", "start": 60 },
+      { "title": "Car-following", "start": 72 },
+      { "title": "Microscopic lane change models", "start": 80 },
+      { "title": "Use of traffic models", "start": 86 },
+      { "title": "Macroscopic Dynamic Traffic flow Models", "start": 94 },
+      { "title": "An Introduction to Node Models", "start": 116 },
+      { "title": "Macroscopic fundamental diagram", "start": 124 },
+      { "title": "Method of characteristics", "start": 134 },
+      { "title": "Headway models", "start": 140 },
+      { "title": "Traffic state dynamics in three representations", "start": 150 }
+    ],
+    "lastPage": 265,
+    "subject": "infrastructure",
+    "pdfUrl": "https://books.open.tudelft.nl/home/catalog/download/203/379/621"
+  },
+  {
+    "id": "introductory-dynamics",
+    "department": "me",
+    "title": "Introductory Dynamics: 2D Kinematics and Kinetics of Point Masses and Rigid Bodies",
+    "authors": [
+      "Peter G. Steeneken"
+    ],
+    "publisher": "TU Delft OPEN Publishing",
+    "subjectLabel": "Rigid Body Dynamics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://books.open.tudelft.nl/home/catalog/book/170",
+    "coverSource": "https://repository.tudelft.nl/file/File_8811ae75-fba1-4276-82aa-861c5a25c865#page=2",
+    "chapters": [
+      { "title": "Preface", "start": 15 },
+      { "title": "Notation, Math, and Engineering Basics", "start": 21 },
+      { "title": "Vectors and Coordinates", "start": 41 },
+      { "title": "Introduction to Dynamics", "start": 61 },
+      { "title": "Kinematics of Point Masses", "start": 69 },
+      { "title": "Kinetics of Point Masses", "start": 103 },
+      { "title": "Work and Energy", "start": 129 },
+      { "title": "Impulse and Momentum", "start": 147 },
+      { "title": "Kinematics of Rigid Bodies", "start": 165 },
+      { "title": "Kinetics of Rigid Bodies", "start": 193 },
+      { "title": "Work and Energy of Rigid Bodies", "start": 221 },
+      { "title": "Angular Impulse and Angular Momentum", "start": 229 },
+      { "title": "Vibrations", "start": 237 },
+      { "title": "Solution Strategy Dynamics", "start": 267 }
+    ],
+    "lastPage": 277,
+    "subject": "mechanics",
+    "pdfUrl": "https://repository.tudelft.nl/file/File_8811ae75-fba1-4276-82aa-861c5a25c865"
+  },
+  {
+    "id": "mit-heat-transfer",
+    "department": "me",
+    "title": "A Heat Transfer Textbook (6th Edition)",
+    "authors": [
+      "John H. Lienhard IV",
+      "John H. Lienhard V"
+    ],
+    "publisher": "MIT / Phlogiston Press",
+    "subjectLabel": "Heat & Mass Transfer",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourceUrl": "https://ahtt.mit.edu/",
+    "chapters": [
+      { "title": "Introduction to Heat Transfer", "start": 17 },
+      { "title": "Heat Conduction & Thermal Resistance", "start": 63 },
+      { "title": "Heat Exchanger Design", "start": 113 },
+      { "title": "Conduction & Fin Analysis", "start": 155 },
+      { "title": "Transient & Multidimensional Conduction", "start": 207 },
+      { "title": "Laminar & Turbulent Boundary Layers", "start": 285 },
+      { "title": "Forced Convection", "start": 365 },
+      { "title": "Natural Convection & Condensation", "start": 427 },
+      { "title": "Boiling & Phase-Change Heat Transfer", "start": 485 },
+      { "title": "Radiative Heat Transfer", "start": 557 },
+      { "title": "Introduction to Mass Transfer", "start": 635 }
+    ],
+    "lastPage": 742,
+    "subject": "heat-transfer",
+    "pdfUrl": "https://ahtt.mit.edu/wp-content/uploads/2024/04/AHTTv600.pdf"
+  },
+  {
+    "id": "chemical-process-dynamics",
+    "department": "che",
+    "title": "Chemical Process Dynamics and Controls",
+    "authors": [
+      "Peter J. Woolf"
+    ],
+    "publisher": "Open.Michigan, University of Michigan",
+    "subjectLabel": "Process Control",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://archive.org/details/ChemicalProcessDynamicsAndControls",
+    "chapters": [
+      { "title": "Overview", "start": 33 },
+      { "title": "Modeling Basics", "start": 48 },
+      { "title": "Sensors and Actuators", "start": 195 },
+      { "title": "Piping and Instrumentation Diagrams", "start": 360 },
+      { "title": "Logical Modeling", "start": 438 },
+      { "title": "Modeling Case Studies", "start": 469 },
+      { "title": "Mathematics for Control Systems", "start": 579 },
+      { "title": "Optimization", "start": 603 },
+      { "title": "PID Control", "start": 629 },
+      { "title": "Dynamical Systems Analysis", "start": 733 },
+      { "title": "Control Architectures", "start": 888 },
+      { "title": "MIMO Control", "start": 1007 },
+      { "title": "Statistics & Probability", "start": 1072 },
+      { "title": "Design of Experiments", "start": 1348 }
+    ],
+    "lastPage": 1399,
+    "subject": "process-control",
+    "pdfUrl": "https://archive.org/download/ChemicalProcessDynamicsAndControls/ChemicalProcessDynamicsAndControls.pdf"
+  },
+  {
+    "id": "basics-fluid-mechanics",
+    "department": "che",
+    "title": "Basics of Fluid Mechanics",
+    "authors": [
+      "Genick Bar-Meir"
+    ],
+    "publisher": "Potto Project",
+    "subjectLabel": "Fluid Mechanics",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://archive.org/details/fluidmechanics_202208",
+    "chapters": [
+      { "title": "Introduction to Fluid Mechanics & Viscosity", "start": 70 },
+      { "title": "Review of Thermodynamics & Mechanics", "start": 114 },
+      { "title": "Fluid Statics", "start": 144 },
+      { "title": "Mass Conservation", "start": 236 },
+      { "title": "Momentum Conservation", "start": 268 },
+      { "title": "Energy Conservation", "start": 296 },
+      { "title": "Differential Analysis", "start": 324 },
+      { "title": "Dimensional Analysis", "start": 374 },
+      { "title": "One-Dimensional Compressible Flow", "start": 562 },
+      { "title": "Multiphase & Special Flow Topics", "start": 724 }
+    ],
+    "lastPage": 820,
+    "subject": "fluid-mechanics",
+    "pdfUrl": "https://archive.org/download/fluidmechanics_202208/fluidMechanics.pdf"
+  }
+]

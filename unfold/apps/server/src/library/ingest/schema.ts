@@ -21,11 +21,13 @@ const url = z.string().regex(/^\/api\/lib\/files\/books\/[A-Za-z0-9._/-]+(\?v=\d
 const text = z.string().min(1);
 
 export const chapterRef = z.strictObject({
+  publisherUrl: z.string().url().optional(),
   n: z.number().int().min(1), title: text, pageCount: z.number().int().min(0),
   summary: z.string().optional(), topics: z.array(z.string()).optional(),
 });
 
 export const book = z.strictObject({
+  coverAspect: z.number().positive().optional(),
   id: z.string().regex(/^[a-z0-9-]+$/), source: z.enum(['ncert', 'catalogue', 'open']), title: text, spineTitle: z.string().optional(),
   series: z.string().optional(), authors: z.array(z.string()).optional(), publisher: text,
   classLevel: z.number().int().min(0).max(12), subject, subjectLabel: text, language: z.enum(['en', 'hi']), board: z.string().optional(),

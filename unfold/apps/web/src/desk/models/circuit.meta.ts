@@ -12,11 +12,11 @@ export const meta: DeskMeta = {
   loopSeconds: 8,
   controls: [{ id: 'cells', label: 'Cells', min: 1, max: 4, step: 1, init: 2 }],
   steps: [
-    { id: 'loop', title: 'A closed loop', say: 'Cells, a switch, a resistor and an ammeter stand in one loop. Charge flows only while the switch is closed.' },
-    { id: 'way', title: 'Which way?', say: 'We say the current flows from the + end of the cells, round the loop, to the − end. The electrons move the other way.' },
-    { id: 'ammeter', title: 'The ammeter', say: 'The ammeter stands in the loop, in series. All the current passes through it. It reads the current in amperes.' },
-    { id: 'voltmeter', title: 'The voltmeter', say: 'The voltmeter joins the two ends of the resistor, in parallel. It reads the potential difference in volts.' },
-    { id: 'cells', title: 'Add cells', say: 'Move the slider to add cells. More cells give more volts. The electrons move faster and the current grows.' },
-    { id: 'ohm', title: 'Ohm\'s law', say: 'Divide the volts by the amperes. The answer is always 5 ohms: the resistance. V is proportional to I. This is Ohm\'s law.' },
+    { id: 'loop', title: 'A closed loop', say: 'When the switch closes, it completes a path through the resistor and back to the battery. Current can now flow around the loop.' },
+    { id: 'way', title: 'Current and electrons', say: 'We draw current from the positive terminal to the negative one through the wire. The electrons actually move the other way.' },
+    { id: 'ammeter', title: 'The ammeter', say: 'The ammeter sits in the path of the current, so it measures how much charge passes through each second.' },
+    { id: 'voltmeter', title: 'The voltmeter', say: 'The voltmeter connects to both ends of the resistor. It measures the difference in voltage between those two points.' },
+    { id: 'cells', title: 'Adding cells', say: 'Adding another cell increases the voltage. Since the resistor stays the same, more current flows through it.' },
+    { id: 'ohm', title: 'Ohm’s law', say: 'Divide the voltage by the current and you’ll get five ohms every time. That’s the resistance of this particular resistor.' },
   ],
 };

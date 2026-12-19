@@ -42,7 +42,8 @@ export type Segment = {
 export type HallPlan = { segments: Segment[]; cases: Segment[]; R: number; wallH: number; maxCaseW: number; maxCaseH: number };
 
 export function planCase(place: Place, wing: Wing, maxCols: number): CasePlan {
-  const cols = colsFor(place.groups, maxCols);
+  const minCols = place.books.length === 2 ? 1 : place.books.length <= 4 ? 2 : 3;
+  const cols = colsFor(place.groups, maxCols, minCols);
   const inner = caseInnerWidth(cols);
   const rows = packShelves(place.groups, inner);
   const n = rows.length;

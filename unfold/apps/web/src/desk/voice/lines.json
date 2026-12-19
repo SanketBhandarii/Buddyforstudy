@@ -1,0 +1,18 @@
+{
+  "hydraulic-lift-lift": "As the small piston moves down, it pushes oil into the wider cylinder. The pressure is the same on both sides, but it acts over a larger area on the right.",
+  "hydraulic-lift-pascal": "The orange arrows show how the extra pressure spreads through the oil. It reaches both pistons equally.",
+  "hydraulic-lift-force": "Each patch of the wider piston feels the same push. Together, those little pushes give us a larger lifting force.",
+  "hydraulic-lift-area": "If we double the area of the wide piston and keep the same input force, the lifting force doubles too.",
+  "hydraulic-lift-work": "The wider piston rises a shorter distance because the same volume of oil has to fill a wider space. That’s the trade-off for gaining force.",
+  "circuit-loop": "When the switch closes, it completes a path through the resistor and back to the battery. Current can now flow around the loop.",
+  "circuit-way": "We draw current from the positive terminal to the negative one through the wire. The electrons actually move the other way.",
+  "circuit-ammeter": "The ammeter sits in the path of the current, so it measures how much charge passes through each second.",
+  "circuit-voltmeter": "The voltmeter connects to both ends of the resistor. It measures the difference in voltage between those two points.",
+  "circuit-cells": "Adding another cell increases the voltage. Since the resistor stays the same, more current flows through it.",
+  "circuit-ohm": "Divide the voltage by the current and you’ll get five ohms every time. That’s the resistance of this particular resistor.",
+  "electric-motor-parts": "The battery sends current through the coil between the two magnetic poles. That’s what starts the coil turning.",
+  "electric-motor-forces": "Current runs in opposite directions along the two sides of the coil. The magnetic field pushes one side up and the other down.",
+  "electric-motor-half": "After half a turn, the yellow and purple sides have switched places. The current needs to reverse so the coil keeps turning the same way.",
+  "electric-motor-ring": "The split ring does that job. Each half of the ring touches the opposite brush, reversing the current through the coil.",
+  "electric-motor-turning": "The current reverses every half turn, so the turning force keeps acting in the same direction. That’s how the motor keeps spinning."
+}

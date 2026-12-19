@@ -315,15 +315,17 @@ export async function synthesize(opts: { text: string; voice?: string; style?: s
       let ttfb: number | undefined;
       const chunks: Buffer[] = [];
       let usage: any = null;
-      // Measured 2026-10-10: both 3.8 TTS models read a leading style directive aloud, so the text is sent verbatim.
-      const prompt = opts.text.trim();
+      // 3.8 can read directions aloud. Only direct the English preview voices.
+      const prompt = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts'].includes(modelId) && opts.lang !== 'hi' && !/[\u0900-\u097f]/.test(opts.text)
+        ? 'Speak in a natural, understated Indian English conversational voice, as if sitting beside one person. Keep a steady everyday pace with connected phrases, relaxed pitch and light sentence endings. No dramatic beats, word-by-word emphasis or performance. Read only the text below.\n\n' + opts.text.trim()
+        : opts.text.trim();
       const stream = await client.models.generateContentStream({
         model: modelId,
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         config: {
           responseModalities: [Modality.AUDIO],
-          speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: opts.voice ?? 'Umbriel' } } },
-          abortSignal: AbortSignal.timeout(12_000),
+          speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: opts.voice ?? config.voices.narrator.en } } },
+          abortSignal: AbortSignal.timeout(18_000),
         } as any,
       });
       for await (const chunk of stream) {
@@ -345,9 +347,9 @@ export async function synthesize(opts: { text: string; voice?: string; style?: s
     if (!groqAvailable()) throw err;
     console.warn(`[gemini] tts exhausted (${String((err as any)?.message || err).slice(0, 100)}); falling back to Groq Orpheus`);
     const t0 = Date.now();
-    const v = String(opts.voice || '').toLowerCase();
+    const v = String(opts.voice || config.voices.narrator.en).toLowerCase();
     const orpheusVoice: OrpheusVoice = /vindemiatrix|despina|erinome|sulafat|aoede|leda|neerja|kore|female/.test(v) ? 'autumn' : 'troy';
-    const g = await groqSynthesizeOrpheus({ text: opts.text, voice: orpheusVoice, direction: 'warmly' });
+    const g = await groqSynthesizeOrpheus({ text: opts.text, voice: orpheusVoice });
     return {
       wav: g.wav,
       durationMs: g.durationMs,

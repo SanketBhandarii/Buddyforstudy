@@ -1,15 +1,15 @@
 """Render full open-license engineering textbook PDFs from data/library/_raw/ into
-Living Engineering chapters, pages, figure crops, thumbnails, styled covers, and text files using PyMuPDF + Pillow.
+Living Engineering chapters, pages, figure crops, thumbnails, publisher covers, and text files using PyMuPDF + Pillow.
 """
 import io
 import json
 import os
 import re
 import sys
-import textwrap
+from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from datetime import datetime, timezone
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image
 import pymupdf
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../..'))
@@ -92,7 +92,7 @@ BOOKS = [
         'subjectLabel': 'Circuits, Signals & Systems',
         'licence': 'CC BY 3.0',
         'licenceUrl': 'https://creativecommons.org/licenses/by/3.0/',
-        'sourceUrl': 'https://open.umn.edu/opentextbooks/textbooks/404',
+        'sourceUrl': 'https://bpb-us-e1.wpmucdn.com/blogs.rice.edu/dist/6/3452/files/2022/08/col10040.pdf',
         'credit': 'Fundamentals of Electrical Engineering I by Don H. Johnson, CC BY 3.0',
         'allChapters': True,
         'pagesPerChapter': 999,
@@ -276,73 +276,6 @@ def write_text(rel, text):
     with open(path, 'w', encoding='utf-8') as f:
         f.write(text)
 
-def hex_rgb(h):
-    h = h.lstrip('#')
-    return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
-
-def load_font(size, bold=False, serif=False):
-    candidates = (
-        ['C:/Windows/Fonts/georgiab.ttf', 'C:/Windows/Fonts/timesbd.ttf', 'C:/Windows/Fonts/arialbd.ttf'] if (bold and serif)
-        else ['C:/Windows/Fonts/georgia.ttf', 'C:/Windows/Fonts/times.ttf', 'C:/Windows/Fonts/arial.ttf'] if serif
-        else ['C:/Windows/Fonts/arialbd.ttf', 'C:/Windows/Fonts/segoeuib.ttf'] if bold
-        else ['C:/Windows/Fonts/arial.ttf', 'C:/Windows/Fonts/segoeui.ttf']
-    )
-    for p in candidates:
-        if os.path.exists(p):
-            try:
-                return ImageFont.truetype(p, size)
-            except Exception:
-                pass
-    return ImageFont.load_default()
-
-def is_sparse_white_cover(img):
-    small = img.resize((80, 112)).convert('RGB')
-    pixels = list(small.getdata())
-    white = sum(1 for r, g, b in pixels if r > 235 and g > 235 and b > 235)
-    return (white / len(pixels)) > 0.88
-
-def build_styled_cover(spec):
-    w, h = 800, 1140
-    c_main = hex_rgb(spec['accent'][0])
-    c_dark = hex_rgb(spec['accent'][1])
-    c_light = hex_rgb(spec['accent'][2])
-
-    img = Image.new('RGB', (w, h), c_dark)
-    draw = ImageDraw.Draw(img)
-    # Two-tone bold modern engineering textbook band
-    draw.rectangle([0, 0, w, 720], fill=c_main)
-    draw.rectangle([0, 0, 28, h], fill=c_dark)
-    draw.rectangle([60, 56, w - 56, h - 56], outline=c_light, width=3)
-
-    f_badge = load_font(24, bold=True)
-    f_title = load_font(56, bold=True, serif=True)
-    f_author = load_font(28, bold=False)
-    f_foot = load_font(22, bold=True)
-
-    dept = (spec.get('department') or 'ENG').upper()
-    badge_text = f'{dept}  ·  {spec["subjectLabel"].upper()}'
-    draw.rounded_rectangle([92, 98, 92 + min(610, len(badge_text) * 16 + 44), 152], radius=22, fill=c_dark)
-    draw.text((114, 112), badge_text[:36], fill=(255, 255, 255), font=f_badge)
-
-    y = 220
-    for line in textwrap.wrap(spec['title'], width=18)[:5]:
-        draw.text((92, y), line, fill=(255, 255, 255), font=f_title)
-        y += 74
-
-    draw.line([(92, y + 20), (340, y + 20)], fill=c_light, width=5)
-    draw.text((92, y + 48), ', '.join(spec['authors']), fill=c_light, font=f_author)
-
-    draw.rounded_rectangle([92, 855, w - 92, 1020], radius=16, fill=(15, 23, 42))
-    draw.text((124, 888), f'{spec["publisher"]} · Undergraduate Textbook', fill=(255, 255, 255), font=f_foot)
-    draw.text((124, 938), f'Full Edition · Open License ({spec["licence"]})', fill=c_light, font=load_font(22))
-
-    jpg_buf = io.BytesIO()
-    img.save(jpg_buf, format='JPEG', quality=90, optimize=True)
-    th = img.resize((320, int(round(h * 320 / w))), Image.Resampling.LANCZOS)
-    webp_buf = io.BytesIO()
-    th.save(webp_buf, format='WEBP', quality=84)
-    return jpg_buf.getvalue(), webp_buf.getvalue()
-
 def render_page_jpg_and_thumb(page, zoom_w=TARGET_W):
     rect = page.rect
     scale = zoom_w / rect.width
@@ -350,11 +283,11 @@ def render_page_jpg_and_thumb(page, zoom_w=TARGET_W):
     pix = page.get_pixmap(matrix=mat, alpha=False)
     img = Image.frombytes('RGB', [pix.width, pix.height], pix.samples)
     jpg_buf = io.BytesIO()
-    img.save(jpg_buf, format='JPEG', quality=86, optimize=True)
+    img.save(jpg_buf, format='JPEG', quality=85)
     th_h = max(1, int(round(pix.height * (320 / pix.width))))
     th = img.resize((320, th_h), Image.Resampling.LANCZOS)
     webp_buf = io.BytesIO()
-    th.save(webp_buf, format='WEBP', quality=80)
+    th.save(webp_buf, format='WEBP', quality=80, method=2)
     return img, jpg_buf.getvalue(), webp_buf.getvalue(), pix.width, pix.height
 
 def merge_rects(rects, pad=10.0):
@@ -377,7 +310,7 @@ def merge_rects(rects, pad=10.0):
 def detect_figures(page):
     pw, ph = page.rect.width, page.rect.height
     raw = []
-    for info in page.get_image_info(xrefs=True):
+    for info in page.get_image_info():
         bbox = info.get('bbox')
         if not bbox: continue
         r = pymupdf.Rect(bbox) & page.rect
@@ -423,6 +356,13 @@ def johnson_chapters(doc):
     return out or [('Fundamentals of Electrical Engineering', 6, min(total - 1, 60))]
 
 def pick_chapters(doc, spec):
+    if 'chapters' in spec:
+        # Published editions have verified 1-based PDF offsets, including front matter.
+        chapters = spec['chapters']
+        starts = [ch['start'] for ch in chapters] + [spec['lastPage'] + 1]
+        if not chapters or starts[0] < 1 or starts[-1] > len(doc) + 1 or any(a >= b for a, b in zip(starts, starts[1:])):
+            raise ValueError(f"Invalid chapter boundaries in {spec['id']}")
+        return [(ch['title'], starts[i] - 1, starts[i+1] - 2) for i, ch in enumerate(chapters)]
     if spec.get('customToc') == 'johnson':
         return johnson_chapters(doc)
     toc = doc.get_toc(simple=True)
@@ -481,20 +421,28 @@ def process_book(spec):
     doc = pymupdf.open(pdf_path)
     chapters_picked = pick_chapters(doc, spec)
 
-    cov_img, cov_jpg, cov_webp, _, _ = render_page_jpg_and_thumb(doc[0], zoom_w=800)
-    if is_sparse_white_cover(cov_img):
-        cov_jpg, cov_webp = build_styled_cover(spec)
-        cov_kind = 'styled'
+    # Only use the publisher's art or the original PDF front page.
+    cover = Path(ROOT, 'apps/web/public/book-covers', book_id + '.jpg')
+    if cover.exists():
+        cov_jpg = cover.read_bytes()
+        with Image.open(cover) as image:
+            image.thumbnail((400, 640), Image.Resampling.LANCZOS)
+            thumb = io.BytesIO()
+            image.save(thumb, format='WEBP', quality=88)
+            cov_webp = thumb.getvalue()
+        cov_kind = 'publisher'
     else:
+        _, cov_jpg, cov_webp, _, _ = render_page_jpg_and_thumb(doc[0], zoom_w=900)
         cov_kind = 'pdf'
     write_bytes(f'books/{book_id}/cover.jpg', cov_jpg)
     write_bytes(f'books/{book_id}/cover.t.webp', cov_webp)
-    acc, acc_d, acc_l = spec['accent']
+
 
     chapter_refs = []
     total_book_pages = 0
 
     for ch_idx, (ch_title, p_start, p_end) in enumerate(chapters_picked, start=1):
+        print(f'[{book_id}] {ch_idx}/{len(chapters_picked)} {ch_title}', flush=True)
         pages_json = []
         topics = []
         for p_offset, pdf_pno in enumerate(range(p_start, p_end + 1), start=1):
@@ -520,7 +468,7 @@ def process_book(spec):
 
             captions = [m.group(1).strip() for m in FIG_CAPTION_RE.finditer(clean_txt)]
             figs = []
-            for fi, rect in enumerate(detect_figures(page), start=1):
+            for fi, rect in enumerate([] if '-ND' in spec['licence'] else detect_figures(page), start=1):
                 nx = max(0.0, min(0.99, rect.x0 / pw))
                 ny = max(0.0, min(0.99, rect.y0 / ph))
                 nw = max(0.01, min(1.0 - nx, rect.width / pw))
@@ -570,13 +518,13 @@ def process_book(spec):
         total_book_pages += len(pages_json)
 
     book_obj = {
-        'id': book_id, 'source': 'open', 'title': spec['title'], 'spineTitle': spec['spineTitle'],
+        'id': book_id, 'source': 'open', 'title': spec['title'], 'spineTitle': spec.get('spineTitle', spec['subjectLabel']),
         'authors': spec['authors'], 'publisher': spec['publisher'], 'classLevel': 0,
         'subject': spec['subject'], 'subjectLabel': spec['subjectLabel'], 'language': 'en',
         'chapters': chapter_refs, 'pageCount': total_book_pages, 'ready': True,
         'coverUrl': f'/api/lib/files/books/{book_id}/cover.jpg',
         'coverThumbUrl': f'/api/lib/files/books/{book_id}/cover.t.webp',
-        'coverColors': {'main': acc, 'dark': acc_d, 'light': acc_l},
+
         'sourceUrl': spec['sourceUrl'], 'credit': spec['credit'], 'collection': spec['collection'],
         'licence': spec['licence'], 'licenceUrl': spec['licenceUrl'], 'level': 'Undergraduate',
         **({'department': spec['department']} if 'department' in spec else {}),
@@ -587,11 +535,36 @@ def process_book(spec):
     doc.close()
     return spec['collection'], book_obj
 
+def ingest_editions():
+    """Merge only complete, rendered editions. Preserve all other library data."""
+    editions = json.loads(Path(__file__).with_name('editions.json').read_text(encoding='utf-8'))
+    requested = set(sys.argv[sys.argv.index('--editions') + 1:]) - {'--resume'}
+    if requested - {e['id'] for e in editions}:
+        raise ValueError('Unknown edition ID')
+    jobs = []
+    for book in editions:
+        if requested and book['id'] not in requested:
+            continue
+        pdf = book['id'] + '.pdf'
+        if not Path(RAW_DIR, pdf).is_file():
+            raise FileNotFoundError(pdf)
+        jobs.append(dict(book, pdf=pdf, departments=[book['department']], collection=book['department'],
+                         credit=', '.join(book['authors'])))
+    with ProcessPoolExecutor(max_workers=3) as pool:
+        for department, rendered in pool.map(process_book, jobs):
+            catalog = Path(LIB_DIR, 'catalogs', department + '.json')
+            current = json.loads(catalog.read_text(encoding='utf-8')) if catalog.exists() else {'version': 'eng-pdf-3', 'books': []}
+            current['books'] = [b for b in current['books'] if b['id'] != rendered['id']] + [rendered]
+            current['updatedAt'] = datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z')
+            temp = catalog.with_suffix('.tmp')
+            temp.write_text(json.dumps(current, ensure_ascii=False, indent=2), encoding='utf-8')
+            temp.replace(catalog)
+
+
 def main():
-    books_root = os.path.join(LIB_DIR, 'books')
-    if '--resume' not in sys.argv and os.path.isdir(books_root):
-        import shutil
-        shutil.rmtree(books_root)
+    if '--editions' in sys.argv:
+        ingest_editions()
+        return
 
     all_books = []
     by_col = {}

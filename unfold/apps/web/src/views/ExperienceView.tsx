@@ -280,7 +280,11 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
     canvas.style.display = 'block';
     host.appendChild(canvas);
     const displayScene = prepareLessonScene(scene, pageImg, useStore.getState().quick?.figures);
-    const r = new SceneRenderer({ scene: displayScene, pageImage: pageImg, assetUrls: assets, instructional: scene.kind !== 'story' && scene.kind !== 'picture' });
+    const r = new SceneRenderer({
+      scene: displayScene, pageImage: pageImg, assetUrls: assets, instructional: scene.kind !== 'story' && scene.kind !== 'picture',
+      narrationClock: () => activeSlotRef.current === slot && !tutorLive.current && !askAbort.current && !narrationFinished.current
+        ? mixer.speechClock() : null,
+    });
     renderers.current[slot] = r;
     r.init(canvas).then(() => {
       if (cancelled || renderers.current[slot] !== r) { r.destroy(); canvas.remove(); return; }
@@ -339,7 +343,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
       const step = prevStep >= 0 ? Math.min(prevStep, scene.steps.length - 1) : 0;
       if (scene.steps.length) r.runtime.goToStep(step, true);
       setStepIndex(Math.max(0, r.runtime.stepIndex));
-      if (scene.audio.ambience) mixer.setAmbience(scene.audio.ambience);
+      mixer.setAmbience(getA11y().interfaceSounds && (scene.kind === 'story' || scene.kind === 'picture') ? scene.audio.ambience : undefined);
       const tv = scene.vars.find((v) => v.role === 'time');
       if (tv && !scene.steps.some((s) => s.play !== undefined)) r.runtime.setPlaying(true);
       r.setPaused(pausedRef.current);
@@ -497,8 +501,10 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
     const q = speechRef.current;
     if (q.busy) return;
     const readyClip = s ? clipFor((a) => a.kind === 'narration' && a.stepId === s.id) : undefined;
-    // If the generated audio clip for this step already exists and is descriptive, play it immediately with 0ms lag!
-    if (getA11y().tutorVoice !== 'natural' && readyClip?.url && readyClip.text.trim().length >= 50) {
+    // A newly recorded, verified step already has its matching studio voice. Older
+    // lessons and alternate voice preferences still go through the explanation service.
+    const matchingVoice = voiceTone() === 'indian_calm' && readyClip?.voice === 'Despina' && readyClip.text === s?.narration;
+    if ((matchingVoice || getA11y().tutorVoice !== 'natural') && readyClip?.url && readyClip.text.trim().length >= 50) {
       explainBusyRef.current = null;
       fallbackQueueStep(sc, index);
       return;
@@ -509,6 +515,8 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
       if (explainBusyRef.current === cacheKey) return;
       explainBusyRef.current = cacheKey;
       const epoch = ++explainEpochRef.current;
+      const stage = active();
+      stage?.setNarrationPending(true);
       const fetchExplain = (idx: number) => narrationLoader.current.load(experienceId, sc, idx, tone);
       // Only show a gentle loading indicator if fetch takes >250ms; never display full text before voice arrives
       const slowTip = window.setTimeout(() => {
@@ -517,12 +525,15 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
       void fetchExplain(index).then(async (explained) => {
         window.clearTimeout(slowTip);
         if (explainEpochRef.current !== epoch) return;
+        stage?.setNarrationPending(false);
         if (pausedRef.current) await new Promise<void>((resolve) => { resumeNarration.current = resolve; });
         const cur = active();
         if (explainEpochRef.current !== epoch || pausedRef.current || tutorLive.current || (cur && cur.runtime.stepIndex !== index)) return;
         // Pre-warm next step only if it does not already have a generated clip
         const nextStep = sc.steps[index + 1];
-        if (nextStep) void fetchExplain(index + 1).catch(() => {});
+        if (nextStep && !(tone === 'indian_calm' && clipFor((a) => a.kind === 'narration' && a.stepId === nextStep.id && a.voice === 'Despina' && a.text === nextStep.narration && !!a.url))) {
+          void fetchExplain(index + 1).catch(() => {});
+        }
         // Reveal caption text and start audio together
         if (explained.text) say(explained.text, 'tutor');
         if (explained.audioBase64) {
@@ -538,6 +549,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
         }
       }).catch(() => {
         window.clearTimeout(slowTip);
+        if (explainEpochRef.current === epoch) stage?.setNarrationPending(false);
         const cur = active();
         if (explainEpochRef.current === epoch && !pausedRef.current && !tutorLive.current && (!cur || cur.runtime.stepIndex === index)) {
           fallbackQueueStep(sc, index);
@@ -574,7 +586,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
       if (nextClip?.url) void mixer.preload(nextClip.id, nextClip.url).catch(() => {});
     }
     if (!items.length) { scheduleAdvance(sc, index, (s.dur ?? 3) * 1000); return; }
-    q.onIdle = () => scheduleAdvance(sc, index, (s.dur ?? 1) * 1000);
+    q.onIdle = () => scheduleAdvance(sc, index, narration?.voice === 'Despina' ? 200 : (s.dur ?? 1) * 1000);
     q.enqueue(...items);
   }
   function scheduleAdvance(sc: Scene, index: number, waitMs: number) {
@@ -602,6 +614,7 @@ export function ExperienceView({ onBack, embed = false, fromScanner = false }: P
     setMicOn(false); setMicLevel(0); setTutor('ready');
   }
   function stopNarration() {
+    active()?.setNarrationPending(false);
     explainEpochRef.current++; explainBusyRef.current = null;
     resumeNarration.current?.(); resumeNarration.current = null;
     speechRef.current.clear();

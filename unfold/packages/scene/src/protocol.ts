@@ -67,7 +67,7 @@ export type PipelineEvent =
   | { type: 'quick'; data: QuickRead; t: number }
   | { type: 'scene'; data: Scene; issues: Issue[]; version: number; t: number; layout?: { mean: number; worst: number; moved: number; dropped: number }; motion?: { moving: number; total: number } }
   | { type: 'extraction'; data: Extraction; t: number }
-  | { type: 'audio'; id: string; url: string; kind: AudioClipKind; text: string; stepId?: string; lineId?: string; speaker?: string; durationMs: number; version?: number; t: number }
+  | { type: 'audio'; id: string; url: string; kind: AudioClipKind; text: string; stepId?: string; lineId?: string; speaker?: string; voice?: string; durationMs: number; version?: number; t: number }
   | { type: 'asset'; id: string; url: string; t: number }
   | { type: 'tracking'; url: string; width: number; height: number; trackPts: number[]; t: number }
   | { type: 'verification'; data: Verification; version?: number; t: number }
@@ -94,7 +94,7 @@ export type ExperienceRecord = {
   extraction?: Extraction;
   scene: Scene;
   sceneVersion?: number;          // which version the saved scene is (its clips carry the same version)
-  audio: { id: string; url: string; kind: AudioClipKind; text: string; stepId?: string; lineId?: string; speaker?: string; durationMs: number; version?: number }[];
+  audio: { id: string; url: string; kind: AudioClipKind; text: string; stepId?: string; lineId?: string; speaker?: string; voice?: string; durationMs: number; version?: number }[];
   assets: { id: string; url: string }[];
   tracking?: { url: string; width: number; height: number; trackPts: number[] };
   verification?: Verification;

@@ -220,7 +220,7 @@ app.post('/api/tts', async (c) => {
   const text = String(body?.text ?? '').replace(/\s+/g, ' ').trim();
   if (!text) return c.json({ error: 'text required' }, 400);
   try {
-    const r = await speakWithGateway({ text, tone: String(body?.voice || 'warm_male') });
+    const r = await speakWithGateway({ text, tone: String(body?.voice || 'indian_calm') });
     return new Response(new Uint8Array(r.bytes), {
       status: 200,
       headers: { 'Content-Type': r.mime, 'X-TTS-Provider': r.provider, 'Cache-Control': 'public, max-age=3600' },
@@ -244,7 +244,7 @@ app.post('/api/experiences/:id/explain', async (c) => {
     : 0;
   const activeStep = sc.steps[stepIdx];
   const tone = String(body?.voice || 'indian_calm');
-  const revision = createHash('sha256').update(JSON.stringify(['teaching-v4-concise', rec.quick, rec.extraction, sc.steps])).digest('hex').slice(0, 20);
+  const revision = createHash('sha256').update(JSON.stringify(['teaching-v5-spoken', rec.quick, rec.extraction, sc.steps])).digest('hex').slice(0, 20);
   const cacheKey = `${id}|${stepIdx}|${revision}`;
 
   let explanation = sc.style.mood === 'reviewed-teaching-v4' ? activeStep?.narration : explainMem.get(cacheKey)?.text;
@@ -268,8 +268,8 @@ app.post('/api/experiences/:id/explain', async (c) => {
 HOW TO EXPLAIN (CRITICAL):
 - NEVER say "Think of..." or use fake metaphors, analogies, or riddles.
 - NEVER read stiff definitions word-for-word or give a cryptic one-liner.
-- Use a formal, calm, accessible teaching style. Explain the meaning first, then the cause and mechanism, then the conclusion. Define unfamiliar terms and explain each symbol and its unit before using it. Use 3–4 short sentences, 40–60 words total. Explain one idea clearly; avoid repeating the page or adding unnecessary detail.
-- Begin the first step with the prerequisites needed to understand the page. Build on earlier steps without repeating them. End the last step by connecting the main ideas on the page. Explain the general principle before any example; use an example only if the page provides it and it helps.
+- Give one connected explanation in two or three conversational sentences, usually 24 to 38 words. Start with the part being highlighted, then explain what happens and why. Say equations in words. Use the symbols and units on the page where needed. No greeting, praise, dramatic pauses, leading questions or repeated definitions.
+- Introduce a prerequisite only where it helps this step. Keep each step distinct and follow the order of the page.
 - Use only the supplied page facts. A generated scene script is a guide, not evidence; do not repeat invented numerical values or formulae. State limitations where the page does not supply a value. Never claim a visual is moving unless the step actually animates it. Plain prose only, no markdown or lists.`;
     const promptText = `OPEN PAGE ONLY: "${rec.quick.title}" (${rec.quick.subject})
 Page summary: ${(ex?.text ?? rec.quick.gist).slice(0, 2600)}
@@ -335,7 +335,7 @@ app.post('/api/experiences/:id/ask', async (c) => {
   const activeStep = sc.steps[stepIdx];
   const system = `You are a warm, approachable human engineering mentor helping an undergraduate understand THIS SINGLE OPEN PAGE ONLY.
 STRICT PAGE ISOLATION: Answer ONLY from THIS page ("${rec.quick.title}", ${rec.quick.subject}), its printed image, extraction notes, and current values below. Never bring up topics, chapters, equations, or diagrams from any other book or earlier page. If the question is outside this page or unclear audio noise/silence, say kindly what this page actually covers.
-SIMPLE, DIRECT TEACHING: Be formal, calm and clear. Answer the question directly, define the necessary terms, explain the cause and mechanism step by step, and finish with the result. Use 3–4 short sentences, 40–60 words total. Give more detail only when the student explicitly asks for it. Do not use riddles, metaphors, or begin with an example. Explain the principle first. Use only the page's facts and numbers; generated scene values are not evidence.
+SIMPLE, DIRECT TEACHING: Answer directly as you would to one student beside you. Use two connected sentences, then one more only if it adds a useful detail. Use conversational language and read equations in words. Give more detail when asked. No praise, rhetorical questions, dramatic emphasis or riddles. Use only the page’s facts and numbers. Generated scene values are not evidence.
 If audio is attached, transcribe the student's spoken question into "transcript" first.
 CURRENT PAGE:
 Title: ${rec.quick.title}

@@ -12,10 +12,10 @@ export const meta: DeskMeta = {
   loopSeconds: 4,
   posterStep: 1,
   steps: [
-    { id: 'parts', title: 'The parts', say: 'A coil of wire sits on an axle between the poles of a magnet. A battery sends current into the coil through two brushes and a split ring.' },
-    { id: 'forces', title: 'Two forces', say: 'Near the N pole the current flows to the back; near the S pole it comes to the front. By Fleming\'s left-hand rule one arm is pushed down, the other up.' },
-    { id: 'half', title: 'Half a turn', say: 'After half a turn the yellow arm and the purple arm have changed places. Each arm now needs its current the other way, or the coil would turn back.' },
-    { id: 'ring', title: 'The split ring', say: 'The split ring is the commutator. Each half turns with its arm and slides to the other brush every half turn. This turns the current in the coil round.' },
-    { id: 'turning', title: 'It keeps turning', say: 'So the arm near N is always pushed down and the arm near S is always pushed up. The coil keeps turning the same way. This is an electric motor.' },
+    { id: 'parts', title: 'Inside the motor', say: 'The battery sends current through the coil between the two magnetic poles. That’s what starts the coil turning.' },
+    { id: 'forces', title: 'A turning force', say: 'Current runs in opposite directions along the two sides of the coil. The magnetic field pushes one side up and the other down.' },
+    { id: 'half', title: 'Half a turn', say: 'After half a turn, the yellow and purple sides have switched places. The current needs to reverse so the coil keeps turning the same way.' },
+    { id: 'ring', title: 'The split ring', say: 'The split ring does that job. Each half of the ring touches the opposite brush, reversing the current through the coil.' },
+    { id: 'turning', title: 'Continuous rotation', say: 'The current reverses every half turn, so the turning force keeps acting in the same direction. That’s how the motor keeps spinning.' },
   ],
 };

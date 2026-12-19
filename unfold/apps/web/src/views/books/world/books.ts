@@ -16,7 +16,7 @@ import { IDLE, colorsOf, prefetchPictures, type PictureLoader } from '../../../t
 import type { Stage } from '../../../three/stage';
 import { rgb, type Rgb } from '../../../three/theme';
 import { DEPT_MAP, SUBJECT_LOOK, bookHash, isListed, shelfCover, type ShelfBook } from '../../../lib/books';
-import type { BookDims, Place } from '../plan';
+import { isOpenable, type BookDims, type Place } from '../plan';
 import { DIM, turn, type HallPlan, type Segment } from './hall';
 
 export type Placement = {
@@ -47,7 +47,7 @@ export function lookOf(b: ShelfBook): BookLook {
     badge: b.department ? (DEPT_MAP[b.department]?.short ?? b.department.toUpperCase()) : b.classLevel >= 1 ? String(b.classLevel) : undefined, badgeLabel: b.department ? 'Dept' : 'Class',
     subjectLabel: b.subjectLabel, pattern: subject.look as BookLook['pattern'], glyph: subject.glyph,
     colors: listed ? undefined : b.coverColors,
-    state: b.ready || listed ? 'ready' : 'soon',
+    state: isOpenable(b) ? 'ready' : 'soon',
   };
 }
 

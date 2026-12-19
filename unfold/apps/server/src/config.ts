@@ -107,7 +107,7 @@ export const config = {
   /** USD for one image sent to the embedding model */
   embedImageUsd: 0.00012,
   voices: {
-    narrator: { en: 'Vindemiatrix', hi: 'Vindemiatrix' },
+    narrator: { en: 'Despina', hi: 'Vindemiatrix' },
     pool: ['Vindemiatrix', 'Umbriel', 'Sulafat', 'Achird', 'Aoede', 'Charon'],
   },
 };

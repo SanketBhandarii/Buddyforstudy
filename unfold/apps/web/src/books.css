@@ -265,7 +265,7 @@ a.bk-spine:focus-visible { outline: 3px dashed var(--pen); outline-offset: 4px; 
 .bk-dc-class { grid-row: 4; justify-self: start; display: grid; place-items: center; width: 24cqw; aspect-ratio: 1; border: 2.5px solid var(--pencil); border-radius: var(--rough-circle); background: var(--postit); font-family: var(--font-head); font-weight: 700; font-size: 10cqw; line-height: 0.9; transform: rotate(-6deg); }
 .bk-dc-class small { font-size: 4.5cqw; font-weight: 400; font-family: var(--font-body); }
 .bk-dc-subject { position: absolute; right: 8%; bottom: 7%; font-size: 6cqw; color: var(--pencil-soft); }
-.bk-cover-img { display: block; width: 100%; aspect-ratio: 0.72; object-fit: cover; }
+.bk-cover-img { display: block; width: 100%; aspect-ratio: 0.72; object-fit: contain; }
 /* a cover on its way: the frame has the cover's shape, a pencil sketch of a book stands in it, the picture fades in */
 .bk-cover-frame { position: relative; display: block; width: 100%; aspect-ratio: 0.72; background: var(--paper); overflow: hidden; }
 .bk-cover-frame .bk-cover-img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; opacity: 0; transition: opacity 300ms ease-out; }

@@ -309,13 +309,12 @@ export async function runPipeline(input: PipelineInput, emit: Emit): Promise<Exp
     try {
       if (useGatewayTts) {
         try {
-          const tone = config.ttsMode === 'edge' || config.ttsMode === 'auto'
-            ? (extra.speaker ? 'neerja' : 'indian_calm')
-            : (extra.speaker ? 'warm_female' : 'warm_male');
+          const tone = config.ttsMode === 'edge' ? 'neerja' : extra.speaker ? 'warm_male' : 'indian_calm';
           const r = await withTimeout(speakWithGateway({ text, tone }), 22000, `gateway-tts ${clipId}`);
           if (generation === 0 && superseded.has(fullId)) return;
           const url = await store.putFile(id, fullId + (generation ? `-${generation}` : ''), r.bytes, r.mime);
-          const clip = { id: fullId, url, kind, text, stepId: extra.stepId, lineId: extra.lineId, speaker: extra.speaker, durationMs: r.durationMs, version };
+          const clip = { id: fullId, url, kind, text, stepId: extra.stepId, lineId: extra.lineId, speaker: extra.speaker, durationMs: r.durationMs, version,
+            voice: tone === 'indian_calm' && (r.provider.startsWith('gemini-') || r.provider === 'cache') ? 'Despina' : undefined };
           const at = audioClips.findIndex((c) => c.id === fullId);
           if (at >= 0) audioClips.splice(at, 1);
           audioClips.push(clip);
@@ -330,7 +329,8 @@ export async function runPipeline(input: PipelineInput, emit: Emit): Promise<Exp
       usages.push(r.usage);
       if (generation === 0 && superseded.has(fullId)) return; // a repair already replaced this clip
       const url = await store.putFile(id, fullId + (generation ? `-${generation}` : ''), r.wav, 'audio/wav');
-      const clip = { id: fullId, url, kind, text, stepId: extra.stepId, lineId: extra.lineId, speaker: extra.speaker, durationMs: r.durationMs, version };
+      const clip = { id: fullId, url, kind, text, stepId: extra.stepId, lineId: extra.lineId, speaker: extra.speaker, durationMs: r.durationMs, version,
+        voice: r.usage.model.startsWith('gemini-') ? extra.voice : undefined };
       const at = audioClips.findIndex((c) => c.id === fullId);
       if (at >= 0) audioClips.splice(at, 1);
       audioClips.push(clip);

@@ -100,6 +100,7 @@ describe('what a book says about itself', () => {
   it('says its state in words, never by colour alone', () => {
     expect(describeBook(book('a'))).toBe('Book a, Computer Networks, Computer Science & Engineering.');
     expect(describeBook(book('a', { ready: false }))).toMatch(/Coming soon\.$/);
+    expect(describeBook(book('ext', { ready: false, chapters: [{ n: 1, title: 'Ch 1', pageCount: 0, publisherUrl: 'https://example.com/ch1' }] }))).toBe('Book ext, Computer Networks, Computer Science & Engineering.');
     expect(describeBook(school('r', 10))).toBe('Book r, Legacy, Mathematics, class 10.');
     expect(describeBook(book('o', { department: undefined, classLevel: 0, level: 'College' }))).toBe('Book o, Computer Networks, College.');
   });

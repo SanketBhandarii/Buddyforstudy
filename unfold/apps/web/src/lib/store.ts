@@ -3,7 +3,7 @@
 import { create } from 'zustand';
 import type { PipelineEvent, Scene, QuickRead, Extraction, Verification, StageName, Issue, ExperienceRecord } from '@living-book/scene';
 
-export type AudioClip = { id: string; url: string; kind: 'opener' | 'narration' | 'line'; text: string; stepId?: string; lineId?: string; speaker?: string; durationMs: number; version?: number };
+export type AudioClip = ExperienceRecord['audio'][number];
 export type StageState = { stage: StageName; status: 'start' | 'done' | 'error'; startedAt: number; endedAt?: number; detail?: string; model?: string; ms?: number };
 export type Mode = 'ar' | 'photo' | 'flat';
 /** idle → capturing → analyzing → generating → validating → preparing → ready → live; failed and cancelled are recoverable. */

@@ -6,9 +6,9 @@
 // This file and what it imports (three.js, the toolkit, the world) are loaded only when the hall is shown.
 import { useCallback, useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type Ref } from 'react';
 import { announce } from '../../../lib/a11y';
-import { bookUrl, getBook, isListed, type ShelfBook } from '../../../lib/books';
+import { bookUrl, getBook, type ShelfBook } from '../../../lib/books';
 import type { Tier } from '../../../three/support';
-import { allPlaces, describeBook, type Place, type Wing } from '../plan';
+import { allPlaces, describeBook, isOpenable, type Place, type Wing } from '../plan';
 import { PROBE, markIntroSeen, introSeen } from '../view';
 import { World, type Insets } from './World';
 
@@ -41,7 +41,7 @@ export type Stage3DProps = {
   onGesture(): void;
 };
 
-const opensHere = (b: ShelfBook) => b.ready || isListed(b);
+const opensHere = isOpenable;
 const pid = (place: Place, b: ShelfBook) => `${place.key}/${b.id}`;
 
 export default function Stage3D(props: Stage3DProps) {

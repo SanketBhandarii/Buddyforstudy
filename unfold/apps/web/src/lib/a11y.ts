@@ -13,12 +13,13 @@ import '../a11y.css';
 /** The shared profile, plus what this device keeps beside it (see the note in the accessibility report: these fields
  *  belong in A11yProfile once the shared type is opened for additions). */
 export type ReaderA11y = A11yProfile & {
+  interfaceSounds: boolean;          // soft sound effects inside interactive lessons (off by default)
   typeToAsk: boolean;                // questions to the tutor are typed, and the microphone stays off until asked for
   tutorVoice: 'natural' | 'live';    // direct human-explained tutor (default, zero mic echo) or Gemini Live interactive AI
   indianVoice: 'indian_calm' | 'indian_male' | 'warm_male' | 'warm_female'; // calm Indian default or Studio AI
 };
 const KEY = 'lt.a11y';
-const EXTRA: Pick<ReaderA11y, 'typeToAsk' | 'tutorVoice' | 'indianVoice'> = { typeToAsk: false, tutorVoice: 'natural', indianVoice: 'indian_calm' };
+const EXTRA: Pick<ReaderA11y, 'interfaceSounds' | 'typeToAsk' | 'tutorVoice' | 'indianVoice'> = { interfaceSounds: false, typeToAsk: false, tutorVoice: 'natural', indianVoice: 'indian_calm' };
 const FIELDS = [...Object.keys(DEFAULT_A11Y), ...Object.keys(EXTRA)] as (keyof ReaderA11y)[];
 
 const media = (q: string) => typeof matchMedia === 'function' && matchMedia(q).matches;

@@ -14,6 +14,9 @@ import { Link, navigate } from '../lib/nav';
 import { detectTier } from '../three/support';
 import { fontsReady } from '../three/pencil';
 import type { LiveTutor, TutorState } from '../audio/live';
+import { Mixer } from '../audio/mixer';
+import { useA11y } from '../lib/a11y';
+import transcripts from './voice/lines.json';
 import { DESK, deskMeta, deskPoster, deskUrl, deskUsdz, loadDeskBuild } from './catalog';
 import type { ArPhase, DeskPlayer } from './player';
 import type { DeskMeta } from './types';
@@ -50,19 +53,14 @@ const TUTOR_SAYS: Partial<Record<TutorState, string>> = {
   unavailable: 'The tutor is not available right now. The steps are still here to read.',
 };
 
-/** reading a step aloud with the device's own voice (it costs nothing and works without the network) */
-function speak(text: string, onEnd: () => void): boolean {
-  try {
-    if (!('speechSynthesis' in window)) return false;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-IN'; u.rate = 0.95;
-    u.onend = onEnd; u.onerror = onEnd;
-    speechSynthesis.speak(u);
-    return true;
-  } catch { return false; }
+// Vite emits separate, fingerprinted files. Only the current and next step load.
+const recordings = import.meta.glob<string>('./voice/*.mp3', { eager: true, query: '?url', import: 'default' });
+function recording(meta: DeskMeta, index: number, voice: string) {
+  const step = meta.steps[index];
+  if (!step || voice !== 'indian_calm') return;
+  const name = meta.id + '-' + step.id;
+  if ((transcripts as Record<string, string>)[name] === step.say) return recordings[`./voice/${name}.mp3`];
 }
-const hush = () => { try { speechSynthesis.cancel(); } catch { /* no voice */ } };
 
 export function DeskStage({ meta, mode, onClose }: { meta: DeskMeta; mode: 'inline' | 'layer' | 'page'; onClose?: () => void }) {
   const root = useRef<HTMLDivElement>(null), host = useRef<HTMLDivElement>(null), player = useRef<DeskPlayer | null>(null), quick = useRef<HTMLAnchorElement>(null);
@@ -73,6 +71,10 @@ export function DeskStage({ meta, mode, onClose }: { meta: DeskMeta; mode: 'inli
   const [values, setValues] = useState<Record<string, number>>(() => Object.fromEntries((meta.controls ?? []).map((c) => [c.id, c.init])));
   const [auto, setAuto] = useState(() => !POSTER && !matchMedia('(prefers-reduced-motion: reduce)').matches);
   const [voice, setVoice] = useState(false);
+  const tone = useA11y((s) => s.profile.indianVoice);
+  // Separate ownership preserves the paused page when the model opens over a lesson.
+  const [reader] = useState(() => new Mixer());
+  useEffect(() => () => reader.dispose(), [reader]);
   const [moving, setMoving] = useState(true);
   const [phoneOpen, setPhoneOpen] = useState(false);
   const [arError, setArError] = useState('');
@@ -109,7 +111,7 @@ export function DeskStage({ meta, mode, onClose }: { meta: DeskMeta; mode: 'inli
         void arKind().then((k) => { if (!gone) setKind(k); });
       } catch (e) { console.warn('[desk] the model did not start:', e); if (!gone) setState('failed'); }
     })();
-    return () => { gone = true; hush(); tutor.current?.stop(); tutor.current = null; player.current?.dispose(); player.current = null; };
+    return () => { gone = true; tutor.current?.stop(); tutor.current = null; player.current?.dispose(); player.current = null; };
   }, [meta, mode]);
 
   useEffect(() => { player.current?.setStep(step); }, [step, state]);
@@ -134,7 +136,7 @@ export function DeskStage({ meta, mode, onClose }: { meta: DeskMeta; mode: 'inli
   };
 
   // the short lesson. With the tutor: the app sends each step and the tutor explains it; the next step comes when the
-  // tutor has finished. Without: each step stays for as long as it takes to read, or to hear in the device's voice.
+  // tutor has finished. Without it, the recording controls the timing of each step.
   const stepNow = meta.steps[step];
   useEffect(() => {
     if (!stepNow || state !== 'ready' || !tutorOn) return;
@@ -148,17 +150,33 @@ export function DeskStage({ meta, mode, onClose }: { meta: DeskMeta; mode: 'inli
     let timer = 0, done = false;
     const next = () => { if (done) return; done = true; if (auto && step < meta.steps.length - 1) setStep(step + 1); else if (auto) setAuto(false); };
     const wait = Math.max(4500, stepNow.say.length * 75);
-    if (voice && speak(stepNow.say, () => { timer = window.setTimeout(next, 700); })) { /* the voice calls next */ }
-    else if (auto) timer = window.setTimeout(next, wait);
-    return () => { done = true; clearTimeout(timer); };
-  }, [meta, stepNow, step, auto, voice, state, tutorOn]);
-  useEffect(() => { if (!voice) hush(); }, [voice]);
+    if (voice) {
+      const id = `lab-${meta.id}-${stepNow.id}`;
+      const url = recording(meta, step, tone);
+      const play = async () => {
+        if (url) {
+          try { await reader.say(id, url); return; }
+          catch { if (done) return; }
+        }
+        await reader.sayText(id, stepNow.say);
+      };
+      void play().then(() => {
+        if (!done && auto && step < meta.steps.length - 1) timer = window.setTimeout(next, 380);
+      }).catch(() => { if (!done && auto) timer = window.setTimeout(next, wait); });
+      const upcoming = meta.steps[step + 1];
+      if (auto && upcoming) {
+        const nextUrl = recording(meta, step + 1, tone);
+        void (nextUrl ? reader.preload(upcoming.id, nextUrl) : reader.preloadText(upcoming.say)).catch(() => {});
+      }
+    } else if (auto) timer = window.setTimeout(next, wait);
+    return () => { done = true; clearTimeout(timer); if (voice) reader.stopSpeech(); };
+  }, [meta, stepNow, step, auto, voice, state, tutorOn, tone, reader]);
 
   const go = useCallback((i: number) => { setAuto(false); setStep(Math.min(meta.steps.length - 1, Math.max(0, i))); }, [meta]);
 
   const toggleTutor = async () => {
     if (tutor.current) { tutor.current.stop(); tutor.current = null; setTutorState('off'); setTutorNote(''); setHeard(''); live.current.told = -1; return; }
-    setVoice(false); hush(); setTutorNote(''); setHeard('');
+    setVoice(false); reader.stopSpeech(); setTutorNote(''); setHeard('');
     const { LiveTutor } = await import('../audio/live');
     const t = new LiveTutor(`desk:${meta.id}`, () => live.current.values, {
       onState: (s) => { setTutorState(s); if (s === 'unavailable' || s === 'off') { const rest = tutor.current?.rest; if (rest) setTutorNote(rest.message); if (s === 'unavailable') { tutor.current = null; live.current.told = -1; } } },
@@ -195,7 +213,7 @@ export function DeskStage({ meta, mode, onClose }: { meta: DeskMeta; mode: 'inli
   const tools = (
     <>
       <button className={`round small ${tutorOn ? 'on' : ''}`} onClick={() => void toggleTutor()} aria-pressed={tutorOn} aria-label={tutorOn ? 'Stop the tutor' : 'Talk to the tutor'} title={tutorOn ? 'Stop the tutor' : 'Talk to the tutor'}><Icon name="mic" size={22} /></button>
-      {!tutorOn && <button className="round small" onClick={() => setVoice(!voice)} aria-pressed={voice} aria-label="Read the steps aloud" title={voice ? 'Reading aloud' : 'Read aloud'}><Icon name={voice ? 'sound' : 'soundOff'} size={22} /></button>}
+      {!tutorOn && <button className="round small" onClick={() => { if (!voice) reader.unlock(); setVoice(!voice); }} aria-pressed={voice} aria-label="Read the steps aloud" title={voice ? 'Reading aloud' : 'Read aloud'}><Icon name={voice ? 'sound' : 'soundOff'} size={22} /></button>}
       <button className="round small" onClick={() => setMoving(!moving)} aria-pressed={!moving} aria-label={moving ? 'Stop the motion' : 'Start the motion'} title={moving ? 'Stop the motion' : 'Start the motion'}><Icon name={moving ? 'pause' : 'play'} size={22} /></button>
     </>
   );

@@ -7,7 +7,7 @@ import { DEPT_MAP, bookHash, isListed, SUBJECT_LOOK, type ShelfBook } from '../.
 export const lookOf = (b: Pick<ShelfBook, 'subject'>) => SUBJECT_LOOK[b.subject] ?? SUBJECT_LOOK.science;
 /** What a book is called on its spine: its short title. */
 export const spineTitle = (b: ShelfBook) => b.spineTitle || b.title;
-export const isOpenable = (b: ShelfBook) => b.ready || isListed(b);
+export { isOpenable } from './plan';
 
 /** A spine's width in pixels on a wide screen (books.css narrows every spine by NARROW on a phone). Thicker books
  *  (more chapters) have wider spines. */
@@ -81,7 +81,7 @@ export function Cover({ book, small = false, eager = false }: { book: ShelfBook;
   useLayoutEffect(() => { const el = img.current; setState(el?.complete && el.naturalWidth > 0 ? 'shown' : 'waiting'); }, [book.id, book.coverUrl]);
   if (!book.coverUrl || isListed(book) || state === 'broken') return <DrawnCover book={book} small={small} />;
   return (
-    <span className={`bk-cover-frame ${state === 'shown' ? 'is-shown' : ''}`}>
+    <span className={`bk-cover-frame ${state === 'shown' ? 'is-shown' : ''}`} style={{ aspectRatio: book.coverAspect }}>
       <CoverSketch />
       <img ref={img} className="bk-cover-img" src={book.coverUrl} alt={`Cover of ${book.title}${levelOf(book) ? `, ${levelOf(book).toLowerCase()}` : ''}`} loading={eager ? 'eager' : 'lazy'} decoding="async" onLoad={() => setState('shown')} onError={() => setState('broken')} />
     </span>

@@ -41,6 +41,7 @@ export type FracBox = { x: number; y: number; w: number; h: number };
 export type LibChapterRef = {
   n: number;                 // chapter number in the book, from 1
   title: string;
+  publisherUrl?: string;     // direct reading link for editions hosted by the publisher
   pageCount: number;         // 0 for catalogue books
   summary?: string;          // one or two sentences in our own words
   topics?: string[];         // concept names
@@ -73,6 +74,7 @@ export type LibBook = {
   departments?: LibDepartment[];
   level?: string;            // e.g. 'Undergraduate', 'Core', 'General'; classLevel is then 0
   coverThumbUrl?: string;    // the cover, about 320 px wide: small enough to be a texture
+  coverAspect?: number;      // published front cover width / height
   coverColors?: { main: string; dark: string; light: string };  // taken from the cover, for the spine and the edges
 };
 

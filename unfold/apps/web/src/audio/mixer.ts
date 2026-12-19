@@ -35,6 +35,7 @@ export class Mixer {
   whenReady() { this.unlock(); return this.ready; }
   private waiting = false;
   private decoder: OfflineAudioContext | null = null;
+  private resumeVisible = () => { if (document.visibilityState === 'visible') void this.ctx?.resume().catch(() => {}); };
 
   /** Call from a user gesture. Safe to call repeatedly. Called before the reader has touched the page (a lesson opened
    *  from a link), it waits for their first tap or key instead: browsers refuse sound before that, and say so in the
@@ -57,13 +58,13 @@ export class Mixer {
       this.speechBus = this.ctx.createGain();
       // Warm & soften harsh treble glare on laptop speakers/headphones
       const warm = this.ctx.createBiquadFilter(); warm.type = 'lowshelf'; warm.frequency.value = 220; warm.gain.value = 0;
-      const deEss = this.ctx.createBiquadFilter(); deEss.type = 'highshelf'; deEss.frequency.value = 2800; deEss.gain.value = 0;
+      const deEss = this.ctx.createBiquadFilter(); deEss.type = 'highshelf'; deEss.frequency.value = 4000; deEss.gain.value = -1.8;
       const lp = this.ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 16000; lp.Q.value = 0.6;
       const sg = this.ctx.createGain(); sg.gain.value = 0.9;
       this.speechBus.connect(warm); warm.connect(deEss); deEss.connect(lp); lp.connect(sg); sg.connect(this.master);
-      this.fxBus = this.ctx.createGain(); this.fxBus.gain.value = 0.5; this.fxBus.connect(this.master);
-      this.ambBus = this.ctx.createGain(); this.ambBus.gain.value = 0.25; this.ambBus.connect(this.master);
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') this.ctx?.resume().catch(() => {}); });
+      this.fxBus = this.ctx.createGain(); this.fxBus.gain.value = 0.75; this.fxBus.connect(this.master);
+      this.ambBus = this.ctx.createGain(); this.ambBus.gain.value = 0.045; this.ambBus.connect(this.master);
+      document.addEventListener('visibilitychange', this.resumeVisible);
       this.made();
     }
     if (this.ctx.state !== 'running') {
@@ -75,6 +76,7 @@ export class Mixer {
   }
 
   setMuted(m: boolean) { this.muted = m; this.applyMute(); }
+  get effectsOutput() { return this.ctx ? this.fxBus : null; }
   private applyMute() { if (this.master) this.master.gain.setTargetAtTime(this.muted ? 0 : 1, this.ctx!.currentTime, 0.02); }
 
   /** Pre-decode a clip so playback starts instantly. Keyed by full URL so clips from another book/page never collide. */
@@ -92,6 +94,7 @@ export class Mixer {
         return { buffer, durationMs: Math.round(buffer.duration * 1000) };
       })();
       this.clips.set(key, p);
+      void p.catch(() => { if (this.clips.get(key) === p) this.clips.delete(key); });
     }
     return p;
   }
@@ -163,34 +166,35 @@ export class Mixer {
     return this.playBuffer(id, buffer);
   }
 
-  /** Speak text using the server's TTS gateway (Indian Expressive -> Gemini -> Groq fallback), falling back to Web Speech API. */
+  /** Fetch one step ahead without starting speech or interrupting the current sentence. */
+  preloadText(text: string): Promise<Clip> {
+    const voice = getA11y().indianVoice ?? 'indian_calm';
+    const cacheKey = `gw:${voice}:${text.trim()}`;
+    const cached = this.clips.get(cacheKey);
+    if (cached) return cached;
+    const request = (async () => {
+      const res = await fetch('/api/tts', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, voice }), signal: AbortSignal.timeout(18000) });
+      if (!res.ok) throw new Error('tts http error');
+      const buf = await res.arrayBuffer();
+      const buffer = await (this.ctx ?? (this.decoder ??= new OfflineAudioContext(1, 1, 48000))).decodeAudioData(buf);
+      return { buffer, durationMs: Math.round(buffer.duration * 1000) };
+    })();
+    this.clips.set(cacheKey, request);
+    void request.catch(() => { if (this.clips.get(cacheKey) === request) this.clips.delete(cacheKey); });
+    return request;
+  }
+
   async sayText(id: string, text: string, lang = 'en'): Promise<void> {
     if (this.muted || !text.trim()) return;
     this.stopSpeech();
     const ticket = this.hushes;
-    const voice = getA11y().indianVoice ?? 'indian_calm';
-    const cacheKey = `gw:${voice}:${text.trim()}`;
     try {
       this.unlock();
-      let p = this.clips.get(cacheKey);
-      if (!p) {
-        p = (async () => {
-          const res = await fetch('/api/tts', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, voice }) });
-          if (!res.ok) throw new Error('tts http error');
-          const buf = await res.arrayBuffer();
-          if (!this.ctx) this.unlock();
-          const buffer = await (this.ctx ?? (this.decoder ??= new OfflineAudioContext(1, 1, 48000))).decodeAudioData(buf);
-          return { buffer, durationMs: Math.round(buffer.duration * 1000) };
-        })();
-        this.clips.set(cacheKey, p);
-      }
-      const clip = await p;
+      const clip = await this.preloadText(text);
       await this.waitForResume();
       if (ticket !== this.hushes || !(await this.ensureRunningCtx()) || ticket !== this.hushes) return;
       return await this.playBuffer(id, clip.buffer);
-    } catch {
-      this.clips.delete(cacheKey);
-    }
+    } catch { /* last resort: use the device voice */ }
     await this.waitForResume();
     if (ticket !== this.hushes || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     return new Promise<void>((resolve) => {
@@ -270,14 +274,16 @@ export class Mixer {
 
   private duck(on: boolean) {
     if (!this.ctx) return;
-    this.ambBus.gain.setTargetAtTime(on ? 0.08 : 0.25, this.ctx.currentTime, 0.15);
+    this.ambBus.gain.setTargetAtTime(on ? 0 : 0.045, this.ctx.currentTime, 0.12);
   }
 
   /** Procedural sound effects. */
   sfx(name: string) {
-    if (!this.ctx) return;
+    if (!this.ctx || this.muted || this.current || this.browserFinish || !getA11y().interfaceSounds) return;
     const c = this.ctx, t = c.currentTime;
-    const out = this.fxBus;
+    const out = c.createGain();
+    out.gain.value = 0.22;
+    out.connect(this.fxBus);
     const osc = (type: OscillatorType, f0: number, f1: number, dur: number, gain = 0.3) => {
       const o = c.createOscillator(), g = c.createGain();
       o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), t + dur);
@@ -292,14 +298,14 @@ export class Mixer {
       n.connect(filt).connect(g).connect(out); n.start(t); n.stop(t + dur + 0.05);
     };
     switch (name) {
-      case 'pop': osc('sine', 600, 180, 0.12, 0.4); break;
+      case 'pop': osc('sine', 520, 280, 0.09, 0.09); break;
       case 'chime': osc('sine', 880, 880, 0.9, 0.25); osc('sine', 1320, 1320, 0.7, 0.12); osc('sine', 1760, 1760, 0.5, 0.06); break;
       case 'ding': osc('triangle', 1200, 1180, 0.6, 0.3); break;
       case 'whoosh': case 'swoosh': noise(0.5, 300, 2400, 0.5); break;
       case 'splash': noise(0.6, 1500, 300, 0.5); osc('sine', 300, 80, 0.3, 0.2); break;
       case 'thud': osc('sine', 140, 40, 0.3, 0.6); noise(0.15, 200, 80, 0.3); break;
       case 'sparkle': for (let i = 0; i < 5; i++) setTimeout(() => osc('sine', 1500 + Math.random() * 1500, 2500, 0.25, 0.08), i * 60); break;
-      case 'rise': osc('sawtooth', 200, 900, 0.6, 0.12); break;
+      case 'rise': osc('sine', 330, 494, 0.24, 0.12); break;
       default: osc('sine', 500, 400, 0.1, 0.2);
     }
   }
@@ -351,6 +357,13 @@ export class Mixer {
   }
 
   destroy() { this.stopSpeech(); this.clips.clear(); this.ambience?.stop(); this.ambience = null; this.wantedAmbience = undefined; }
+  /** For a private lab mixer only. The main lesson mixer is reused between routes. */
+  dispose() {
+    if (!this.ctx) return;
+    this.destroy();
+    document.removeEventListener('visibilitychange', this.resumeVisible);
+    void this.ctx.close().catch(() => {});
+  }
 }
 
 export const mixer = new Mixer();

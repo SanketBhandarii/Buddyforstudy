@@ -3,6 +3,7 @@
 import { Application, Container, Sprite, Texture, Graphics, Text, TextStyle, Rectangle, Assets, BlurFilter, ColorMatrixFilter, FillPattern, EventsTicker, Ticker } from 'pixi.js';
 import { SceneRuntime, renderTemplate, compile, createColourMapper, parseColour, colourNumber, formatColour, contrastRatio, readableOn, relativeLuminance, daltonizeValues, type Scene, type Element, type ResolvedElement, type BoxT, type ColourMapper } from '@living-book/scene';
 import { getA11y, onA11yChange, type ReaderA11y } from '../lib/a11y';
+import { easeInOut, tracePath } from './lessonMotion';
 
 /** The tutor's scene tools, for a page that drives a lesson without the tutor (the homepage): they come with the renderer. */
 export { executeTool } from '@living-book/scene';
@@ -16,6 +17,7 @@ export type RendererOptions = {
   maxFps?: number;                                  // previews draw at 30 to leave room for the rest of a page
   taps?: boolean;                                   // false: nothing on it is tapped (the homepage's lessons)
   instructional?: boolean;                          // textbook diagrams do not bob or lift decoratively
+  narrationClock?: () => { played: number; total: number } | null;
 };
 
 const SKETCH = '"Kalam", "Patrick Hand", "Noto Sans Devanagari", system-ui, sans-serif';
@@ -81,7 +83,13 @@ export class SceneRenderer {
   private textures = new Map<string, Texture>();
   private particles = new Map<string, { list: Particle[]; acc: number }>();
   private highlights = new Map<string, Graphics>();
-  private drawProgress = new Map<string, number>();
+  private revealedAt = new Map<string, number>();
+  private focusAt = new Map<string, number>();
+  private previousClock = 0;
+  private previousStep = -1;
+  private cueSeconds = 0;
+  private waitingForNarration = false;
+  setNarrationPending(waiting: boolean) { this.waitingForNarration = waiting && !!this.opts.instructional; }
   private pageTexture: Texture | null = null;
   private destroyed = false;
   private lastTime = 0;
@@ -282,15 +290,32 @@ export class SceneRenderer {
     const now = performance.now() / 1000;
     const dt = this.lastTime ? Math.min(now - this.lastTime, 0.1) : 0;
     this.lastTime = now;
+    const { stepIndex, clock } = this.runtime;
+    if (stepIndex !== this.previousStep || clock < this.previousClock) {
+      // SceneRuntime resets its clock on a seek, including a replay of the current step.
+      // Keep earlier annotations intact when the next step simply builds on top.
+      const added = this.scene.steps[stepIndex]?.show;
+      for (const id of this.revealedAt.keys()) {
+        if (stepIndex === this.previousStep + 1 && !added?.includes(id)) this.revealedAt.set(id, -Infinity);
+        else this.revealedAt.delete(id);
+      }
+      if (stepIndex <= this.previousStep) this.focusAt.clear();
+      this.previousStep = stepIndex;
+    }
     // calm: nothing moves on its own. The clock only jumps: a new step (or something newly shown) goes straight to how
     // its animations end, and a step that plays its simulation shows where it ends
-    let tick = dt;
+    // Let focus corners settle while we fetch the voice. The actual simulation, paths
+    // and flow particles keep their opening positions until the explanation is ready.
+    this.cueSeconds += dt;
+    const visualDt = this.waitingForNarration ? 0 : dt;
+    let tick = visualDt;
     if (this.calm) {
       tick = 0;
       if (this.runtime.stepIndex !== this.calmStep || this.calmSeen !== this.nodes.size) { this.calmStep = this.runtime.stepIndex; this.calmSeen = this.nodes.size; tick = 600; }
       if (this.runtime.playing) tick = 600;
     }
     this.runtime.tick(tick);
+    this.previousClock = this.runtime.clock;
     const resolved = this.runtime.frame();
     const seen = new Set<string>();
     this.hitAreas.clear();
@@ -300,7 +325,14 @@ export class SceneRenderer {
       let node = this.nodes.get(r.el.id);
       if (!node) { node = this.build(r.el); this.nodes.set(r.el.id, node); (r.el.layer === 'under' ? this.layers.under : this.layers.over).addChild(node); }
       node.zIndex = i;
-      this.update(node, r, dt);
+      if (!this.revealedAt.has(r.el.id)) this.revealedAt.set(r.el.id, this.runtime.clock);
+      const age = this.calm ? Infinity : this.runtime.clock - this.revealedAt.get(r.el.id)!;
+      this.update(node, r, visualDt, age);
+      if (this.opts.instructional && !this.calm && (r.el.type === 'label' || r.el.type === 'bubble')) {
+        const enter = easeInOut(age - 0.07, 0.32);
+        node.alpha *= enter;
+        node.position.y += (1 - enter) * 8;
+      }
       this.applyDepth(node, r, now);
       if (r.el.tap || this.scene.audio.lines.some((l) => l.el === r.el.id) || this.scene.interactions.some((it) => it.type === 'tap' && it.el === r.el.id)) {
         const b = node.getBounds();
@@ -310,11 +342,11 @@ export class SceneRenderer {
     for (const [id, node] of this.nodes) {
       node.visible = seen.has(id);
       const sh = this.shadows.get(id); if (sh) sh.visible = node.visible && sh.visible;
-      if (!node.visible) { this.wasVisible.delete(id); this.appearAt.delete(id); }
+      if (!node.visible) { this.wasVisible.delete(id); this.appearAt.delete(id); this.revealedAt.delete(id); }
     }
     this.lift.x += (this.liftTarget.x - this.lift.x) * 0.2; this.lift.y += (this.liftTarget.y - this.lift.y) * 0.2;
     this.layers.under.sortableChildren = this.layers.over.sortableChildren = true;
-    this.updateHighlights(now);
+    this.updateHighlights(now, dt);
     if (this.lineBubble && performance.now() > this.lineBubble.until) { this.lineBubble.node.destroy({ children: true }); this.lineBubble = null; }
     this.frames++; if (now - this.fpsT >= 1) { this.fps = Math.round(this.frames / (now - this.fpsT)); this.frames = 0; this.fpsT = now; }
   }
@@ -364,7 +396,7 @@ export class SceneRenderer {
     return contrastRatio(fg, bg) >= (this.strong ? 7 : 4.5) ? ink : formatColour(readableOn(bg));
   }
 
-  private update(node: Container, r: ResolvedElement, dt: number) {
+  private update(node: Container, r: ResolvedElement, dt: number, age: number) {
     const el = r.el;
     node.alpha = Math.max(0, Math.min(1, r.opacity));
     node.rotation = (r.rot * Math.PI) / 180;
@@ -464,21 +496,23 @@ export class SceneRenderer {
         node.position.set(Math.min(Math.max(r.x, halfW * r.scale + 8), this.scene.page.w - halfW * r.scale - 8), Math.min(Math.max(r.y, halfH * r.scale + 8), this.scene.page.h - halfH * r.scale - 8)); node.scale.set(r.scale);
         break;
       }
-      case 'shape': this.drawShape(node.getChildAt(0) as Graphics, el, r); node.position.set(0, 0); break;
-      case 'path': this.drawPath(node.getChildAt(0) as Graphics, el, r, dt); break;
+      case 'shape': this.drawShape(node.getChildAt(0) as Graphics, el, r, age); node.position.set(0, 0); break;
+      case 'path': this.drawPath(node.getChildAt(0) as Graphics, el, r, age); break;
       case 'plot': this.drawPlot(node, el, r); break;
       case 'timeline': this.drawTimeline(node, el, r); break;
       case 'particles': this.updateParticles(node, el, r, dt); break;
     }
   }
 
-  private drawShape(g: Graphics, el: Extract<Element, { type: 'shape' }>, r: ResolvedElement) {
+  private drawShape(g: Graphics, el: Extract<Element, { type: 'shape' }>, r: ResolvedElement, age: number) {
     g.clear();
     const fillCol = this.col(el.fill);
     const fill = fillCol ? { color: fillCol } : undefined;
     const stroke = el.stroke ? { color: this.col(el.stroke), width: this.sw(Math.max(3.5, el.strokeW)) } : undefined;
     const w = (r.w ?? 100) * r.scale, h = (r.h ?? w) * r.scale;
-    const pts0 = r.points ?? [];
+    const drawArrow = this.opts.instructional && el.shape === 'arrow' && !el.anim.length
+      && el.points?.every(([x, y]) => typeof x === 'number' && typeof y === 'number');
+    const pts0 = drawArrow ? tracePath(r.points ?? [], easeInOut(age, 0.65)) : r.points ?? [];
     const open = el.shape === 'line' || el.shape === 'arrow';
     const lineColour = el.stroke ?? el.fill ?? '#e63946';
     const style = open ? this.lineStyle(lineColour) : 'solid';
@@ -510,7 +544,7 @@ export class SceneRenderer {
             polyline(g, pts, pass ? 'solid' : style, this.sw(Math.max(3.5, el.strokeW)));
             if (el.shape === 'arrow') {
               const [ax, ay] = pts[pts.length - 2]!, [bx, by] = pts[pts.length - 1]!;
-              const ang = Math.atan2(by - ay, bx - ax), len = Math.max(10, el.strokeW * 4);
+              const ang = Math.atan2(by - ay, bx - ax), len = Math.max(10, el.strokeW * 4) * (drawArrow ? easeInOut(age, 0.3) : 1);
               g.moveTo(bx, by).lineTo(bx - len * Math.cos(ang - 0.5), by - len * Math.sin(ang - 0.5)).moveTo(bx, by).lineTo(bx - len * Math.cos(ang + 0.5), by - len * Math.sin(ang + 0.5));
             }
           }
@@ -534,19 +568,14 @@ export class SceneRenderer {
     if (el.glow) { if (!(g as any).__glow) { (g as any).__glow = new BlurFilter({ strength: 6 }); g.filters = [(g as any).__glow]; } } else if (g.filters && (g.filters as any).length) g.filters = [];
   }
 
-  private drawPath(g: Graphics, el: Extract<Element, { type: 'path' }>, r: ResolvedElement, dt: number) {
+  private drawPath(g: Graphics, el: Extract<Element, { type: 'path' }>, r: ResolvedElement, age: number) {
     const pts = r.points ?? [];
-    if (pts.length < 2) return;
-    let p = this.drawProgress.get(el.id) ?? (el.draw && !this.calm ? 0 : 1);
-    if (el.draw && p < 1) { p = this.calm ? 1 : Math.min(1, p + dt / 1.5); this.drawProgress.set(el.id, p); }
-    const total = pts.length - 1 + (el.closed ? 1 : 0);
-    const segs = Math.max(0, Math.floor(p * total)), frac = p * total - segs;
     g.clear();
+    if (pts.length < 2) return;
+    const p = el.draw ? easeInOut(age, 1.5) : 1;
     const all = el.closed ? [...pts, pts[0]!] : pts;
-    // the part drawn so far
-    const shown: [number, number][] = [all[0]!];
-    for (let i = 1; i <= segs && i < all.length; i++) shown.push(all[i]!);
-    if (segs + 1 < all.length && frac > 0) { const a = all[segs]!, b = all[segs + 1]!; shown.push([a[0] + (b[0] - a[0]) * frac, a[1] + (b[1] - a[1]) * frac]); }
+    const shown = tracePath(all, p);
+    if (shown.length < 2) return;
     const colour = this.col(el.stroke), width = this.sw(Math.max(3.5, el.strokeW));
     const style = this.lineStyle(el.stroke, el.dashed && this.patterns);
     polyline(g, shown, style, width);
@@ -556,6 +585,12 @@ export class SceneRenderer {
       g.stroke({ color: colour, width: this.sw(Math.max(2.5, el.strokeW * 0.7)), cap: 'round', join: 'round', alpha: 0.4 });
     }
     if (this.patterns && shown.length >= 2 && p >= 1) { const mid = pointAlong(shown, 0.5); marker(g, this.markerOf(el.stroke), mid[0], mid[1], width, colour); }
+    if (this.opts.instructional && p < 1) {
+      const [x, y] = shown[shown.length - 1]!;
+      const tip = this.sw(6) * Math.min(1, (1 - p) * 10);
+      g.circle(x, y, tip * 1.9).fill({ color: colour, alpha: 0.16 });
+      g.circle(x, y, tip).fill({ color: colour }).stroke({ color: PAPER, width: 2 });
+    }
     if (el.dashed) g.alpha = 0.7;
   }
 
@@ -682,32 +717,63 @@ export class SceneRenderer {
     }
   }
 
-  private updateHighlights(now: number) {
-    const want = new Set(this.runtime.highlightedAnchors());
-    for (const id of want) {
-      let g = this.highlights.get(id);
-      if (!g) { g = new Graphics(); this.layers.under.addChild(g); this.highlights.set(id, g); }
-      const box = this.scene.anchors[id]; if (!box) continue;
-      const [x0, y0, x1, y1] = box;
-      const pulse = this.calm ? 0.8 : 0.55 + 0.25 * Math.sin(now * 4);
-      g.clear(); roughRect(g, x0 - 12, y0 - 12, x1 - x0 + 24, y1 - y0 + 24, 3); g.stroke({ color: this.ink.marker, width: this.sw(6), alpha: this.strong ? 1 : pulse }).fill({ color: 0xfff9c4, alpha: 0.12 });
-      g.visible = true;
-    }
-    // elements the tutor or a step points at: a ring around what is drawn
+  private updateHighlights(now: number, dt: number) {
+    const want = new Set<string>();
+    const voice = this.opts.instructional && !this.calm ? this.opts.narrationClock?.() : null;
+    const played = voice && voice.total > 0 ? Math.min(1, Math.max(0, voice.played / voice.total)) : null;
     for (const id of this.runtime.highlightedIds()) {
-      if (id in this.scene.anchors) continue;
-      const node = this.nodes.get(id); if (!node || !node.visible) continue;
+      const anchor = this.scene.anchors[id];
+      const node = this.nodes.get(id);
+      if (!anchor && !node?.visible) continue;
+      // Measure the rendered shape even if the simulation has moved or rotated it.
+      const bounds = anchor ? null : node!.getBounds();
+      const [x0, y0, x1, y1] = anchor ?? [bounds!.x, bounds!.y, bounds!.maxX, bounds!.maxY];
+      if (!(x1 > x0 && y1 > y0)) continue;
       want.add(id);
       let g = this.highlights.get(id);
       if (!g) { g = new Graphics(); this.layers.under.addChild(g); this.highlights.set(id, g); }
-      const b = node.getLocalBounds(); const pad = 12;
-      const x0 = node.position.x + b.x * node.scale.x, y0 = node.position.y + b.y * node.scale.y, w = b.width * node.scale.x, h = b.height * node.scale.y;
-      if (!(w > 0 && h > 0)) continue;
-      const pulse = this.calm ? 0.8 : 0.55 + 0.25 * Math.sin(now * 4);
-      g.clear(); roughRect(g, x0 - pad, y0 - pad, w + pad * 2, h + pad * 2, 5); g.stroke({ color: this.ink.marker, width: this.sw(6), alpha: this.strong ? 1 : pulse }).fill({ color: 0xfff9c4, alpha: 0.12 });
       g.visible = true;
+      g.clear();
+      if (!this.opts.instructional) {
+        const pulse = this.calm ? 0.8 : 0.55 + 0.25 * Math.sin(now * 4);
+        roughRect(g, x0 - 12, y0 - 12, x1 - x0 + 24, y1 - y0 + 24, anchor ? 3 : 5);
+        g.stroke({ color: this.ink.marker, width: this.sw(6), alpha: this.strong ? 1 : pulse }).fill({ color: 0xfff9c4, alpha: 0.12 });
+        continue;
+      }
+      if (!this.focusAt.has(id)) this.focusAt.set(id, this.cueSeconds);
+      const enter = this.calm ? 1 : easeInOut(this.cueSeconds - this.focusAt.get(id)!, 0.38);
+      const pad = 10 + 9 * (1 - enter);
+      const left = Math.max(5, x0 - pad), top = Math.max(5, y0 - pad);
+      const right = Math.min(this.scene.page.w - 5, x1 + pad), bottom = Math.min(this.scene.page.h - 5, y1 + pad);
+      const w = right - left, h = bottom - top;
+      if (w < 1 || h < 1) continue;
+      // A quiet highlighter wash leaves the printed text readable. The four corners
+      // settle on the exact region and stay still instead of flashing as the tutor talks.
+      const stroke = this.strong ? this.ink.pencil : this.ink.marker;
+      const arm = Math.min(30, w * 0.25, h * 0.3), radius = Math.min(10, arm * 0.7);
+      g.alpha = 0.28 + 0.72 * enter;
+      g.roundRect(left, top, w, h, radius).fill({ color: 0xffda55, alpha: this.strong ? 0 : 0.1 })
+        .stroke({ color: stroke, alpha: this.strong ? 0.9 : 0.38, width: this.sw(2) });
+      for (const x of [left, right]) for (const y of [top, bottom]) {
+        const dx = x === left ? 1 : -1, dy = y === top ? 1 : -1;
+        g.moveTo(x + dx * arm, y).lineTo(x + dx * radius, y)
+          .quadraticCurveTo(x, y, x, y + dy * radius).lineTo(x, y + dy * arm);
+      }
+      g.stroke({ color: stroke, width: this.sw(5), cap: 'round', join: 'round' });
+      // The underline follows the decoded narration, including pause and speed changes.
+      // No estimated timing for live speech, silent playback or browser-only voices.
+      if (played !== null && w >= 140 && want.size === 1) {
+        const start = left + arm, end = start + (w - 2 * arm) * played;
+        g.moveTo(start, bottom).lineTo(end, bottom).stroke({ color: stroke, width: this.sw(4), cap: 'round' });
+        g.circle(end, bottom, this.sw(6)).fill({ color: stroke }).stroke({ color: PAPER, width: 2 });
+      }
     }
-    for (const [id, g] of this.highlights) if (!want.has(id)) g.visible = false;
+    for (const [id, g] of this.highlights) if (!want.has(id) && g.visible) {
+      this.focusAt.delete(id);
+      g.alpha = !this.opts.instructional || this.calm ? 0 : Math.max(0, g.alpha - dt / 0.18);
+      g.visible = g.alpha > 0;
+      if (!g.visible) g.alpha = 1;
+    }
   }
 
   /** Stop drawing (and the simulation clock) while the scene is off screen; resume() picks up where it left off. */

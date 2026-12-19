@@ -1,8 +1,5 @@
-// Unified human-quality TTS gateway with persistent disk + memory caching and strict fallback order:
-//   1. Disk & memory cache (.data/tts-cache + mem) -> 0 API calls
-//   2. Gemini Natural Studio Voice (gemini-2.5-flash-preview-tts, soft calm voices like Vindemiatrix / Umbriel)
-//   3. Groq Orpheus (canopylabs/orpheus-v1-english, autumn / troy) ONLY if Gemini keys fail/exhaust
-//   4. Edge TTS (offline fallback ONLY if both Gemini & Groq are unavailable, or if explicitly requested)
+// Keep one recording per text and voice. The default uses studio speech, with
+// the lighter Edge voices still available by preference and as a fallback.
 
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -23,20 +20,24 @@ export function resolveVoicePref(tone?: string): {
     case 'prabhat':
       return { forceEdge: true, edge: 'prabhat', gemini: 'Umbriel' };
     case 'neerja':
-      return { forceEdge: true, edge: 'neerja_exp', gemini: 'Vindemiatrix' };
+      return { forceEdge: true, edge: 'neerja', gemini: 'Despina' };
     case 'warm_male':
+    case 'algieba':
+      return { forceEdge: false, edge: 'prabhat', gemini: 'Algieba' };
     case 'umbriel':
       return { forceEdge: false, edge: 'prabhat', gemini: 'Umbriel' };
     case 'warm_female':
     case 'sulafat':
-      return { forceEdge: false, edge: 'neerja_exp', gemini: 'Sulafat' };
+      return { forceEdge: false, edge: 'neerja', gemini: 'Sulafat' };
     case 'indian_calm':
     default:
-      return { forceEdge: true, edge: 'neerja_exp', gemini: 'Vindemiatrix' };
+      return { forceEdge: false, edge: 'neerja', gemini: config.voices.narrator.en };
   }
 }
 
-const memCache = new Map<string, { bytes: Buffer; mime: string; durationMs: number; provider: string }>();
+type Recording = { bytes: Buffer; mime: string; durationMs: number; provider: string };
+const memCache = new Map<string, Recording>();
+const pending = new Map<string, Promise<Recording>>();
 const MAX_MEM = 80;
 const cacheDir = path.resolve(config.dataDir, 'tts-cache');
 let dirReady: Promise<void> | null = null;
@@ -50,16 +51,25 @@ export async function speakWithGateway(opts: {
   text: string;
   tone?: string;
   allowAi?: boolean;
-}): Promise<{ bytes: Buffer; mime: string; durationMs: number; provider: string }> {
+}): Promise<Recording> {
   const clean = opts.text.replace(/\s+/g, ' ').trim().slice(0, 4000);
   if (!clean) throw new Error('empty speech text');
   const pref = resolveVoicePref(opts.tone);
-  const modeKey = pref.forceEdge || opts.allowAi === false ? `edge:${pref.edge}` : `human:${pref.gemini}`;
-  const hash = crypto.createHash('sha1').update(`expressive-v3|${modeKey}|${clean}`).digest('hex');
+  const allowAi = opts.allowAi !== false;
+  if (config.ttsMode === 'edge' || !allowAi) pref.forceEdge = true;
+  const modeKey = pref.forceEdge ? `edge:${pref.edge}:${allowAi}` : `studio:${pref.gemini}`;
+  const hash = crypto.createHash('sha1').update(`conversational-v1|${modeKey}|${clean}`).digest('hex');
 
   const hit = memCache.get(hash);
   if (hit) return hit;
+  const request = pending.get(hash);
+  if (request) return request;
+  const job = record(clean, pref, hash, allowAi).finally(() => pending.delete(hash));
+  pending.set(hash, job);
+  return job;
+}
 
+async function record(clean: string, pref: ReturnType<typeof resolveVoicePref>, hash: string, allowAi: boolean): Promise<Recording> {
   await ensureCacheDir();
   for (const ext of pref.forceEdge ? ['mp3', 'wav'] : ['wav', 'mp3']) {
     const filePath = path.join(cacheDir, `${hash}.${ext}`);
@@ -67,7 +77,9 @@ export async function speakWithGateway(opts: {
       const bytes = await fs.readFile(filePath);
       if (bytes.length > 100) {
         const mime = ext === 'wav' ? 'audio/wav' : 'audio/mpeg';
-        const entry = { bytes, mime, durationMs: Math.max(1500, clean.length * 62), provider: 'cache' };
+        const byteRate = ext === 'wav' ? bytes.readUInt32LE(28) : 0;
+        const durationMs = byteRate ? Math.round((bytes.length - 44) * 1000 / byteRate) : Math.max(1500, clean.length * 62);
+        const entry = { bytes, mime, durationMs, provider: 'cache' };
         memPut(hash, entry);
         return entry;
       }
@@ -85,7 +97,7 @@ export async function speakWithGateway(opts: {
     }
   }
 
-  if (!res && opts.allowAi !== false) {
+  if (!res && allowAi) {
     try {
       // synthesize() tries all Gemini keys on gemini-3.1-flash-tts-preview / gemini-2.5-flash-preview-tts, then fails over to Groq Orpheus
       const r = await synthesize({ text: clean, voice: pref.gemini });
@@ -106,6 +118,8 @@ export async function speakWithGateway(opts: {
     res = { bytes: r.bytes, mime: r.mime, durationMs: r.durationMs, provider: `edge:${pref.edge}` };
   }
 
+  // Do not keep a temporary fallback as the requested studio voice after recovery.
+  if (!pref.forceEdge && !res.provider.startsWith('gemini-')) return res;
   const ext = res.mime.includes('wav') ? 'wav' : 'mp3';
   void fs.writeFile(path.join(cacheDir, `${hash}.${ext}`), res.bytes).catch(() => {});
   memPut(hash, res);

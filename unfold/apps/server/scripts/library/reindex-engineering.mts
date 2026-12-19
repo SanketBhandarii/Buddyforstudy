@@ -33,7 +33,17 @@ async function main() {
   const allText = new Map<string, string>();
   const booksRoot = path.join(libFiles.home, 'books');
 
-  for (const dir of fs.readdirSync(booksRoot)) {
+  const activeIds = new Set<string>();
+  for (const col of COLLECTIONS) {
+    const rawCat = await libFiles.readJson(collectionCatalogFile(col.id));
+    if (rawCat) {
+      const parsed = catalogSchema.parse(rawCat);
+      for (const b of parsed.books) activeIds.add(b.id);
+    }
+  }
+  const bookDirs = activeIds.size > 0 ? Array.from(activeIds) : fs.readdirSync(booksRoot);
+
+  for (const dir of bookDirs) {
     const rawBook = await libFiles.readJson<LibBook>(bookFile(dir));
     if (!rawBook) continue;
     bookSchema.parse(rawBook);
@@ -48,11 +58,6 @@ async function main() {
         if (txt) allText.set(p.id, txt);
       }
     }
-  }
-
-  for (const col of COLLECTIONS) {
-    const cat = await libFiles.readJson(collectionCatalogFile(col.id));
-    if (cat) catalogSchema.parse(cat);
   }
 
   const built = buildDocs({ books: allBooks, chapters: allChapters, text: allText, catalogue: [] }, { figures: 'text', pages: 'both' });
